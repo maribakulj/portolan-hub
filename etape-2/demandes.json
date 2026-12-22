@@ -1,0 +1,268 @@
+[
+ {
+  "oeuvre": "Schongauer B. 4",
+  "artiste": "Martin Schongauer",
+  "bartsch": "4",
+  "titre_fr": "La Nativité",
+  "titre_en": "The Nativity",
+  "source_en": "Art Institute of Chicago",
+  "sujet_fr": "Nativité",
+  "sujet_en": "Nativity",
+  "periode": [
+   1445,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420613947"
+   ],
+   "rijksmuseum": {
+    "200119284": "RP-P-OB-996"
+   },
+   "met": [
+    "366982",
+    "338740"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Schongauer B. 36",
+  "artiste": "Martin Schongauer",
+  "bartsch": "36",
+  "titre_fr": "Saint Jacques le Majeur",
+  "titre_en": "Saint James Major",
+  "source_en": "Art Institute of Chicago",
+  "sujet_fr": "saint Jacques",
+  "sujet_en": "Saint James",
+  "periode": [
+   1445,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420632170"
+   ],
+   "rijksmuseum": {
+    "200119314": "RP-P-OB-1025"
+   },
+   "met": [
+    "367044"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Dürer B. 57",
+  "artiste": "Albrecht Dürer",
+  "bartsch": "57",
+  "titre_fr": "Saint Eustache",
+  "titre_en": "Saint Eustace",
+  "source_en": "Art Institute of Chicago",
+  "sujet_fr": "saint Eustache",
+  "sujet_en": "Saint Eustace",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420574446",
+    "ark:/12148/cb42079019s"
+   ],
+   "rijksmuseum": {
+    "200122275": "RP-P-OB-1219"
+   },
+   "met": [
+    "336232",
+    "391103",
+    "391104",
+    "391105",
+    "391106",
+    "391107",
+    "391335"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Raimondi B. 389",
+  "artiste": "Marcantonio Raimondi",
+  "bartsch": "389",
+  "titre_fr": "La Force",
+  "titre_en": "Fortitude",
+  "source_en": "traduit de Bartsch",
+  "sujet_fr": "Force",
+  "sujet_en": "Fortitude",
+  "periode": [
+   1475,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb421233586"
+   ],
+   "rijksmuseum": {
+    "200123769": "RP-P-OB-11.994",
+    "200123770": "RP-P-OB-11.995"
+   },
+   "met": [
+    "342638"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Schongauer B. 105",
+  "artiste": "Martin Schongauer",
+  "bartsch": "105",
+  "titre_fr": "Un sauvage tenant deux écus accolés",
+  "titre_en": "Two Shields with a Hare and a Moor's Head, Held by a Wild Man",
+  "source_en": "Art Institute of Chicago",
+  "sujet_fr": "sauvage",
+  "sujet_en": "wild man",
+  "periode": [
+   1445,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42073186r"
+   ],
+   "rijksmuseum": {
+    "200119368": "RP-P-OB-1074"
+   },
+   "met": [
+    "367035"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Dürer B. 58",
+  "artiste": "Albrecht Dürer",
+  "bartsch": "58",
+  "titre_fr": "Saint Antoine",
+  "titre_en": "Saint Anthony",
+  "source_en": "Art Institute of Chicago",
+  "sujet_fr": "saint Antoine",
+  "sujet_en": "Saint Anthony",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42056942n"
+   ],
+   "rijksmuseum": {
+    "200122274": "RP-P-OB-1220",
+    "200122276": "RP-P-OB-1221"
+   },
+   "met": [
+    "359916",
+    "391274"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Raimondi B. 16",
+  "artiste": "Marcantonio Raimondi",
+  "bartsch": "16",
+  "titre_fr": "La Nativité",
+  "titre_en": "The Nativity",
+  "source_en": "traduit de Bartsch",
+  "sujet_fr": "Nativité",
+  "sujet_en": "Nativity",
+  "periode": [
+   1475,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42119022m",
+    "ark:/12148/cb42119047z"
+   ],
+   "rijksmuseum": {
+    "200123884": "RP-P-H-202"
+   },
+   "met": [
+    "342530"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Dürer B. 32",
+  "artiste": "Albrecht Dürer",
+  "bartsch": "32",
+  "titre_fr": "La Vierge à la couronne d'étoiles et au sceptre",
+  "titre_en": "The Virgin with the Crown of Stars and the Sceptre",
+  "source_en": "traduit de Bartsch",
+  "sujet_fr": "Vierge",
+  "sujet_en": "Virgin",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42056244d"
+   ],
+   "rijksmuseum": {
+    "200122245": "RP-P-OB-1190"
+   },
+   "met": [
+    "391230",
+    "391231",
+    "391232"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Schongauer B. 1",
+  "artiste": "Martin Schongauer",
+  "bartsch": "1",
+  "titre_fr": "L'Ange de l'Annonciation",
+  "titre_en": "The Angel of the Annunciation",
+  "source_en": "Art Institute of Chicago",
+  "sujet_fr": "Annonciation",
+  "sujet_en": "Annunciation",
+  "periode": [
+   1445,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42061197q"
+   ],
+   "rijksmuseum": {
+    "200119305": "RP-P-OB-991",
+    "200119306": "RP-P-OB-993"
+   },
+   "met": [
+    "336165"
+   ]
+  }
+ },
+ {
+  "oeuvre": "Schongauer B. 33",
+  "artiste": "Martin Schongauer",
+  "bartsch": "33",
+  "titre_fr": "La Mort de la Vierge",
+  "titre_en": "The Death of the Virgin",
+  "source_en": "Art Institute of Chicago",
+  "sujet_fr": "mort de la Vierge",
+  "sujet_en": "death of the Virgin",
+  "periode": [
+   1445,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42063006s"
+   ],
+   "rijksmuseum": {
+    "200119325": "RP-P-OB-1022"
+   },
+   "met": [
+    "336160",
+    "366988"
+   ]
+  }
+ }
+]
