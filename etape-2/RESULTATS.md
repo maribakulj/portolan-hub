@@ -65,7 +65,9 @@ portent au moins deux signes à la fois** : la cause retenue dépend donc de l'o
 - Dix œuvres, trois artistes. Les demandes sur une même œuvre ne sont pas indépendantes, et aucun intervalle n'est donné.
 - La lecture à la main (`lecture.json`) a été faite par Claude seul. Personne ne l'a encore relue, pas plus que les appariements.
 
-## Proposé pour l'étape 3
+## Pour l'étape 3
+
+Ces quatre points ont été adoptés le 22 décembre 2026 et inscrits au § 3 de la spec.
 
 1. Adopter la suite révisée, avec la cause **vocabulaire**, et publier à côté le nombre de signes.
 2. Ajouter une formulation en néerlandais, tirée d'une autorité extérieure au Rijksmuseum, ou comparer chaque source dans sa langue d'une part,
