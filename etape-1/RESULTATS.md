@@ -27,7 +27,7 @@ Chaque critère est envoyé avec une valeur plausible, puis avec une valeur impo
 
 **Au Rijksmuseum, le rang ne mesure rien.** Les résultats y sont rangés par numéro. La spec compte une œuvre « trouvée » si elle
 est dans les 10 premiers résultats, « enfouie » au-delà : ici, cela mesurerait la place du numéro, pas la qualité de la recherche. La même chose vaut pour la recherche par artiste au Met.
-Le § 3 de la spec doit prévoir ce cas avant le pilote.
+Le § 3 de la spec prévoit désormais ce cas : dans une telle liste, l'œuvre est « trouvée » si la liste entière tient en 10 résultats.
 
 **Au Met, un total élevé peut venir de la question.** « Melencolia Dürer » donne 7 notices, « Melencolia Dürer engraving » 551. Être plus précis
 élargit la liste, alors que cela la réduit ailleurs. Chaque réponse de l'instrument dit donc ce que son total compte.

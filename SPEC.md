@@ -74,18 +74,23 @@ graveurs sur 40 sont repérables pour qui lit les libellés, aucun pour qui exig
 
 « Absente » n'est pas une issue possible : la conservation est établie d'avance.
 
+**Listes rangées par identifiant** (règle adoptée le 22 décembre 2026, avant le pilote). Certaines réponses ne sont pas classées : au
+Rijksmuseum, et au Met dans la recherche par artiste, les notices sortent par numéro croissant, et le rang n'y mesure rien. L'œuvre
+renvoyée y est alors *trouvée* si la liste entière tient en 10 résultats, *enfouie* sinon ; aucun rang n'est conservé. L'ordre est jugé sur
+chaque réponse reçue, pas décidé d'avance par source.
+
 **Cause d'un échec**, attribuée par une suite fixe de contrôles, dans cet ordre :
 1. le critère n'existe pas, ou l'ajouter ne change rien → **critère** ;
 2. la notice, lue par son identifiant, ne contient pas l'information → **description**, ou **langue** si elle y est dans une autre langue ;
 3. l'information y est, mais une demande qui la vise ne renvoie pas la notice → **indexation** (le cas du Rijksmuseum) ;
-4. la notice revient au-delà du seuil → **classement**.
+4. la notice revient au-delà du seuil, ou dans une liste trop longue que la source ne classe pas → **classement**.
 
 **Hypothèses.**
 - **H1.** L'ordre des institutions change selon l'usage. Réfutée si le même ordre vaut pour les quatre usages : un score unique suffirait.
 - **H2.** La majorité des échecs vient du critère, de la langue, de l'indexation ou du classement, et non de la description. Réfutée si
   la description en explique la moitié ou plus. L'enjeu est pratique : on n'y remédie pas de la même façon.
 
-**Mesures.** Taux de réussite à 10 et à 50 par source et usage ; répartition des causes ; et le **taux de fausses absences** d'une
+**Mesures.** Taux de réussite à 10 et à 50 par source et usage, avec la part jugée sur la longueur de la liste (la même règle vaut à 50) ; répartition des causes ; et le **taux de fausses absences** d'une
 fédération naïve, qui envoie le même texte partout et lit « 0 résultat » comme « n'existe pas ». Intervalles par rééchantillonnage des
 œuvres, car les demandes sur une même œuvre ne sont pas indépendantes. Aucun palmarès général des institutions.
 
