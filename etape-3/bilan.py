@@ -117,9 +117,7 @@ def main():
         t = par_oeuvre(lignes, bon)
         p = taux(t)
         return (
-            dict(taux=p, ic=bornes(taux(t, w) for w in W), n=sum(y for _, y in t.values()))
-            if t
-            else dict(taux=None, ic=(None, None), n=0)
+            dict(taux=p, ic=bornes(taux(t, w) for w in W), n=sum(y for _, y in t.values())) if t else dict(taux=None, ic=(None, None), n=0)
         )
 
     def cellule(e):
@@ -304,6 +302,55 @@ def main():
     ids = [x for x in L2 if x["total"] and x.get("ordre") == "par identifiant"]
     detail = ", ".join(f"{s} {sum(x['source'] == s for x in ids)}" for s in SOURCES)
     dire(f"\nListes rangées par identifiant, jugées sur leur longueur : {len(ids)} ({detail}).")
+    # --- hors protocole : décidé après lecture des tableaux ci-dessus ---
+    dire("\n## Hors protocole\n\nCalculs ajoutés après avoir vu les tableaux précédents. Ils éclairent, ils ne tranchent rien.")
+    Q = [x for x in P if propre(x)]
+    n = collections.Counter((usage(x), cause(x)) for x in Q)
+    tableau(
+        "Causes par usage, demande traduite, langue de la source",
+        ["usage", *CAUSES[:-1], "échecs"],
+        [[NOMS[u], *(n[u, c] for c in CAUSES[:-1]), sum(n[u, c] for c in CAUSES)] for u in USAGES],
+    )
+
+    def ou_numero(x):
+        """Le Met ne publie aucun numéro de catalogue : son critère perdu est aussi un silence de la description."""
+        return cause(x) == "description" or x["source"] == "met" and usage(x) == "specialiste"
+
+    noms = ("traduites, trois langues", "traduites, langue de la source", "naïves, langue de la source")
+    jeux = (P, Q, [x for x in E if x["version"] == "naïve" and propre(x)])
+    cas = [
+        [nom, cellule(estime(X, ou_numero)), cellule(estime(X, lambda x: ou_numero(x) or cause(x) == "vocabulaire")), len(X)]
+        for nom, X in zip(noms, jeux, strict=True)
+    ]
+    tableau("H2 si les numéros absents du Met comptent comme description", ["échecs", "description", "avec le vocabulaire", "nombre"], cas)
+    lignes = []
+    for f in ("public-fr", "public-en", "public-nl", "specialiste"):
+        t = {
+            s: par_oeuvre([x for x in L2 if (x["source"], x["formulation"], x["version"], x["voie"]) == (s, f, "traduite", "B")], reussie)
+            for s in SOURCES
+        }
+        d = bornes(taux(t["bnf"], w) - taux(t["met"], w) for w in W)
+        e = taux(t["bnf"]) - taux(t["met"])
+        lignes.append([f, *(pc(taux(t[s])) for s in SOURCES), f"{100 * e:+.0f} [{100 * d[0]:+.0f} ; {100 * d[1]:+.0f}]"])
+    tableau("Un même lecteur, une même langue : voie B, demande traduite", ["formulation", *SOURCES, "bnf − met"], lignes)
+    n = collections.Counter((usage(x), "+".join(x["controles"]["indexation"]), x["source"]) for x in P if cause(x) == "indexation")
+    tableau(
+        "Échecs d'indexation, demande traduite : critère muet",
+        ["source", "usage", "critère", "échecs"],
+        [[s, u, k, c] for (u, k, s), c in n.most_common()],
+    )
+    lignes = []
+    for f in FORMULATIONS:
+        for v in VERSIONS:
+            t = collections.Counter()
+            for x in L2:
+                if (x["formulation"], x["version"]) == (f, v) and (f != "specialiste" or x["voie"] == "B"):
+                    t[x["oeuvre"]] += reussie(x)
+            n = collections.Counter(t.values())
+            lignes.append([f, v, len(t), *(pc(n[i] / len(t)) for i in range(4))])
+    tableau(
+        "Une demande, trois institutions qui conservent l'œuvre : combien la rendent", ["formulation", "version", "œuvres", *"0123"], lignes
+    )
     sortie |= dict(h1=h1, h2=h2, ordres=ordres, ecarts={"/".join(k): v for k, v in ecarts.items()}, renversements=nets, causes=res)
     (ICI / "donnees/bilan.md").write_text("\n".join(texte) + "\n", encoding="utf-8")
     (ICI / "donnees/bilan.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")

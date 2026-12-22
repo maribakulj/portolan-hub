@@ -97,7 +97,10 @@ def renvoyee(s, d, cibles):
     """Une épreuve est-elle quelque part dans la liste entière ? None : on ne sait pas."""
     if s.nom == "met":
         r = s.chercher(replace(d, limite=s.portee))
-        return bool({x.id for x in r.resultats} & set(cibles)) if isinstance(r, Reponse) else None
+        if not isinstance(r, Reponse):
+            return None
+        vue = bool({x.id for x in r.resultats} & set(cibles))
+        return vue or (False if r.total <= len(r.resultats) else None)  # liste coupée à 10 000 : on ne sait pas
     params = s.traduire(d).params
     if s.nom == "bnf":
         cql = params["query"] + ' and bib.persistentid any "' + " ".join(cibles) + '"'
