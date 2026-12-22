@@ -226,3 +226,14 @@ Calculs ajoutés après avoir vu les tableaux précédents. Ils éclairent, ils 
 | histoire-nl | traduite | 50 | 76 % | 22 % | 2 % | 0 % |
 | programme | naïve | 50 | 0 % | 96 % | 4 % | 0 % |
 | programme | traduite | 50 | 0 % | 12 % | 20 % | 68 % |
+
+### H1 si Corot et Manet étaient nommés comme au Rijksmuseum
+
+| usage | bnf | rijksmuseum | met | bnf − rijksmuseum | bnf − met | rijksmuseum − met |
+|---|---|---|---|---|---|---|
+| grand public | 72 % | 24 % | 88 % | +48 [+32 ; +64] | -16 [-32 ; +0] | -64 [-78 ; -48] |
+| spécialiste (voie B) | 63 % | 0 % | 0 % | +63 [+47 ; +80] | +63 [+47 ; +80] | +0 [+0 ; +0] |
+| historien de l'art | 28 % | 12 % | 14 % | +16 [+0 ; +32] | +14 [+2 ; +26] | -2 [-14 ; +10] |
+| programme (liste entière) | 82 % | 98 % | 100 % | -16 [-26 ; -6] | -18 [-28 ; -8] | -2 [-6 ; +0] |
+
+Renversements nets avec ces noms : bnf devant rijksmuseum pour « public », derrière pour « programme » ; bnf devant rijksmuseum pour « specialiste », derrière pour « programme » ; bnf devant met pour « specialiste », derrière pour « programme » ; bnf devant met pour « histoire », derrière pour « programme ».

@@ -351,6 +351,31 @@ def main():
     tableau(
         "Une demande, trois institutions qui conservent l'œuvre : combien la rendent", ["formulation", "version", "œuvres", *"0123"], lignes
     )
+    refait = {(x["source"], x["oeuvre"], x["formulation"]): x["issue_liste"] for x in charger("noms.json", [])}
+
+    def renommee(x):
+        """La même demande, si l'artiste avait été nommé comme le Rijksmuseum l'écrit (Corot et Manet, voir noms.py)."""
+        return reussie(x | dict(issue_liste=refait.get((x["source"], x["oeuvre"], x["formulation"]), x["issue_liste"])))
+
+    lignes, nets2 = [], []
+    for u in USAGES:
+        t = {s: par_oeuvre(choisir(s, u), renommee) for s in SOURCES}
+        li = [NOMS[u], *(pc(taux(t[s])) for s in SOURCES)]
+        for i, a in enumerate(SOURCES):
+            for b in SOURCES[i + 1 :]:
+                d, k = bornes(taux(t[a], w) - taux(t[b], w) for w in W), taux(t[a]) - taux(t[b])
+                nets2.append((a, b, u, (d[0] > 0) - (d[1] < 0)))
+                li.append(f"{100 * k:+.0f} [{100 * d[0]:+.0f} ; {100 * d[1]:+.0f}]")
+        lignes.append(li)
+    paires = [f"{a} − {b}" for i, a in enumerate(SOURCES) for b in SOURCES[i + 1 :]]
+    tableau("H1 si Corot et Manet étaient nommés comme au Rijksmuseum", ["usage", *SOURCES, *paires], lignes)
+    renverses = [
+        f"{a} devant {b} pour « {u} », derrière pour « {w} »"
+        for a, b, u, k in nets2
+        for c, e, w, m in nets2
+        if (a, b) == (c, e) and k > 0 > m
+    ]
+    dire("\nRenversements nets avec ces noms : " + (" ; ".join(renverses) or "aucun") + ".")
     sortie |= dict(h1=h1, h2=h2, ordres=ordres, ecarts={"/".join(k): v for k, v in ecarts.items()}, renversements=nets, causes=res)
     (ICI / "donnees/bilan.md").write_text("\n".join(texte) + "\n", encoding="utf-8")
     (ICI / "donnees/bilan.json").write_text(json.dumps(sortie, ensure_ascii=False, indent=1) + "\n", encoding="utf-8")
