@@ -1,0 +1,1582 @@
+[
+ {
+  "id": "A01",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "Oriental Family",
+  "titre_en": "Oriental Family",
+  "sujet_en": "family",
+  "chicago": 43846,
+  "catalogues_chicago": [
+   "Bartsch 85",
+   "Meder 80 b-c/d",
+   "Strauss 14",
+   "Schoch, Mende, & Scherbaum 12"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42058265v"
+   ],
+   "rijksmuseum": {
+    "200122312": "RP-P-OB-1251"
+   },
+   "met": [
+    "391071",
+    "373906"
+   ]
+  }
+ },
+ {
+  "id": "A02",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "Agony in the Garden",
+  "titre_en": "Agony in the Garden",
+  "sujet_en": "Agony in the Garden",
+  "chicago": 28221,
+  "catalogues_chicago": [
+   "Bartsch 19",
+   "Meder 19 Ic/II",
+   "Strauss 82",
+   "Schoch, Mende, & Scherbaum 80"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420539240"
+   ],
+   "rijksmuseum": {
+    "200122229": "RP-P-OB-1175"
+   },
+   "met": [
+    "391235",
+    "391236",
+    "391237",
+    "359960"
+   ]
+  }
+ },
+ {
+  "id": "A03",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "Nemesis",
+  "titre_en": "Nemesis",
+  "sujet_en": "Nemesis",
+  "chicago": 28240,
+  "catalogues_chicago": [
+   "Bartsch 77",
+   "Meder 72 IIa/IIf",
+   "Strauss 37",
+   "Schoch, Mende, & Scherbaum 33"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42057928b"
+   ],
+   "rijksmuseum": {
+    "200122301": "RP-P-OB-1240",
+    "200122302": "RP-P-OB-1241",
+    "200122303": "RP-P-OB-1242"
+   },
+   "met": [
+    "391109",
+    "391110",
+    "391111",
+    "391112",
+    "359998"
+   ]
+  }
+ },
+ {
+  "id": "A04",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "Fortune",
+  "titre_en": "Fortune",
+  "sujet_en": "Fortune",
+  "chicago": 43830,
+  "catalogues_chicago": [
+   "Bartsch 78",
+   "Strauss 7",
+   "Meder 71 c-d/d",
+   "Schoch, Mende, & Scherbaum 4"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42057912z"
+   ],
+   "rijksmuseum": {
+    "200122304": "RP-P-OB-1243",
+    "200122305": "RP-P-OB-1244"
+   },
+   "met": [
+    "391051"
+   ]
+  }
+ },
+ {
+  "id": "A05",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "Madonna Crowned by One Angel",
+  "titre_en": "Madonna Crowned by One Angel",
+  "sujet_en": "Madonna",
+  "chicago": 28300,
+  "catalogues_chicago": [
+   "Meder 41 IIa/IIb",
+   "Bartsch 37",
+   "Strauss 93",
+   "Schoch, Mende, & Scherbaum 92"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420563738"
+   ],
+   "rijksmuseum": {
+    "200122251": "RP-P-OB-1196"
+   },
+   "met": [
+    "391267",
+    "391268"
+   ]
+  }
+ },
+ {
+  "id": "A06",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "The Peasant and His Wife at Market",
+  "titre_en": "The Peasant and His Wife at Market",
+  "sujet_en": "peasant",
+  "chicago": 21454,
+  "catalogues_chicago": [
+   "Bartsch 89",
+   "Meder 89 b/c",
+   "Strauss 90",
+   "Schoch, Mende, & Scherbaum 88"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42058739p"
+   ],
+   "rijksmuseum": {
+    "200122317": "RP-P-OB-1256"
+   },
+   "met": [
+    "391271",
+    "391272"
+   ]
+  }
+ },
+ {
+  "id": "A07",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "Resurrection, from The Engraved Passion",
+  "titre_en": "Resurrection",
+  "sujet_en": "Resurrection",
+  "chicago": 68104,
+  "catalogues_chicago": [
+   "Bartsch 17",
+   "Meder 17 c/d",
+   "Strauss 67",
+   "Schoch, Mende, & Scherbaum 59"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420539031"
+   ],
+   "rijksmuseum": {
+    "200122227": "RP-P-OB-1173"
+   },
+   "met": [
+    "391166",
+    "391175",
+    "391192"
+   ]
+  }
+ },
+ {
+  "id": "A08",
+  "voie": "A",
+  "artiste": "Albrecht Dürer",
+  "titre_chicago": "The Virgin on the Crescent with a Crown of Stars",
+  "titre_en": "The Virgin on the Crescent with a Crown of Stars",
+  "sujet_en": "Virgin",
+  "chicago": 28307,
+  "catalogues_chicago": [
+   "Bartsch 31",
+   "Strauss 51 II",
+   "Meder 32 IIb/IId",
+   "Schoch, Mende, & Scherbaum 62"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42055973p",
+    "ark:/12148/cb420559892",
+    "ark:/12148/cb420790111"
+   ],
+   "rijksmuseum": {
+    "200122244": "RP-P-OB-1189"
+   },
+   "met": [
+    "389983",
+    "391131"
+   ]
+  }
+ },
+ {
+  "id": "A09",
+  "voie": "A",
+  "artiste": "Marcantonio Raimondi",
+  "titre_chicago": "Joseph and Potipher's Wife",
+  "titre_en": "Joseph and Potipher's Wife",
+  "sujet_en": "Joseph and Potiphar's wife",
+  "chicago": 108596,
+  "catalogues_chicago": [
+   "Passavant 4",
+   "Bartsch 9",
+   "Delaborde 4 II/II"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42118925w",
+    "ark:/12148/cb42118936j"
+   ],
+   "rijksmuseum": {
+    "200123475": "RP-P-OB-11.737",
+    "200123476": "RP-P-OB-11.736"
+   },
+   "met": [
+    "342525"
+   ]
+  }
+ },
+ {
+  "id": "A10",
+  "voie": "A",
+  "artiste": "Marcantonio Raimondi",
+  "titre_chicago": "Apollo on Parnassus, Surrounded by the Muses and Poets",
+  "titre_en": "Apollo on Parnassus, Surrounded by the Muses and Poets",
+  "sujet_en": "Apollo",
+  "chicago": 51520,
+  "catalogues_chicago": [
+   "Delaborde 110",
+   "Bartsch 247"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42121279d"
+   ],
+   "rijksmuseum": {
+    "200123922": "RP-P-OB-12.130"
+   },
+   "met": [
+    "345268",
+    "345269"
+   ]
+  }
+ },
+ {
+  "id": "A11",
+  "voie": "A",
+  "artiste": "Marcantonio Raimondi",
+  "titre_chicago": "Mars, Venus, and Cupid",
+  "titre_en": "Mars, Venus, and Cupid",
+  "sujet_en": "Mars",
+  "chicago": 108979,
+  "catalogues_chicago": [
+   "Passavant VI.136",
+   "Delaborde 119",
+   "Bartsch 345 II/II"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb421219540",
+    "ark:/12148/cb42121907g"
+   ],
+   "rijksmuseum": {
+    "200123734": "RP-P-H-T-86"
+   },
+   "met": [
+    "342607",
+    "342608"
+   ]
+  }
+ },
+ {
+  "id": "A12",
+  "voie": "A",
+  "artiste": "Marcantonio Raimondi",
+  "titre_chicago": "Saint Paul Preaching at Athens",
+  "titre_en": "Saint Paul Preaching at Athens",
+  "sujet_en": "Saint Paul",
+  "chicago": 106578,
+  "catalogues_chicago": [
+   "Delaborde 84",
+   "Bartsch 44"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb421204562"
+   ],
+   "rijksmuseum": {
+    "200123901": "RP-P-OB-12.113",
+    "200123902": "RP-P-OB-12.114"
+   },
+   "met": [
+    "342755"
+   ]
+  }
+ },
+ {
+  "id": "A13",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "The Annunciation",
+  "titre_en": "The Annunciation",
+  "sujet_en": "Annunciation",
+  "chicago": 62567,
+  "catalogues_chicago": [
+   "Lehrs 1",
+   "Bartsch 3",
+   "Hollstein, The New 1"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420613649"
+   ],
+   "rijksmuseum": {
+    "200119283": "RP-P-OB-995"
+   },
+   "met": [
+    "366981"
+   ]
+  }
+ },
+ {
+  "id": "A14",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "The Lion of Saint Mark",
+  "titre_en": "The Lion of Saint Mark",
+  "sujet_en": "Lion of Saint Mark",
+  "chicago": 50155,
+  "catalogues_chicago": [
+   "Lehrs 73",
+   "Bartsch 74",
+   "Hollstein, The New 73"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42064624m"
+   ],
+   "rijksmuseum": {
+    "200119347": "RP-P-OB-1056"
+   },
+   "met": [
+    "356501"
+   ]
+  }
+ },
+ {
+  "id": "A15",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "The Eagle of St. John",
+  "titre_en": "The Eagle of St. John",
+  "sujet_en": "Eagle of Saint John",
+  "chicago": 3952,
+  "catalogues_chicago": [
+   "Lehrs 75",
+   "Bartsch 76",
+   "Hollstein, The New 75"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420675660"
+   ],
+   "rijksmuseum": {
+    "200119349": "RP-P-OB-1058"
+   },
+   "met": [
+    "356498"
+   ]
+  }
+ },
+ {
+  "id": "A16",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "St. Veronica",
+  "titre_en": "St. Veronica",
+  "sujet_en": "Saint Veronica",
+  "chicago": 3943,
+  "catalogues_chicago": [
+   "Lehrs 71",
+   "Bartsch 66",
+   "Hollstein, The New 71"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420643103"
+   ],
+   "rijksmuseum": {
+    "200119341": "RP-P-OB-1050"
+   },
+   "met": [
+    "367043"
+   ]
+  }
+ },
+ {
+  "id": "A17",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "The Third Wise Virgin",
+  "titre_en": "The Third Wise Virgin",
+  "sujet_en": "wise virgin",
+  "chicago": 3961,
+  "catalogues_chicago": [
+   "Lehrs 78",
+   "Bartsch 79",
+   "Hollstein, The New 78",
+   "Bartsch, illustrated 78"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42067589n"
+   ],
+   "rijksmuseum": {
+    "200119351": "RP-P-OB-1060"
+   },
+   "met": [
+    "367026",
+    "367027"
+   ]
+  }
+ },
+ {
+  "id": "A18",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "The Flight into Egypt",
+  "titre_en": "The Flight into Egypt",
+  "sujet_en": "Flight into Egypt",
+  "chicago": 79861,
+  "catalogues_chicago": [
+   "Lehrs 7",
+   "Bartsch 7",
+   "Hollstein, The New 7"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42061533k"
+   ],
+   "rijksmuseum": {
+    "200119287": "RP-P-OB-998"
+   },
+   "met": [
+    "336159"
+   ]
+  }
+ },
+ {
+  "id": "A19",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "The Nativity, from the Life of Christ",
+  "titre_en": "The Nativity",
+  "sujet_en": "Nativity",
+  "chicago": 82190,
+  "catalogues_chicago": [
+   "Lehrs 4",
+   "Bartsch 5",
+   "Hollstein, The New 4"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42061415c"
+   ],
+   "rijksmuseum": {
+    "200119285": "RP-P-OB-997"
+   },
+   "met": [
+    "338741"
+   ]
+  }
+ },
+ {
+  "id": "A20",
+  "voie": "A",
+  "artiste": "Martin Schongauer",
+  "titre_chicago": "The Adoration of the Magi, from The Life of Christ",
+  "titre_en": "The Adoration of the Magi",
+  "sujet_en": "Adoration of the Magi",
+  "chicago": 86266,
+  "catalogues_chicago": [
+   "Lehrs 6",
+   "Bartsch 6",
+   "Hollstein, The New 6 II/IV"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42061494h",
+    "ark:/12148/cb42061449p"
+   ],
+   "rijksmuseum": {
+    "200119286": "RP-P-1924-734"
+   },
+   "met": [
+    "366983"
+   ]
+  }
+ },
+ {
+  "id": "B01",
+  "voie": "B",
+  "artiste": "Jean Baptiste Camille Corot",
+  "titre_chicago": "The Philosophers' Retreat",
+  "titre_en": "The Philosophers' Retreat",
+  "sujet_en": "philosopher",
+  "chicago": 39383,
+  "catalogues_chicago": [
+   "Delteil 25 II/III",
+   "Melot 25 II/III"
+  ],
+  "technique": "lithographie",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb476546511",
+    "ark:/12148/cb476545287"
+   ],
+   "rijksmuseum": {
+    "200130753": "RP-P-1958-148"
+   },
+   "met": [
+    "387955"
+   ]
+  }
+ },
+ {
+  "id": "B02",
+  "voie": "B",
+  "artiste": "Jean Baptiste Camille Corot",
+  "titre_chicago": "Outskirts of Rome",
+  "titre_en": "Outskirts of Rome",
+  "sujet_en": "Rome",
+  "chicago": 43139,
+  "catalogues_chicago": [
+   "Delteil 6 II/III",
+   "Melot 6 II/III"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47471901n",
+    "ark:/12148/cb476457938"
+   ],
+   "rijksmuseum": {
+    "200130757": "RP-P-1944-2765"
+   },
+   "met": [
+    "387923",
+    "350455",
+    "387929",
+    "387987"
+   ]
+  }
+ },
+ {
+  "id": "B03",
+  "voie": "B",
+  "artiste": "Jean Baptiste Camille Corot",
+  "titre_chicago": "Sappho",
+  "titre_en": "Sappho",
+  "sujet_en": "Sappho",
+  "chicago": 39384,
+  "catalogues_chicago": [
+   "Delteil 24 II/II",
+   "Melot 24 II/II"
+  ],
+  "technique": "lithographie",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb474779075"
+   ],
+   "rijksmuseum": {
+    "200130758": "RP-P-1964-636"
+   },
+   "met": [
+    "387930"
+   ]
+  }
+ },
+ {
+  "id": "B04",
+  "voie": "B",
+  "artiste": "Jean Baptiste Camille Corot",
+  "titre_chicago": "Souvenir of Italy",
+  "titre_en": "Souvenir of Italy",
+  "sujet_en": "Italy",
+  "chicago": 43129,
+  "catalogues_chicago": [
+   "Delteil 5 I/IV",
+   "Melot 5 I/IV"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47471523v",
+    "ark:/12148/cb47645467w"
+   ],
+   "rijksmuseum": {
+    "200130754": "RP-P-1944-2764",
+    "200130755": "RP-P-1960-524",
+    "200130756": "RP-P-1940-229"
+   },
+   "met": [
+    "387924",
+    "363027"
+   ]
+  }
+ },
+ {
+  "id": "B05",
+  "voie": "B",
+  "artiste": "Félix Henri Bracquemond",
+  "titre_chicago": "Portrait of Meryon in Profile",
+  "titre_en": "Portrait of Meryon in Profile",
+  "sujet_en": "Meryon",
+  "chicago": 28035,
+  "catalogues_chicago": [
+   "Beraldi 78 III/III",
+   "Delteil & Wright 17a III/III",
+   "Schneiderman facing title page",
+   "Bouillon Aa 15 III/IV",
+   "Delteil 17a III/III"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1833,
+   1914
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42070455k",
+    "ark:/12148/cb44338329n"
+   ],
+   "rijksmuseum": {
+    "200130783": "RP-P-1985-495"
+   },
+   "met": [
+    "371667"
+   ]
+  }
+ },
+ {
+  "id": "B06",
+  "voie": "B",
+  "artiste": "Jacques Callot",
+  "titre_chicago": "The Obese Beggar with Lowered Eyes, plate 21 from The Beggars",
+  "titre_en": "The Obese Beggar with Lowered Eyes",
+  "sujet_en": "beggar",
+  "chicago": 93430,
+  "catalogues_chicago": [
+   "Meaume 705",
+   "Lieure 499"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42570964s"
+   ],
+   "rijksmuseum": {
+    "200129739": "RP-P-OB-20.930"
+   },
+   "met": [
+    "418974",
+    "421764",
+    "422371"
+   ]
+  }
+ },
+ {
+  "id": "B07",
+  "voie": "B",
+  "artiste": "Jacques Callot",
+  "titre_chicago": "The Lady with the Small Raised Cap, plate one from La Noblesse",
+  "titre_en": "The Lady with the Small Raised Cap",
+  "sujet_en": "lady",
+  "chicago": 77775,
+  "catalogues_chicago": [
+   "Lieure 549"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb425731889"
+   ],
+   "rijksmuseum": {
+    "200129708": "RP-P-OB-20.909"
+   },
+   "met": [
+    "419029",
+    "421871",
+    "422232"
+   ]
+  }
+ },
+ {
+  "id": "B08",
+  "voie": "B",
+  "artiste": "Jacques Callot",
+  "titre_chicago": "Scene of Pillage, plate four from The Miseries of War",
+  "titre_en": "Scene of Pillage",
+  "sujet_en": "pillage",
+  "chicago": 74650,
+  "catalogues_chicago": [
+   "Lieure 1342 I/III",
+   "Meaume 567 II"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42636583r"
+   ],
+   "rijksmuseum": {
+    "200129425": "RP-P-OB-20.655",
+    "200129426": "RP-P-OB-20.672"
+   },
+   "met": [
+    "420790",
+    "420791",
+    "415984",
+    "420807",
+    "422384"
+   ]
+  }
+ },
+ {
+  "id": "B09",
+  "voie": "B",
+  "artiste": "Jacques Callot",
+  "titre_chicago": "The Stake, plate thirteen from The Miseries of War",
+  "titre_en": "The Stake",
+  "sujet_en": "stake",
+  "chicago": 23118,
+  "catalogues_chicago": [
+   "Lieure 1351 II/III",
+   "Meaume 576 II"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb426375861"
+   ],
+   "rijksmuseum": {
+    "200129444": "RP-P-OB-20.681",
+    "200129443": "RP-P-OB-20.664"
+   },
+   "met": [
+    "420845",
+    "416035",
+    "420866",
+    "420869",
+    "420871",
+    "422393"
+   ]
+  }
+ },
+ {
+  "id": "B10",
+  "voie": "B",
+  "artiste": "Jean François Millet",
+  "titre_chicago": "A Woman Churning",
+  "titre_en": "A Woman Churning",
+  "sujet_en": "churning",
+  "chicago": 7718,
+  "catalogues_chicago": [
+   "Lebrun 11 II/II",
+   "Beraldi 11",
+   "Delteil 10 III/III",
+   "Melot 10 III/III"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40326254b",
+    "ark:/12148/cb43763294s",
+    "ark:/12148/cb437632687"
+   ],
+   "rijksmuseum": {
+    "200419365": "RP-P-1993-93"
+   },
+   "met": [
+    "371525",
+    "371478"
+   ]
+  }
+ },
+ {
+  "id": "B11",
+  "voie": "B",
+  "artiste": "Jean François Millet",
+  "titre_chicago": "A Girl Minding Geese",
+  "titre_en": "A Girl Minding Geese",
+  "sujet_en": "goose",
+  "chicago": 21252,
+  "catalogues_chicago": [
+   "Lebrun 17",
+   "Beraldi 17",
+   "Delteil 16",
+   "Melot 16"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40326378m"
+   ],
+   "rijksmuseum": {
+    "200130836": "RP-P-1954-4"
+   },
+   "met": [
+    "371503"
+   ]
+  }
+ },
+ {
+  "id": "B12",
+  "voie": "B",
+  "artiste": "Jean François Millet",
+  "titre_chicago": "Woman Feeding Her Child",
+  "titre_en": "Woman Feeding Her Child",
+  "sujet_en": "feeding a child",
+  "chicago": 49161,
+  "catalogues_chicago": [
+   "Delteil 17 II/V",
+   "Lebrun 18 I/III",
+   "Beraldi 18",
+   "Melot 17"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40326030s",
+    "ark:/12148/cb43764355d"
+   ],
+   "rijksmuseum": {
+    "200130837": "RP-P-1950-807"
+   },
+   "met": [
+    "371479",
+    "371485",
+    "371521"
+   ]
+  }
+ },
+ {
+  "id": "B13",
+  "voie": "B",
+  "artiste": "Jean François Millet",
+  "titre_chicago": "The Wool-Carder",
+  "titre_en": "The Wool-Carder",
+  "sujet_en": "wool carder",
+  "chicago": 20078,
+  "catalogues_chicago": [
+   "Lebrun 16",
+   "Beraldi 16",
+   "Delteil 15",
+   "Melot 15"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb403260256",
+    "ark:/12148/cb437638426"
+   ],
+   "rijksmuseum": {
+    "200130835": "RP-P-1939-464"
+   },
+   "met": [
+    "371524",
+    "371523"
+   ]
+  }
+ },
+ {
+  "id": "B14",
+  "voie": "B",
+  "artiste": "Édouard Manet",
+  "titre_chicago": "Profile of Eva Gonzales, Turned to the Left",
+  "titre_en": "Profile of Eva Gonzales, Turned to the Left",
+  "sujet_en": "Eva Gonzalès",
+  "chicago": 21082,
+  "catalogues_chicago": [
+   "Guérin 57 only state",
+   "Harris 68 only state",
+   "Moreau-Nélaton 44 only state"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47026065w",
+    "ark:/12148/cb470263542"
+   ],
+   "rijksmuseum": {
+    "200130850": "RP-P-OB-4889",
+    "2009093": "RP-P-1954-245"
+   },
+   "met": [
+    "337555"
+   ]
+  }
+ },
+ {
+  "id": "B15",
+  "voie": "B",
+  "artiste": "Édouard Manet",
+  "titre_chicago": "Berthe Morisot",
+  "titre_en": "Berthe Morisot",
+  "sujet_en": "Berthe Morisot",
+  "chicago": 33319,
+  "catalogues_chicago": [
+   "Harris 75 II/III",
+   "Guérin 59 II/II",
+   "Moreau-Nélaton 41 only state"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47026593h"
+   ],
+   "rijksmuseum": {
+    "200130852": "RP-P-OB-4888"
+   },
+   "met": [
+    "337556",
+    "337557"
+   ]
+  }
+ },
+ {
+  "id": "B16",
+  "voie": "B",
+  "artiste": "Édouard Manet",
+  "titre_chicago": "The Little Cavaliers",
+  "titre_en": "The Little Cavaliers",
+  "sujet_en": "cavalier",
+  "chicago": 72667,
+  "catalogues_chicago": [
+   "Guérin 8 III/IV",
+   "Harris 5 III/V",
+   "Moreau-Nélaton 5 III/IV"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46991649z",
+    "ark:/12148/cb46991783d",
+    "ark:/12148/cb46991876d"
+   ],
+   "rijksmuseum": {
+    "200130843": "RP-P-1950-422"
+   },
+   "met": [
+    "337545",
+    "337547"
+   ]
+  }
+ },
+ {
+  "id": "B17",
+  "voie": "B",
+  "artiste": "Édouard Manet",
+  "titre_chicago": "The Tragic Actor (Rouvière in the role of Hamlet)",
+  "titre_en": "The Tragic Actor (Rouvière in the role of Hamlet)",
+  "sujet_en": "Rouvière",
+  "chicago": 15243,
+  "catalogues_chicago": [
+   "Guérin 44 I/II",
+   "Harris 48 I/II",
+   "Moreau-Nélaton 38 only state"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb467649993",
+    "ark:/12148/cb46764931g"
+   ],
+   "rijksmuseum": {
+    "200130847": "RP-P-1947-1"
+   },
+   "met": [
+    "337572"
+   ]
+  }
+ },
+ {
+  "id": "B18",
+  "voie": "B",
+  "artiste": "Jean Honoré Fragonard",
+  "titre_chicago": "Satyrs Dancing from Bacchanales, or Satyrs' Games",
+  "titre_en": "Satyrs Dancing",
+  "sujet_en": "satyr",
+  "chicago": 111931,
+  "catalogues_chicago": [
+   "Wildenstein 6 I/II",
+   "Baudicour 9"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb445575360",
+    "ark:/12148/cb44557535n"
+   ],
+   "rijksmuseum": {
+    "200130256": "RP-P-1969-233"
+   },
+   "met": [
+    "334644",
+    "369314"
+   ]
+  }
+ },
+ {
+  "id": "B19",
+  "voie": "B",
+  "artiste": "Jean Honoré Fragonard",
+  "titre_chicago": "Nymph Sitting on the Hands of Two Satyrs from Bacchanales, or Satyrs' Games",
+  "titre_en": "Nymph Sitting on the Hands of Two Satyrs",
+  "sujet_en": "nymph",
+  "chicago": 28687,
+  "catalogues_chicago": [
+   "Roullier Catalogue 532 I",
+   "Wildenstein 3 I/II",
+   "Baudicour 6"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb44557530x",
+    "ark:/12148/cb44557529q"
+   ],
+   "rijksmuseum": {
+    "200130253": "RP-P-1952-574"
+   },
+   "met": [
+    "334641",
+    "359759",
+    "397462"
+   ]
+  }
+ },
+ {
+  "id": "B20",
+  "voie": "B",
+  "artiste": "Jean Honoré Fragonard",
+  "titre_chicago": "The Little Park",
+  "titre_en": "The Little Park",
+  "sujet_en": "park",
+  "chicago": 129435,
+  "catalogues_chicago": [
+   "Wildenstein II"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb44557557z"
+   ],
+   "rijksmuseum": {
+    "200130251": "RP-P-1959-92"
+   },
+   "met": [
+    "396031"
+   ]
+  }
+ },
+ {
+  "id": "B21",
+  "voie": "B",
+  "artiste": "Jean Honoré Fragonard",
+  "titre_chicago": "Nymph Riding on a Satyr's Back, from Bacchanales, or Satyrs' Games",
+  "titre_en": "Nymph Riding on a Satyr's Back",
+  "sujet_en": "nymph",
+  "chicago": 28690,
+  "catalogues_chicago": [
+   "Roullier Catalogue 532 II",
+   "Wildenstein 5 I/II",
+   "Baudicour 8"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb445575349",
+    "ark:/12148/cb44557533z"
+   ],
+   "rijksmuseum": {
+    "200130255": "RP-P-1952-575"
+   },
+   "met": [
+    "334643",
+    "359791"
+   ]
+  }
+ },
+ {
+  "id": "B22",
+  "voie": "B",
+  "artiste": "Hilaire Germain Edgar Degas",
+  "titre_chicago": "Leaving the Bath",
+  "titre_en": "Leaving the Bath",
+  "sujet_en": "bath",
+  "chicago": 56104,
+  "catalogues_chicago": [
+   "Reed & Shapiro 42 I/XXII",
+   "Delteil 39 I/XVII",
+   "Ekholm 49 I/XV"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb45789597s",
+    "ark:/12148/cb45789575g"
+   ],
+   "rijksmuseum": {
+    "200130744": "RP-P-1965-770"
+   },
+   "met": [
+    "350283",
+    "358798"
+   ]
+  }
+ },
+ {
+  "id": "B23",
+  "voie": "B",
+  "artiste": "Hilaire Germain Edgar Degas",
+  "titre_chicago": "On Stage III",
+  "titre_en": "On Stage III",
+  "sujet_en": "stage",
+  "chicago": 3105,
+  "catalogues_chicago": [
+   "Delteil 32 V/V",
+   "Ekholm 26 V/V or VI",
+   "Reed & Shapiro 24 V/V"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb45821316d"
+   ],
+   "rijksmuseum": {
+    "200130743": "RP-P-1966-347"
+   },
+   "met": [
+    "350327"
+   ]
+  }
+ },
+ {
+  "id": "B24",
+  "voie": "B",
+  "artiste": "Hilaire Germain Edgar Degas",
+  "titre_chicago": "Mary Cassatt at the Louvre: The Etruscan Gallery",
+  "titre_en": "Mary Cassatt at the Louvre: The Etruscan Gallery",
+  "sujet_en": "Mary Cassatt",
+  "chicago": 15230,
+  "catalogues_chicago": [
+   "Ekholm 53 II/VI",
+   "Delteil 30 II/VI",
+   "Reed & Shapiro 51 II/IX"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb45789384w"
+   ],
+   "rijksmuseum": {
+    "200130746": "RP-P-1950-690"
+   },
+   "met": [
+    "358801"
+   ]
+  }
+ },
+ {
+  "id": "B25",
+  "voie": "B",
+  "artiste": "Hilaire Germain Edgar Degas",
+  "titre_chicago": "Mary Cassatt in the Paintings Gallery at the Louvre",
+  "titre_en": "Mary Cassatt in the Paintings Gallery at the Louvre",
+  "sujet_en": "Mary Cassatt",
+  "chicago": 76002,
+  "catalogues_chicago": [
+   "Reed & Shapiro 52 XVI/XX",
+   "Delteil 29 XV/XX",
+   "Duvigneau, Götz 54 XV/XX"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb458332860",
+    "ark:/12148/cb458331365",
+    "ark:/12148/cb45833258r"
+   ],
+   "rijksmuseum": {
+    "200130742": "RP-P-1961-794"
+   },
+   "met": [
+    "927294"
+   ]
+  }
+ },
+ {
+  "id": "B26",
+  "voie": "B",
+  "artiste": "Jacques Bellange",
+  "titre_chicago": "The Three Magi: Caspar, King of Tarsus",
+  "titre_en": "Caspar, King of Tarsus",
+  "sujet_en": "Caspar",
+  "chicago": 44752,
+  "catalogues_chicago": [
+   "Robert-Dumesnil 33"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1575,
+   1616
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46052463t",
+    "ark:/12148/cb421501545"
+   ],
+   "rijksmuseum": {
+    "200130070": "RP-P-OB-4010",
+    "200130071": "RP-P-OB-4011"
+   },
+   "met": [
+    "369055"
+   ]
+  }
+ },
+ {
+  "id": "B27",
+  "voie": "B",
+  "artiste": "Jacques Bellange",
+  "titre_chicago": "The Virgin and Child with Distaff and an Angel",
+  "titre_en": "The Virgin and Child with Distaff and an Angel",
+  "sujet_en": "Virgin and Child",
+  "chicago": 259638,
+  "catalogues_chicago": [
+   "Walch 9 II/III"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1575,
+   1616
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42148994b",
+    "ark:/12148/cb46052424x"
+   ],
+   "rijksmuseum": {
+    "200545042": "RP-P-2012-53"
+   },
+   "met": [
+    "369052"
+   ]
+  }
+ },
+ {
+  "id": "B28",
+  "voie": "B",
+  "artiste": "Jacques Bellange",
+  "titre_chicago": "The Martyrdom of Saint Lucy",
+  "titre_en": "The Martyrdom of Saint Lucy",
+  "sujet_en": "Saint Lucy",
+  "chicago": 39368,
+  "catalogues_chicago": [
+   "Griffiths and Hartley 12",
+   "Thuillier 29"
+  ],
+  "technique": "gravure",
+  "periode": [
+   1575,
+   1616
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46052441h",
+    "ark:/12148/cb421499023"
+   ],
+   "rijksmuseum": {
+    "200130086": "RP-P-OB-4006"
+   },
+   "met": [
+    "360046"
+   ]
+  }
+ },
+ {
+  "id": "B29",
+  "voie": "B",
+  "artiste": "Henri de Toulouse-Lautrec",
+  "titre_chicago": "Carnot is Sick!",
+  "titre_en": "Carnot is Sick!",
+  "sujet_en": "Carnot",
+  "chicago": 7601,
+  "catalogues_chicago": [
+   "Delteil 25 I/II",
+   "Wittrock 12 I/I",
+   "Metzger 34 I/II",
+   "Duvigneau, Götz 24"
+  ],
+  "technique": "lithographie",
+  "periode": [
+   1864,
+   1901
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40283350k"
+   ],
+   "rijksmuseum": {
+    "200130885": "RP-P-1961-1220"
+   },
+   "met": [
+    "334387"
+   ]
+  }
+ },
+ {
+  "id": "B30",
+  "voie": "B",
+  "artiste": "Henri de Toulouse-Lautrec",
+  "titre_chicago": "The Old Gentlemen",
+  "titre_en": "The Old Gentlemen",
+  "sujet_en": "gentleman",
+  "chicago": 7115,
+  "catalogues_chicago": [
+   "Wittrock 57 I/I",
+   "Delteil 75 I/III",
+   "Duvigneau, Götz 80",
+   "Metzger 91 II/II"
+  ],
+  "technique": "lithographie",
+  "periode": [
+   1864,
+   1901
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46623356x",
+    "ark:/12148/cb46623138f"
+   ],
+   "rijksmuseum": {
+    "200476560": "RP-P-2004-783"
+   },
+   "met": [
+    "334192"
+   ]
+  }
+ }
+]

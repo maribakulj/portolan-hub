@@ -14,3 +14,16 @@ toutes peuvent être reprises.
 | 7 | Titres : anglais selon l'Art Institute of Chicago ; français et néerlandais **traduits à l'aveugle** du titre anglais par un traducteur qui n'a accès ni aux notices ni aux hypothèses. | Aucune autorité néerlandaise de titres n'a répondu : Boijmans et Teylers bloquent les robots, le RKD n'offre pas d'API ouverte, Leyde ne répond pas. Le même procédé pour les deux langues évite d'en avantager une. |
 | 8 | Numéro de catalogue : le premier que donne l'Art Institute of Chicago, cherché après le recrutement. | Extérieur aux trois sources, et disponible pour les artistes de la voie B. |
 | 9 | La seconde lecture humaine n'aura pas lieu avant la mesure. Tout résultat est donc **provisoire** et le dit. | Personne d'autre n'est disponible dans cette boucle ; Claude ne peut pas se relire lui-même et l'appeler une seconde lecture. |
+
+## Changements, avant tout envoi de demande
+
+| n° | décision | raison |
+|---|---|---|
+| 6 *bis* | Les sujets français et néerlandais viennent du même traducteur aveugle que les titres, plus de Wikidata. | Ses libellés ne sont pas des mots de recherche : « persoon uit de boerenstand » pour *paysan*, « mendiant ou mendiante ». |
+| 7 *bis* | Le traducteur donne le titre usuel s'il en connaît un, et le signale. | Traduire mot à mot « The Philosophers' Retreat » quand l'estampe s'appelle *Le Repos des philosophes* ne ressemblerait à aucune demande réelle. |
+| 8 *bis* | En voie B, le numéro est celui du catalogue que Chicago cite le plus souvent pour l'artiste. L'ancienne règle reste mesurée à part (« spécialiste-premier »). | Le premier numéro est parfois celui d'un catalogue de marchand (« Roullier »). Règle changée après lecture des notices, donc les deux sont publiées. |
+| 10 | *Melchior* de Bellange est écarté. *Carnot malade* et *Les Vieux Messieurs* de Toulouse-Lautrec complètent la voie B. | Ses deux notices à la BnF contredisent chacune un numéro du Rijksmuseum ; la règle de recrutement tranche. |
+| 11 | *Le Petit Savoyard* de Boucher est écarté, et le relevé BnF de Boucher arrêté. | L'épreuve du Met est une copie inversée : aucune œuvre de Boucher ne remplit les conditions, quoi que contienne la BnF. |
+| 12 | Une œuvre reste si une notice BnF au moins ne contredit aucun numéro ; ses autres notices restent des cibles. | *Gaspard* : la série de la BnF permute les numéros des trois rois. |
+| 13 | Pas d'analyse par célébrité. | 3 œuvres sur 50 ont un article Wikipédia (Dürer B. 77, 78 et 85), 4 si *Italian Souvenir* est bien Corot D. 5. |
+| 14 | La lecture *vocabulaire* / *description* est faite par deux lecteurs séparés ; un désaccord compte contre H2. | Une seule lecture par celui qui a écrit l'hypothèse ne vaudrait rien. Ce sont deux instances d'un modèle, pas deux personnes. |

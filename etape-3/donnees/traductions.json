@@ -1,0 +1,452 @@
+[
+ {
+  "id": "A01",
+  "titre_fr": "La Famille orientale",
+  "statut_fr": "traduit",
+  "titre_nl": "Oosterse familie",
+  "statut_nl": "traduit",
+  "sujet_fr": "famille",
+  "sujet_nl": "familie"
+ },
+ {
+  "id": "A02",
+  "titre_fr": "Le Christ au jardin des Oliviers",
+  "statut_fr": "usuel",
+  "titre_nl": "Christus in de hof van Getsemane",
+  "statut_nl": "usuel",
+  "sujet_fr": "Christ au jardin des Oliviers",
+  "sujet_nl": "Christus in de hof van Getsemane"
+ },
+ {
+  "id": "A03",
+  "titre_fr": "Némésis",
+  "statut_fr": "usuel",
+  "titre_nl": "Nemesis",
+  "statut_nl": "usuel",
+  "sujet_fr": "Némésis",
+  "sujet_nl": "Nemesis"
+ },
+ {
+  "id": "A04",
+  "titre_fr": "La Petite Fortune",
+  "statut_fr": "usuel",
+  "titre_nl": "Fortuna",
+  "statut_nl": "traduit",
+  "sujet_fr": "Fortune",
+  "sujet_nl": "Fortuna"
+ },
+ {
+  "id": "A05",
+  "titre_fr": "La Vierge couronnée par un ange",
+  "statut_fr": "usuel",
+  "titre_nl": "Madonna gekroond door een engel",
+  "statut_nl": "traduit",
+  "sujet_fr": "Madone",
+  "sujet_nl": "Madonna"
+ },
+ {
+  "id": "A06",
+  "titre_fr": "Le Paysan et sa femme au marché",
+  "statut_fr": "traduit",
+  "titre_nl": "De boer en zijn vrouw op de markt",
+  "statut_nl": "traduit",
+  "sujet_fr": "paysan",
+  "sujet_nl": "boer"
+ },
+ {
+  "id": "A07",
+  "titre_fr": "La Résurrection",
+  "statut_fr": "usuel",
+  "titre_nl": "De opstanding van Christus",
+  "statut_nl": "usuel",
+  "sujet_fr": "Résurrection",
+  "sujet_nl": "opstanding"
+ },
+ {
+  "id": "A08",
+  "titre_fr": "La Vierge au croissant à la couronne d'étoiles",
+  "statut_fr": "traduit",
+  "titre_nl": "Maria op de maansikkel met een sterrenkroon",
+  "statut_nl": "traduit",
+  "sujet_fr": "Vierge",
+  "sujet_nl": "Maria"
+ },
+ {
+  "id": "A09",
+  "titre_fr": "Joseph et la femme de Putiphar",
+  "statut_fr": "usuel",
+  "titre_nl": "Jozef en de vrouw van Potifar",
+  "statut_nl": "usuel",
+  "sujet_fr": "Joseph et la femme de Putiphar",
+  "sujet_nl": "Jozef en de vrouw van Potifar"
+ },
+ {
+  "id": "A10",
+  "titre_fr": "Le Parnasse",
+  "statut_fr": "usuel",
+  "titre_nl": "Apollo op de Parnassus, omringd door de muzen en dichters",
+  "statut_nl": "traduit",
+  "sujet_fr": "Apollon",
+  "sujet_nl": "Apollo"
+ },
+ {
+  "id": "A11",
+  "titre_fr": "Mars, Vénus et l'Amour",
+  "statut_fr": "usuel",
+  "titre_nl": "Mars, Venus en Cupido",
+  "statut_nl": "usuel",
+  "sujet_fr": "Mars",
+  "sujet_nl": "Mars"
+ },
+ {
+  "id": "A12",
+  "titre_fr": "Saint Paul prêchant à Athènes",
+  "statut_fr": "usuel",
+  "titre_nl": "De prediking van Paulus in Athene",
+  "statut_nl": "traduit",
+  "sujet_fr": "saint Paul",
+  "sujet_nl": "heilige Paulus"
+ },
+ {
+  "id": "A13",
+  "titre_fr": "L'Annonciation",
+  "statut_fr": "usuel",
+  "titre_nl": "De annunciatie",
+  "statut_nl": "usuel",
+  "sujet_fr": "Annonciation",
+  "sujet_nl": "annunciatie"
+ },
+ {
+  "id": "A14",
+  "titre_fr": "Le Lion de saint Marc",
+  "statut_fr": "usuel",
+  "titre_nl": "De leeuw van de heilige Marcus",
+  "statut_nl": "traduit",
+  "sujet_fr": "lion de saint Marc",
+  "sujet_nl": "leeuw van de heilige Marcus"
+ },
+ {
+  "id": "A15",
+  "titre_fr": "L'Aigle de saint Jean",
+  "statut_fr": "usuel",
+  "titre_nl": "De adelaar van de heilige Johannes",
+  "statut_nl": "traduit",
+  "sujet_fr": "aigle de saint Jean",
+  "sujet_nl": "adelaar van de heilige Johannes"
+ },
+ {
+  "id": "A16",
+  "titre_fr": "Sainte Véronique",
+  "statut_fr": "usuel",
+  "titre_nl": "De heilige Veronica",
+  "statut_nl": "usuel",
+  "sujet_fr": "sainte Véronique",
+  "sujet_nl": "heilige Veronica"
+ },
+ {
+  "id": "A17",
+  "titre_fr": "La Troisième Vierge sage",
+  "statut_fr": "usuel",
+  "titre_nl": "De derde wijze maagd",
+  "statut_nl": "traduit",
+  "sujet_fr": "vierge sage",
+  "sujet_nl": "wijze maagd"
+ },
+ {
+  "id": "A18",
+  "titre_fr": "La Fuite en Égypte",
+  "statut_fr": "usuel",
+  "titre_nl": "De vlucht naar Egypte",
+  "statut_nl": "usuel",
+  "sujet_fr": "Fuite en Égypte",
+  "sujet_nl": "vlucht naar Egypte"
+ },
+ {
+  "id": "A19",
+  "titre_fr": "La Nativité",
+  "statut_fr": "usuel",
+  "titre_nl": "De geboorte van Christus",
+  "statut_nl": "usuel",
+  "sujet_fr": "Nativité",
+  "sujet_nl": "geboorte van Christus"
+ },
+ {
+  "id": "A20",
+  "titre_fr": "L'Adoration des Mages",
+  "statut_fr": "usuel",
+  "titre_nl": "De aanbidding der koningen",
+  "statut_nl": "usuel",
+  "sujet_fr": "Adoration des Mages",
+  "sujet_nl": "aanbidding der koningen"
+ },
+ {
+  "id": "B01",
+  "titre_fr": "Le Repos des philosophes",
+  "statut_fr": "usuel",
+  "titre_nl": "De rustplaats van de filosofen",
+  "statut_nl": "traduit",
+  "sujet_fr": "philosophe",
+  "sujet_nl": "filosoof"
+ },
+ {
+  "id": "B02",
+  "titre_fr": "Environs de Rome",
+  "statut_fr": "usuel",
+  "titre_nl": "Omgeving van Rome",
+  "statut_nl": "traduit",
+  "sujet_fr": "Rome",
+  "sujet_nl": "Rome"
+ },
+ {
+  "id": "B03",
+  "titre_fr": "Sapho",
+  "statut_fr": "usuel",
+  "titre_nl": "Sappho",
+  "statut_nl": "traduit",
+  "sujet_fr": "Sappho",
+  "sujet_nl": "Sappho"
+ },
+ {
+  "id": "B04",
+  "titre_fr": "Souvenir d'Italie",
+  "statut_fr": "usuel",
+  "titre_nl": "Herinnering aan Italië",
+  "statut_nl": "traduit",
+  "sujet_fr": "Italie",
+  "sujet_nl": "Italië"
+ },
+ {
+  "id": "B05",
+  "titre_fr": "Portrait de Meryon de profil",
+  "statut_fr": "traduit",
+  "titre_nl": "Portret van Meryon en profil",
+  "statut_nl": "traduit",
+  "sujet_fr": "Meryon",
+  "sujet_nl": "Meryon"
+ },
+ {
+  "id": "B06",
+  "titre_fr": "Le Mendiant obèse aux yeux baissés",
+  "statut_fr": "traduit",
+  "titre_nl": "De zwaarlijvige bedelaar met neergeslagen ogen",
+  "statut_nl": "traduit",
+  "sujet_fr": "mendiant",
+  "sujet_nl": "bedelaar"
+ },
+ {
+  "id": "B07",
+  "titre_fr": "La Dame à la petite coiffe relevée",
+  "statut_fr": "traduit",
+  "titre_nl": "De dame met het opstaande mutsje",
+  "statut_nl": "traduit",
+  "sujet_fr": "dame",
+  "sujet_nl": "dame"
+ },
+ {
+  "id": "B08",
+  "titre_fr": "Scène de pillage",
+  "statut_fr": "traduit",
+  "titre_nl": "Plunderingsscène",
+  "statut_nl": "traduit",
+  "sujet_fr": "pillage",
+  "sujet_nl": "plundering"
+ },
+ {
+  "id": "B09",
+  "titre_fr": "Le Bûcher",
+  "statut_fr": "usuel",
+  "titre_nl": "De brandstapel",
+  "statut_nl": "traduit",
+  "sujet_fr": "bûcher",
+  "sujet_nl": "brandstapel"
+ },
+ {
+  "id": "B10",
+  "titre_fr": "La Baratteuse",
+  "statut_fr": "usuel",
+  "titre_nl": "Karnende vrouw",
+  "statut_nl": "traduit",
+  "sujet_fr": "barattage",
+  "sujet_nl": "karnen"
+ },
+ {
+  "id": "B11",
+  "titre_fr": "La Gardeuse d'oies",
+  "statut_fr": "usuel",
+  "titre_nl": "De ganzenhoedster",
+  "statut_nl": "traduit",
+  "sujet_fr": "oie",
+  "sujet_nl": "gans"
+ },
+ {
+  "id": "B12",
+  "titre_fr": "La Bouillie",
+  "statut_fr": "usuel",
+  "titre_nl": "Vrouw die haar kind voedt",
+  "statut_nl": "traduit",
+  "sujet_fr": "nourrir un enfant",
+  "sujet_nl": "kind voeden"
+ },
+ {
+  "id": "B13",
+  "titre_fr": "La Cardeuse",
+  "statut_fr": "usuel",
+  "titre_nl": "De wolkaardster",
+  "statut_nl": "traduit",
+  "sujet_fr": "cardeuse de laine",
+  "sujet_nl": "wolkaardster"
+ },
+ {
+  "id": "B14",
+  "titre_fr": "Eva Gonzalès de profil, tournée vers la gauche",
+  "statut_fr": "traduit",
+  "titre_nl": "Eva Gonzalès en profil, naar links gewend",
+  "statut_nl": "traduit",
+  "sujet_fr": "Eva Gonzalès",
+  "sujet_nl": "Eva Gonzalès"
+ },
+ {
+  "id": "B15",
+  "titre_fr": "Berthe Morisot",
+  "statut_fr": "usuel",
+  "titre_nl": "Berthe Morisot",
+  "statut_nl": "usuel",
+  "sujet_fr": "Berthe Morisot",
+  "sujet_nl": "Berthe Morisot"
+ },
+ {
+  "id": "B16",
+  "titre_fr": "Les Petits Cavaliers",
+  "statut_fr": "usuel",
+  "titre_nl": "De kleine cavaliers",
+  "statut_nl": "traduit",
+  "sujet_fr": "cavalier",
+  "sujet_nl": "cavalier"
+ },
+ {
+  "id": "B17",
+  "titre_fr": "L'Acteur tragique (Rouvière dans le rôle d'Hamlet)",
+  "statut_fr": "usuel",
+  "titre_nl": "De tragische acteur (Rouvière in de rol van Hamlet)",
+  "statut_nl": "traduit",
+  "sujet_fr": "Rouvière",
+  "sujet_nl": "Rouvière"
+ },
+ {
+  "id": "B18",
+  "titre_fr": "Satyres dansant",
+  "statut_fr": "traduit",
+  "titre_nl": "Dansende saters",
+  "statut_nl": "traduit",
+  "sujet_fr": "satyre",
+  "sujet_nl": "sater"
+ },
+ {
+  "id": "B19",
+  "titre_fr": "Nymphe assise sur les mains de deux satyres",
+  "statut_fr": "traduit",
+  "titre_nl": "Nimf zittend op de handen van twee saters",
+  "statut_nl": "traduit",
+  "sujet_fr": "nymphe",
+  "sujet_nl": "nimf"
+ },
+ {
+  "id": "B20",
+  "titre_fr": "Le Petit Parc",
+  "statut_fr": "usuel",
+  "titre_nl": "Het kleine park",
+  "statut_nl": "traduit",
+  "sujet_fr": "parc",
+  "sujet_nl": "park"
+ },
+ {
+  "id": "B21",
+  "titre_fr": "Nymphe chevauchant le dos d'un satyre",
+  "statut_fr": "traduit",
+  "titre_nl": "Nimf rijdend op de rug van een sater",
+  "statut_nl": "traduit",
+  "sujet_fr": "nymphe",
+  "sujet_nl": "nimf"
+ },
+ {
+  "id": "B22",
+  "titre_fr": "La Sortie du bain",
+  "statut_fr": "usuel",
+  "titre_nl": "Uit het bad stappend",
+  "statut_nl": "traduit",
+  "sujet_fr": "bain",
+  "sujet_nl": "bad"
+ },
+ {
+  "id": "B23",
+  "titre_fr": "Sur la scène III",
+  "statut_fr": "traduit",
+  "titre_nl": "Op het toneel III",
+  "statut_nl": "traduit",
+  "sujet_fr": "scène",
+  "sujet_nl": "toneel"
+ },
+ {
+  "id": "B24",
+  "titre_fr": "Mary Cassatt au Louvre : musée des Antiques",
+  "statut_fr": "usuel",
+  "titre_nl": "Mary Cassatt in het Louvre: de Etruskische galerij",
+  "statut_nl": "traduit",
+  "sujet_fr": "Mary Cassatt",
+  "sujet_nl": "Mary Cassatt"
+ },
+ {
+  "id": "B25",
+  "titre_fr": "Mary Cassatt au Louvre : la peinture",
+  "statut_fr": "usuel",
+  "titre_nl": "Mary Cassatt in de schilderijengalerij van het Louvre",
+  "statut_nl": "traduit",
+  "sujet_fr": "Mary Cassatt",
+  "sujet_nl": "Mary Cassatt"
+ },
+ {
+  "id": "B26",
+  "titre_fr": "Gaspard, roi de Tarse",
+  "statut_fr": "traduit",
+  "titre_nl": "Caspar, koning van Tarsus",
+  "statut_nl": "traduit",
+  "sujet_fr": "Gaspard",
+  "sujet_nl": "Caspar"
+ },
+ {
+  "id": "B27",
+  "titre_fr": "La Vierge à l'Enfant avec une quenouille et un ange",
+  "statut_fr": "traduit",
+  "titre_nl": "Maria met kind, met spinrokken en een engel",
+  "statut_nl": "traduit",
+  "sujet_fr": "Vierge à l'Enfant",
+  "sujet_nl": "Maria met kind"
+ },
+ {
+  "id": "B28",
+  "titre_fr": "Le Martyre de sainte Lucie",
+  "statut_fr": "usuel",
+  "titre_nl": "De marteldood van de heilige Lucia",
+  "statut_nl": "traduit",
+  "sujet_fr": "sainte Lucie",
+  "sujet_nl": "heilige Lucia"
+ },
+ {
+  "id": "B29",
+  "titre_fr": "Carnot malade !",
+  "statut_fr": "usuel",
+  "titre_nl": "Carnot is ziek!",
+  "statut_nl": "traduit",
+  "sujet_fr": "Carnot",
+  "sujet_nl": "Carnot"
+ },
+ {
+  "id": "B30",
+  "titre_fr": "Les Vieux Messieurs",
+  "statut_fr": "usuel",
+  "titre_nl": "De oude heren",
+  "statut_nl": "traduit",
+  "sujet_fr": "monsieur",
+  "sujet_nl": "heer"
+ }
+]

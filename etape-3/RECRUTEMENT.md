@@ -22,3 +22,18 @@ La condition 3 favorise les œuvres largement conservées : c'est une limite de 
 
 **Célébrité.** Une œuvre est « célèbre » si elle a un article Wikipédia dans une langue quelconque, d'après Wikidata. La répartition est constatée,
 pas forcée.
+
+## Résultat
+
+Cinquante œuvres : `donnees/oeuvres.json`. Voie A : 8 Dürer, 4 Raimondi, 8 Schongauer. Voie B : Corot 4, Bracquemond 1, Callot 4, Millet 4, Manet 4,
+Fragonard 4, Degas 4, Bellange 3, Toulouse-Lautrec 2. Boucher, Denis, Bonnet, Robert et Bosse n'ont donné aucune œuvre remplissant les conditions ;
+Nanteuil et les suivants n'ont pas été atteints.
+
+Chaque œuvre a au moins une paire Rijksmuseum-Met contrôlée sur les images. Deux erreurs ont été rattrapées ainsi : une planche de *Misères de la
+guerre* prise pour une autre, et une copie inversée du *Petit Savoyard*. Chicago bloque ses images aux programmes : sa notice est rapprochée par le
+titre, le numéro et les dimensions seulement. Une partie des épreuves supplémentaires du Met, dont cinq sans image publiée, est retenue sur le titre, l'état et les dimensions.
+
+**Le repérage s'est fait par les mots des titres** : une œuvre dont les titres ne se ressemblent pas d'une source à l'autre a pu échapper. Ce biais
+favorise les œuvres trouvables. Une œuvre d'abord manquée (*Les Vieux Messieurs*) a été retrouvée en relisant la liste dans l'ordre.
+
+**Personne d'autre que Claude n'a relu ces appariements.**

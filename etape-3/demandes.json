@@ -1,0 +1,1934 @@
+[
+ {
+  "oeuvre": "A01",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "La Famille orientale",
+   "en": "Oriental Family",
+   "nl": "Oosterse familie"
+  },
+  "sujet": {
+   "fr": "famille",
+   "en": "family",
+   "nl": "familie"
+  },
+  "reference": "Bartsch 85",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42058265v"
+   ],
+   "rijksmuseum": {
+    "200122312": "RP-P-OB-1251"
+   },
+   "met": [
+    "391071",
+    "373906"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A02",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "Le Christ au jardin des Oliviers",
+   "en": "Agony in the Garden",
+   "nl": "Christus in de hof van Getsemane"
+  },
+  "sujet": {
+   "fr": "Christ au jardin des Oliviers",
+   "en": "Agony in the Garden",
+   "nl": "Christus in de hof van Getsemane"
+  },
+  "reference": "Bartsch 19",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420539240"
+   ],
+   "rijksmuseum": {
+    "200122229": "RP-P-OB-1175"
+   },
+   "met": [
+    "391235",
+    "391236",
+    "391237",
+    "359960"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A03",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "Némésis",
+   "en": "Nemesis",
+   "nl": "Nemesis"
+  },
+  "sujet": {
+   "fr": "Némésis",
+   "en": "Nemesis",
+   "nl": "Nemesis"
+  },
+  "reference": "Bartsch 77",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42057928b"
+   ],
+   "rijksmuseum": {
+    "200122301": "RP-P-OB-1240",
+    "200122302": "RP-P-OB-1241",
+    "200122303": "RP-P-OB-1242"
+   },
+   "met": [
+    "391109",
+    "391110",
+    "391111",
+    "391112",
+    "359998"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A04",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "La Petite Fortune",
+   "en": "Fortune",
+   "nl": "Fortuna"
+  },
+  "sujet": {
+   "fr": "Fortune",
+   "en": "Fortune",
+   "nl": "Fortuna"
+  },
+  "reference": "Bartsch 78",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42057912z"
+   ],
+   "rijksmuseum": {
+    "200122304": "RP-P-OB-1243",
+    "200122305": "RP-P-OB-1244"
+   },
+   "met": [
+    "391051"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A05",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "La Vierge couronnée par un ange",
+   "en": "Madonna Crowned by One Angel",
+   "nl": "Madonna gekroond door een engel"
+  },
+  "sujet": {
+   "fr": "Madone",
+   "en": "Madonna",
+   "nl": "Madonna"
+  },
+  "reference": "Bartsch 37",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420563738"
+   ],
+   "rijksmuseum": {
+    "200122251": "RP-P-OB-1196"
+   },
+   "met": [
+    "391267",
+    "391268"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A06",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "Le Paysan et sa femme au marché",
+   "en": "The Peasant and His Wife at Market",
+   "nl": "De boer en zijn vrouw op de markt"
+  },
+  "sujet": {
+   "fr": "paysan",
+   "en": "peasant",
+   "nl": "boer"
+  },
+  "reference": "Bartsch 89",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42058739p"
+   ],
+   "rijksmuseum": {
+    "200122317": "RP-P-OB-1256"
+   },
+   "met": [
+    "391271",
+    "391272"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A07",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "La Résurrection",
+   "en": "Resurrection",
+   "nl": "De opstanding van Christus"
+  },
+  "sujet": {
+   "fr": "Résurrection",
+   "en": "Resurrection",
+   "nl": "opstanding"
+  },
+  "reference": "Bartsch 17",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420539031"
+   ],
+   "rijksmuseum": {
+    "200122227": "RP-P-OB-1173"
+   },
+   "met": [
+    "391166",
+    "391175",
+    "391192"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A08",
+  "voie": "A",
+  "artiste": {
+   "fr": "Albrecht Dürer",
+   "en": "Albrecht Dürer",
+   "nl": "Albrecht Dürer"
+  },
+  "titre": {
+   "fr": "La Vierge au croissant à la couronne d'étoiles",
+   "en": "The Virgin on the Crescent with a Crown of Stars",
+   "nl": "Maria op de maansikkel met een sterrenkroon"
+  },
+  "sujet": {
+   "fr": "Vierge",
+   "en": "Virgin",
+   "nl": "Maria"
+  },
+  "reference": "Bartsch 31",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1471,
+   1528
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42055973p",
+    "ark:/12148/cb420559892",
+    "ark:/12148/cb420790111"
+   ],
+   "rijksmuseum": {
+    "200122244": "RP-P-OB-1189"
+   },
+   "met": [
+    "389983",
+    "391131"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A09",
+  "voie": "A",
+  "artiste": {
+   "fr": "Marcantonio Raimondi",
+   "en": "Marcantonio Raimondi",
+   "nl": "Marcantonio Raimondi"
+  },
+  "titre": {
+   "fr": "Joseph et la femme de Putiphar",
+   "en": "Joseph and Potiphar's Wife",
+   "nl": "Jozef en de vrouw van Potifar"
+  },
+  "sujet": {
+   "fr": "Joseph et la femme de Putiphar",
+   "en": "Joseph and Potiphar's wife",
+   "nl": "Jozef en de vrouw van Potifar"
+  },
+  "reference": "Bartsch 9",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42118925w",
+    "ark:/12148/cb42118936j"
+   ],
+   "rijksmuseum": {
+    "200123475": "RP-P-OB-11.737",
+    "200123476": "RP-P-OB-11.736"
+   },
+   "met": [
+    "342525"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A10",
+  "voie": "A",
+  "artiste": {
+   "fr": "Marcantonio Raimondi",
+   "en": "Marcantonio Raimondi",
+   "nl": "Marcantonio Raimondi"
+  },
+  "titre": {
+   "fr": "Le Parnasse",
+   "en": "Apollo on Parnassus, Surrounded by the Muses and Poets",
+   "nl": "Apollo op de Parnassus, omringd door de muzen en dichters"
+  },
+  "sujet": {
+   "fr": "Apollon",
+   "en": "Apollo",
+   "nl": "Apollo"
+  },
+  "reference": "Bartsch 247",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42121279d"
+   ],
+   "rijksmuseum": {
+    "200123922": "RP-P-OB-12.130"
+   },
+   "met": [
+    "345268",
+    "345269"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A11",
+  "voie": "A",
+  "artiste": {
+   "fr": "Marcantonio Raimondi",
+   "en": "Marcantonio Raimondi",
+   "nl": "Marcantonio Raimondi"
+  },
+  "titre": {
+   "fr": "Mars, Vénus et l'Amour",
+   "en": "Mars, Venus, and Cupid",
+   "nl": "Mars, Venus en Cupido"
+  },
+  "sujet": {
+   "fr": "Mars",
+   "en": "Mars",
+   "nl": "Mars"
+  },
+  "reference": "Bartsch 345",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb421219540",
+    "ark:/12148/cb42121907g"
+   ],
+   "rijksmuseum": {
+    "200123734": "RP-P-H-T-86"
+   },
+   "met": [
+    "342607",
+    "342608"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A12",
+  "voie": "A",
+  "artiste": {
+   "fr": "Marcantonio Raimondi",
+   "en": "Marcantonio Raimondi",
+   "nl": "Marcantonio Raimondi"
+  },
+  "titre": {
+   "fr": "Saint Paul prêchant à Athènes",
+   "en": "Saint Paul Preaching at Athens",
+   "nl": "De prediking van Paulus in Athene"
+  },
+  "sujet": {
+   "fr": "saint Paul",
+   "en": "Saint Paul",
+   "nl": "heilige Paulus"
+  },
+  "reference": "Bartsch 44",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1480,
+   1534
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb421204562"
+   ],
+   "rijksmuseum": {
+    "200123901": "RP-P-OB-12.113",
+    "200123902": "RP-P-OB-12.114"
+   },
+   "met": [
+    "342755"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A13",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "L'Annonciation",
+   "en": "The Annunciation",
+   "nl": "De annunciatie"
+  },
+  "sujet": {
+   "fr": "Annonciation",
+   "en": "Annunciation",
+   "nl": "annunciatie"
+  },
+  "reference": "Bartsch 3",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420613649"
+   ],
+   "rijksmuseum": {
+    "200119283": "RP-P-OB-995"
+   },
+   "met": [
+    "366981"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A14",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "Le Lion de saint Marc",
+   "en": "The Lion of Saint Mark",
+   "nl": "De leeuw van de heilige Marcus"
+  },
+  "sujet": {
+   "fr": "lion de saint Marc",
+   "en": "Lion of Saint Mark",
+   "nl": "leeuw van de heilige Marcus"
+  },
+  "reference": "Bartsch 74",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42064624m"
+   ],
+   "rijksmuseum": {
+    "200119347": "RP-P-OB-1056"
+   },
+   "met": [
+    "356501"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A15",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "L'Aigle de saint Jean",
+   "en": "The Eagle of St. John",
+   "nl": "De adelaar van de heilige Johannes"
+  },
+  "sujet": {
+   "fr": "aigle de saint Jean",
+   "en": "Eagle of Saint John",
+   "nl": "adelaar van de heilige Johannes"
+  },
+  "reference": "Bartsch 76",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420675660"
+   ],
+   "rijksmuseum": {
+    "200119349": "RP-P-OB-1058"
+   },
+   "met": [
+    "356498"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A16",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "Sainte Véronique",
+   "en": "St. Veronica",
+   "nl": "De heilige Veronica"
+  },
+  "sujet": {
+   "fr": "sainte Véronique",
+   "en": "Saint Veronica",
+   "nl": "heilige Veronica"
+  },
+  "reference": "Bartsch 66",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb420643103"
+   ],
+   "rijksmuseum": {
+    "200119341": "RP-P-OB-1050"
+   },
+   "met": [
+    "367043"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A17",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "La Troisième Vierge sage",
+   "en": "The Third Wise Virgin",
+   "nl": "De derde wijze maagd"
+  },
+  "sujet": {
+   "fr": "vierge sage",
+   "en": "wise virgin",
+   "nl": "wijze maagd"
+  },
+  "reference": "Bartsch 79",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42067589n"
+   ],
+   "rijksmuseum": {
+    "200119351": "RP-P-OB-1060"
+   },
+   "met": [
+    "367026",
+    "367027"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A18",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "La Fuite en Égypte",
+   "en": "The Flight into Egypt",
+   "nl": "De vlucht naar Egypte"
+  },
+  "sujet": {
+   "fr": "Fuite en Égypte",
+   "en": "Flight into Egypt",
+   "nl": "vlucht naar Egypte"
+  },
+  "reference": "Bartsch 7",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42061533k"
+   ],
+   "rijksmuseum": {
+    "200119287": "RP-P-OB-998"
+   },
+   "met": [
+    "336159"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A19",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "La Nativité",
+   "en": "The Nativity",
+   "nl": "De geboorte van Christus"
+  },
+  "sujet": {
+   "fr": "Nativité",
+   "en": "Nativity",
+   "nl": "geboorte van Christus"
+  },
+  "reference": "Bartsch 5",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42061415c"
+   ],
+   "rijksmuseum": {
+    "200119285": "RP-P-OB-997"
+   },
+   "met": [
+    "338741"
+   ]
+  }
+ },
+ {
+  "oeuvre": "A20",
+  "voie": "A",
+  "artiste": {
+   "fr": "Martin Schongauer",
+   "en": "Martin Schongauer",
+   "nl": "Martin Schongauer"
+  },
+  "titre": {
+   "fr": "L'Adoration des Mages",
+   "en": "The Adoration of the Magi",
+   "nl": "De aanbidding der koningen"
+  },
+  "sujet": {
+   "fr": "Adoration des Mages",
+   "en": "Adoration of the Magi",
+   "nl": "aanbidding der koningen"
+  },
+  "reference": "Bartsch 6",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1430,
+   1491
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42061494h",
+    "ark:/12148/cb42061449p"
+   ],
+   "rijksmuseum": {
+    "200119286": "RP-P-1924-734"
+   },
+   "met": [
+    "366983"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B01",
+  "voie": "B",
+  "artiste": {
+   "fr": "Camille Corot",
+   "en": "Jean-Baptiste Camille Corot",
+   "nl": "Jean-Baptiste Corot"
+  },
+  "titre": {
+   "fr": "Le Repos des philosophes",
+   "en": "The Philosophers' Retreat",
+   "nl": "De rustplaats van de filosofen"
+  },
+  "sujet": {
+   "fr": "philosophe",
+   "en": "philosopher",
+   "nl": "filosoof"
+  },
+  "reference": "Delteil 25",
+  "reference_premiere": null,
+  "role": "lithographe",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb476546511",
+    "ark:/12148/cb476545287"
+   ],
+   "rijksmuseum": {
+    "200130753": "RP-P-1958-148"
+   },
+   "met": [
+    "387955"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B02",
+  "voie": "B",
+  "artiste": {
+   "fr": "Camille Corot",
+   "en": "Jean-Baptiste Camille Corot",
+   "nl": "Jean-Baptiste Corot"
+  },
+  "titre": {
+   "fr": "Environs de Rome",
+   "en": "Outskirts of Rome",
+   "nl": "Omgeving van Rome"
+  },
+  "sujet": {
+   "fr": "Rome",
+   "en": "Rome",
+   "nl": "Rome"
+  },
+  "reference": "Delteil 6",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47471901n",
+    "ark:/12148/cb476457938"
+   ],
+   "rijksmuseum": {
+    "200130757": "RP-P-1944-2765"
+   },
+   "met": [
+    "387923",
+    "350455",
+    "387929",
+    "387987"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B03",
+  "voie": "B",
+  "artiste": {
+   "fr": "Camille Corot",
+   "en": "Jean-Baptiste Camille Corot",
+   "nl": "Jean-Baptiste Corot"
+  },
+  "titre": {
+   "fr": "Sapho",
+   "en": "Sappho",
+   "nl": "Sappho"
+  },
+  "sujet": {
+   "fr": "Sappho",
+   "en": "Sappho",
+   "nl": "Sappho"
+  },
+  "reference": "Delteil 24",
+  "reference_premiere": null,
+  "role": "lithographe",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb474779075"
+   ],
+   "rijksmuseum": {
+    "200130758": "RP-P-1964-636"
+   },
+   "met": [
+    "387930"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B04",
+  "voie": "B",
+  "artiste": {
+   "fr": "Camille Corot",
+   "en": "Jean-Baptiste Camille Corot",
+   "nl": "Jean-Baptiste Corot"
+  },
+  "titre": {
+   "fr": "Souvenir d'Italie",
+   "en": "Souvenir of Italy",
+   "nl": "Herinnering aan Italië"
+  },
+  "sujet": {
+   "fr": "Italie",
+   "en": "Italy",
+   "nl": "Italië"
+  },
+  "reference": "Delteil 5",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1796,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47471523v",
+    "ark:/12148/cb47645467w"
+   ],
+   "rijksmuseum": {
+    "200130754": "RP-P-1944-2764",
+    "200130755": "RP-P-1960-524",
+    "200130756": "RP-P-1940-229"
+   },
+   "met": [
+    "387924",
+    "363027"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B05",
+  "voie": "B",
+  "artiste": {
+   "fr": "Félix Bracquemond",
+   "en": "Félix Bracquemond",
+   "nl": "Félix Bracquemond"
+  },
+  "titre": {
+   "fr": "Portrait de Meryon de profil",
+   "en": "Portrait of Meryon in Profile",
+   "nl": "Portret van Meryon en profil"
+  },
+  "sujet": {
+   "fr": "Meryon",
+   "en": "Meryon",
+   "nl": "Meryon"
+  },
+  "reference": "Beraldi 78",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1833,
+   1914
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42070455k",
+    "ark:/12148/cb44338329n"
+   ],
+   "rijksmuseum": {
+    "200130783": "RP-P-1985-495"
+   },
+   "met": [
+    "371667"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B06",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jacques Callot",
+   "en": "Jacques Callot",
+   "nl": "Jacques Callot"
+  },
+  "titre": {
+   "fr": "Le Mendiant obèse aux yeux baissés",
+   "en": "The Obese Beggar with Lowered Eyes",
+   "nl": "De zwaarlijvige bedelaar met neergeslagen ogen"
+  },
+  "sujet": {
+   "fr": "mendiant",
+   "en": "beggar",
+   "nl": "bedelaar"
+  },
+  "reference": "Lieure 499",
+  "reference_premiere": "Meaume 705",
+  "role": "graveur",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42570964s"
+   ],
+   "rijksmuseum": {
+    "200129739": "RP-P-OB-20.930"
+   },
+   "met": [
+    "418974",
+    "421764",
+    "422371"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B07",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jacques Callot",
+   "en": "Jacques Callot",
+   "nl": "Jacques Callot"
+  },
+  "titre": {
+   "fr": "La Dame à la petite coiffe relevée",
+   "en": "The Lady with the Small Raised Cap",
+   "nl": "De dame met het opstaande mutsje"
+  },
+  "sujet": {
+   "fr": "dame",
+   "en": "lady",
+   "nl": "dame"
+  },
+  "reference": "Lieure 549",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb425731889"
+   ],
+   "rijksmuseum": {
+    "200129708": "RP-P-OB-20.909"
+   },
+   "met": [
+    "419029",
+    "421871",
+    "422232"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B08",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jacques Callot",
+   "en": "Jacques Callot",
+   "nl": "Jacques Callot"
+  },
+  "titre": {
+   "fr": "Scène de pillage",
+   "en": "Scene of Pillage",
+   "nl": "Plunderingsscène"
+  },
+  "sujet": {
+   "fr": "pillage",
+   "en": "pillage",
+   "nl": "plundering"
+  },
+  "reference": "Lieure 1342",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42636583r"
+   ],
+   "rijksmuseum": {
+    "200129425": "RP-P-OB-20.655",
+    "200129426": "RP-P-OB-20.672"
+   },
+   "met": [
+    "420790",
+    "420791",
+    "415984",
+    "420807",
+    "422384"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B09",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jacques Callot",
+   "en": "Jacques Callot",
+   "nl": "Jacques Callot"
+  },
+  "titre": {
+   "fr": "Le Bûcher",
+   "en": "The Stake",
+   "nl": "De brandstapel"
+  },
+  "sujet": {
+   "fr": "bûcher",
+   "en": "stake",
+   "nl": "brandstapel"
+  },
+  "reference": "Lieure 1351",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1592,
+   1635
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb426375861"
+   ],
+   "rijksmuseum": {
+    "200129444": "RP-P-OB-20.681",
+    "200129443": "RP-P-OB-20.664"
+   },
+   "met": [
+    "420845",
+    "416035",
+    "420866",
+    "420869",
+    "420871",
+    "422393"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B10",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-François Millet",
+   "en": "Jean-François Millet",
+   "nl": "Jean-François Millet"
+  },
+  "titre": {
+   "fr": "La Baratteuse",
+   "en": "A Woman Churning",
+   "nl": "Karnende vrouw"
+  },
+  "sujet": {
+   "fr": "barattage",
+   "en": "churning",
+   "nl": "karnen"
+  },
+  "reference": "Lebrun 11",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40326254b",
+    "ark:/12148/cb43763294s",
+    "ark:/12148/cb437632687"
+   ],
+   "rijksmuseum": {
+    "200419365": "RP-P-1993-93"
+   },
+   "met": [
+    "371525",
+    "371478"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B11",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-François Millet",
+   "en": "Jean-François Millet",
+   "nl": "Jean-François Millet"
+  },
+  "titre": {
+   "fr": "La Gardeuse d'oies",
+   "en": "A Girl Minding Geese",
+   "nl": "De ganzenhoedster"
+  },
+  "sujet": {
+   "fr": "oie",
+   "en": "goose",
+   "nl": "gans"
+  },
+  "reference": "Lebrun 17",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40326378m"
+   ],
+   "rijksmuseum": {
+    "200130836": "RP-P-1954-4"
+   },
+   "met": [
+    "371503"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B12",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-François Millet",
+   "en": "Jean-François Millet",
+   "nl": "Jean-François Millet"
+  },
+  "titre": {
+   "fr": "La Bouillie",
+   "en": "Woman Feeding Her Child",
+   "nl": "Vrouw die haar kind voedt"
+  },
+  "sujet": {
+   "fr": "nourrir un enfant",
+   "en": "feeding a child",
+   "nl": "kind voeden"
+  },
+  "reference": "Lebrun 18",
+  "reference_premiere": "Delteil 17",
+  "role": "graveur",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40326030s",
+    "ark:/12148/cb43764355d"
+   ],
+   "rijksmuseum": {
+    "200130837": "RP-P-1950-807"
+   },
+   "met": [
+    "371479",
+    "371485",
+    "371521"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B13",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-François Millet",
+   "en": "Jean-François Millet",
+   "nl": "Jean-François Millet"
+  },
+  "titre": {
+   "fr": "La Cardeuse",
+   "en": "The Wool-Carder",
+   "nl": "De wolkaardster"
+  },
+  "sujet": {
+   "fr": "cardeuse de laine",
+   "en": "wool carder",
+   "nl": "wolkaardster"
+  },
+  "reference": "Lebrun 16",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1814,
+   1875
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb403260256",
+    "ark:/12148/cb437638426"
+   ],
+   "rijksmuseum": {
+    "200130835": "RP-P-1939-464"
+   },
+   "met": [
+    "371524",
+    "371523"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B14",
+  "voie": "B",
+  "artiste": {
+   "fr": "Édouard Manet",
+   "en": "Édouard Manet",
+   "nl": "Édouard Manet"
+  },
+  "titre": {
+   "fr": "Eva Gonzalès de profil, tournée vers la gauche",
+   "en": "Profile of Eva Gonzales, Turned to the Left",
+   "nl": "Eva Gonzalès en profil, naar links gewend"
+  },
+  "sujet": {
+   "fr": "Eva Gonzalès",
+   "en": "Eva Gonzalès",
+   "nl": "Eva Gonzalès"
+  },
+  "reference": "Moreau-Nélaton 44",
+  "reference_premiere": "Guérin 57",
+  "role": "graveur",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47026065w",
+    "ark:/12148/cb470263542"
+   ],
+   "rijksmuseum": {
+    "200130850": "RP-P-OB-4889",
+    "2009093": "RP-P-1954-245"
+   },
+   "met": [
+    "337555"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B15",
+  "voie": "B",
+  "artiste": {
+   "fr": "Édouard Manet",
+   "en": "Édouard Manet",
+   "nl": "Édouard Manet"
+  },
+  "titre": {
+   "fr": "Berthe Morisot",
+   "en": "Berthe Morisot",
+   "nl": "Berthe Morisot"
+  },
+  "sujet": {
+   "fr": "Berthe Morisot",
+   "en": "Berthe Morisot",
+   "nl": "Berthe Morisot"
+  },
+  "reference": "Moreau-Nélaton 41",
+  "reference_premiere": "Harris 75",
+  "role": "graveur",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb47026593h"
+   ],
+   "rijksmuseum": {
+    "200130852": "RP-P-OB-4888"
+   },
+   "met": [
+    "337556",
+    "337557"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B16",
+  "voie": "B",
+  "artiste": {
+   "fr": "Édouard Manet",
+   "en": "Édouard Manet",
+   "nl": "Édouard Manet"
+  },
+  "titre": {
+   "fr": "Les Petits Cavaliers",
+   "en": "The Little Cavaliers",
+   "nl": "De kleine cavaliers"
+  },
+  "sujet": {
+   "fr": "cavalier",
+   "en": "cavalier",
+   "nl": "cavalier"
+  },
+  "reference": "Moreau-Nélaton 5",
+  "reference_premiere": "Guérin 8",
+  "role": "graveur",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46991649z",
+    "ark:/12148/cb46991783d",
+    "ark:/12148/cb46991876d"
+   ],
+   "rijksmuseum": {
+    "200130843": "RP-P-1950-422"
+   },
+   "met": [
+    "337545",
+    "337547"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B17",
+  "voie": "B",
+  "artiste": {
+   "fr": "Édouard Manet",
+   "en": "Édouard Manet",
+   "nl": "Édouard Manet"
+  },
+  "titre": {
+   "fr": "L'Acteur tragique (Rouvière dans le rôle d'Hamlet)",
+   "en": "The Tragic Actor (Rouvière in the role of Hamlet)",
+   "nl": "De tragische acteur (Rouvière in de rol van Hamlet)"
+  },
+  "sujet": {
+   "fr": "Rouvière",
+   "en": "Rouvière",
+   "nl": "Rouvière"
+  },
+  "reference": "Moreau-Nélaton 38",
+  "reference_premiere": "Guérin 44",
+  "role": "graveur",
+  "periode": [
+   1832,
+   1883
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb467649993",
+    "ark:/12148/cb46764931g"
+   ],
+   "rijksmuseum": {
+    "200130847": "RP-P-1947-1"
+   },
+   "met": [
+    "337572"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B18",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-Honoré Fragonard",
+   "en": "Jean-Honoré Fragonard",
+   "nl": "Jean-Honoré Fragonard"
+  },
+  "titre": {
+   "fr": "Satyres dansant",
+   "en": "Satyrs Dancing",
+   "nl": "Dansende saters"
+  },
+  "sujet": {
+   "fr": "satyre",
+   "en": "satyr",
+   "nl": "sater"
+  },
+  "reference": "Wildenstein 6",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb445575360",
+    "ark:/12148/cb44557535n"
+   ],
+   "rijksmuseum": {
+    "200130256": "RP-P-1969-233"
+   },
+   "met": [
+    "334644",
+    "369314"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B19",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-Honoré Fragonard",
+   "en": "Jean-Honoré Fragonard",
+   "nl": "Jean-Honoré Fragonard"
+  },
+  "titre": {
+   "fr": "Nymphe assise sur les mains de deux satyres",
+   "en": "Nymph Sitting on the Hands of Two Satyrs",
+   "nl": "Nimf zittend op de handen van twee saters"
+  },
+  "sujet": {
+   "fr": "nymphe",
+   "en": "nymph",
+   "nl": "nimf"
+  },
+  "reference": "Wildenstein 3",
+  "reference_premiere": "Roullier Catalogue 532",
+  "role": "graveur",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb44557530x",
+    "ark:/12148/cb44557529q"
+   ],
+   "rijksmuseum": {
+    "200130253": "RP-P-1952-574"
+   },
+   "met": [
+    "334641",
+    "359759",
+    "397462"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B20",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-Honoré Fragonard",
+   "en": "Jean-Honoré Fragonard",
+   "nl": "Jean-Honoré Fragonard"
+  },
+  "titre": {
+   "fr": "Le Petit Parc",
+   "en": "The Little Park",
+   "nl": "Het kleine park"
+  },
+  "sujet": {
+   "fr": "parc",
+   "en": "park",
+   "nl": "park"
+  },
+  "reference": "Wildenstein II",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb44557557z"
+   ],
+   "rijksmuseum": {
+    "200130251": "RP-P-1959-92"
+   },
+   "met": [
+    "396031"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B21",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jean-Honoré Fragonard",
+   "en": "Jean-Honoré Fragonard",
+   "nl": "Jean-Honoré Fragonard"
+  },
+  "titre": {
+   "fr": "Nymphe chevauchant le dos d'un satyre",
+   "en": "Nymph Riding on a Satyr's Back",
+   "nl": "Nimf rijdend op de rug van een sater"
+  },
+  "sujet": {
+   "fr": "nymphe",
+   "en": "nymph",
+   "nl": "nimf"
+  },
+  "reference": "Wildenstein 5",
+  "reference_premiere": "Roullier Catalogue 532",
+  "role": "graveur",
+  "periode": [
+   1732,
+   1806
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb445575349",
+    "ark:/12148/cb44557533z"
+   ],
+   "rijksmuseum": {
+    "200130255": "RP-P-1952-575"
+   },
+   "met": [
+    "334643",
+    "359791"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B22",
+  "voie": "B",
+  "artiste": {
+   "fr": "Edgar Degas",
+   "en": "Edgar Degas",
+   "nl": "Edgar Degas"
+  },
+  "titre": {
+   "fr": "La Sortie du bain",
+   "en": "Leaving the Bath",
+   "nl": "Uit het bad stappend"
+  },
+  "sujet": {
+   "fr": "bain",
+   "en": "bath",
+   "nl": "bad"
+  },
+  "reference": "Delteil 39",
+  "reference_premiere": "Reed & Shapiro 42",
+  "role": "graveur",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb45789597s",
+    "ark:/12148/cb45789575g"
+   ],
+   "rijksmuseum": {
+    "200130744": "RP-P-1965-770"
+   },
+   "met": [
+    "350283",
+    "358798"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B23",
+  "voie": "B",
+  "artiste": {
+   "fr": "Edgar Degas",
+   "en": "Edgar Degas",
+   "nl": "Edgar Degas"
+  },
+  "titre": {
+   "fr": "Sur la scène III",
+   "en": "On Stage III",
+   "nl": "Op het toneel III"
+  },
+  "sujet": {
+   "fr": "scène",
+   "en": "stage",
+   "nl": "toneel"
+  },
+  "reference": "Delteil 32",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb45821316d"
+   ],
+   "rijksmuseum": {
+    "200130743": "RP-P-1966-347"
+   },
+   "met": [
+    "350327"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B24",
+  "voie": "B",
+  "artiste": {
+   "fr": "Edgar Degas",
+   "en": "Edgar Degas",
+   "nl": "Edgar Degas"
+  },
+  "titre": {
+   "fr": "Mary Cassatt au Louvre : musée des Antiques",
+   "en": "Mary Cassatt at the Louvre: The Etruscan Gallery",
+   "nl": "Mary Cassatt in het Louvre: de Etruskische galerij"
+  },
+  "sujet": {
+   "fr": "Mary Cassatt",
+   "en": "Mary Cassatt",
+   "nl": "Mary Cassatt"
+  },
+  "reference": "Delteil 30",
+  "reference_premiere": "Ekholm 53",
+  "role": "graveur",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb45789384w"
+   ],
+   "rijksmuseum": {
+    "200130746": "RP-P-1950-690"
+   },
+   "met": [
+    "358801"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B25",
+  "voie": "B",
+  "artiste": {
+   "fr": "Edgar Degas",
+   "en": "Edgar Degas",
+   "nl": "Edgar Degas"
+  },
+  "titre": {
+   "fr": "Mary Cassatt au Louvre : la peinture",
+   "en": "Mary Cassatt in the Paintings Gallery at the Louvre",
+   "nl": "Mary Cassatt in de schilderijengalerij van het Louvre"
+  },
+  "sujet": {
+   "fr": "Mary Cassatt",
+   "en": "Mary Cassatt",
+   "nl": "Mary Cassatt"
+  },
+  "reference": "Delteil 29",
+  "reference_premiere": "Reed & Shapiro 52",
+  "role": "graveur",
+  "periode": [
+   1834,
+   1917
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb458332860",
+    "ark:/12148/cb458331365",
+    "ark:/12148/cb45833258r"
+   ],
+   "rijksmuseum": {
+    "200130742": "RP-P-1961-794"
+   },
+   "met": [
+    "927294"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B26",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jacques Bellange",
+   "en": "Jacques Bellange",
+   "nl": "Jacques Bellange"
+  },
+  "titre": {
+   "fr": "Gaspard, roi de Tarse",
+   "en": "Caspar, King of Tarsus",
+   "nl": "Caspar, koning van Tarsus"
+  },
+  "sujet": {
+   "fr": "Gaspard",
+   "en": "Caspar",
+   "nl": "Caspar"
+  },
+  "reference": "Robert-Dumesnil 33",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1575,
+   1616
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46052463t",
+    "ark:/12148/cb421501545"
+   ],
+   "rijksmuseum": {
+    "200130070": "RP-P-OB-4010",
+    "200130071": "RP-P-OB-4011"
+   },
+   "met": [
+    "369055"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B27",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jacques Bellange",
+   "en": "Jacques Bellange",
+   "nl": "Jacques Bellange"
+  },
+  "titre": {
+   "fr": "La Vierge à l'Enfant avec une quenouille et un ange",
+   "en": "The Virgin and Child with Distaff and an Angel",
+   "nl": "Maria met kind, met spinrokken en een engel"
+  },
+  "sujet": {
+   "fr": "Vierge à l'Enfant",
+   "en": "Virgin and Child",
+   "nl": "Maria met kind"
+  },
+  "reference": "Walch 9",
+  "reference_premiere": null,
+  "role": "graveur",
+  "periode": [
+   1575,
+   1616
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb42148994b",
+    "ark:/12148/cb46052424x"
+   ],
+   "rijksmuseum": {
+    "200545042": "RP-P-2012-53"
+   },
+   "met": [
+    "369052"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B28",
+  "voie": "B",
+  "artiste": {
+   "fr": "Jacques Bellange",
+   "en": "Jacques Bellange",
+   "nl": "Jacques Bellange"
+  },
+  "titre": {
+   "fr": "Le Martyre de sainte Lucie",
+   "en": "The Martyrdom of Saint Lucy",
+   "nl": "De marteldood van de heilige Lucia"
+  },
+  "sujet": {
+   "fr": "sainte Lucie",
+   "en": "Saint Lucy",
+   "nl": "heilige Lucia"
+  },
+  "reference": "Thuillier 29",
+  "reference_premiere": "Griffiths and Hartley 12",
+  "role": "graveur",
+  "periode": [
+   1575,
+   1616
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46052441h",
+    "ark:/12148/cb421499023"
+   ],
+   "rijksmuseum": {
+    "200130086": "RP-P-OB-4006"
+   },
+   "met": [
+    "360046"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B29",
+  "voie": "B",
+  "artiste": {
+   "fr": "Henri de Toulouse-Lautrec",
+   "en": "Henri de Toulouse-Lautrec",
+   "nl": "Henri de Toulouse-Lautrec"
+  },
+  "titre": {
+   "fr": "Carnot malade !",
+   "en": "Carnot is Sick!",
+   "nl": "Carnot is ziek!"
+  },
+  "sujet": {
+   "fr": "Carnot",
+   "en": "Carnot",
+   "nl": "Carnot"
+  },
+  "reference": "Delteil 25",
+  "reference_premiere": null,
+  "role": "lithographe",
+  "periode": [
+   1864,
+   1901
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb40283350k"
+   ],
+   "rijksmuseum": {
+    "200130885": "RP-P-1961-1220"
+   },
+   "met": [
+    "334387"
+   ]
+  }
+ },
+ {
+  "oeuvre": "B30",
+  "voie": "B",
+  "artiste": {
+   "fr": "Henri de Toulouse-Lautrec",
+   "en": "Henri de Toulouse-Lautrec",
+   "nl": "Henri de Toulouse-Lautrec"
+  },
+  "titre": {
+   "fr": "Les Vieux Messieurs",
+   "en": "The Old Gentlemen",
+   "nl": "De oude heren"
+  },
+  "sujet": {
+   "fr": "monsieur",
+   "en": "gentleman",
+   "nl": "heer"
+  },
+  "reference": "Delteil 75",
+  "reference_premiere": "Wittrock 57",
+  "role": "lithographe",
+  "periode": [
+   1864,
+   1901
+  ],
+  "cibles": {
+   "bnf": [
+    "ark:/12148/cb46623356x",
+    "ark:/12148/cb46623138f"
+   ],
+   "rijksmuseum": {
+    "200476560": "RP-P-2004-783"
+   },
+   "met": [
+    "334192"
+   ]
+  }
+ }
+]
