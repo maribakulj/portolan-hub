@@ -5,7 +5,7 @@
    "essai": "titre",
    "critere": "titre",
    "verdict": "filtre",
-   "heure": "2026-12-22T11:27:14Z",
+   "heure": "2026-12-22T14:24:29Z",
    "ordre": "par identifiant",
    "temoin": {
     "params": {
@@ -25,7 +25,7 @@
    "essai": "artiste",
    "critere": "artiste",
    "verdict": "filtre",
-   "heure": "2026-12-22T11:27:15Z",
+   "heure": "2026-12-22T14:24:30Z",
    "ordre": "par identifiant",
    "temoin": {
     "params": {
@@ -45,7 +45,7 @@
    "essai": "sujet",
    "critere": "sujet",
    "verdict": "filtre",
-   "heure": "2026-12-22T11:27:17Z",
+   "heure": "2026-12-22T14:24:32Z",
    "ordre": "par identifiant",
    "temoin": {
     "params": {
@@ -65,19 +65,19 @@
    "essai": "periode",
    "critere": "periode",
    "verdict": "filtre",
-   "heure": "2026-12-22T11:27:19Z",
+   "heure": "2026-12-22T14:24:33Z",
    "ordre": "par identifiant",
    "temoin": {
     "params": {
      "creator": "Dürer",
-     "creationDate": "1514"
+     "creationDate": "*1514*"
     },
     "total": 9
    },
    "variante": {
     "params": {
      "creator": "Dürer",
-     "creationDate": "299?"
+     "creationDate": "*299?*"
     },
     "total": 0
    },
@@ -87,7 +87,7 @@
    "essai": "type",
    "critere": "type",
    "verdict": "filtre",
-   "heure": "2026-12-22T11:27:20Z",
+   "heure": "2026-12-22T14:24:34Z",
    "ordre": "par identifiant",
    "temoin": {
     "params": {
@@ -109,7 +109,7 @@
    "essai": "mot introuvable ajouté",
    "critere": null,
    "verdict": "tous les mots sont exigés",
-   "heure": "2026-12-22T11:27:21Z",
+   "heure": "2026-12-22T14:24:35Z",
    "ordre": null,
    "temoin": {
     "params": {
@@ -129,7 +129,7 @@
    "essai": "paramètre inconnu",
    "critere": null,
    "verdict": "refusé",
-   "heure": "2026-12-22T11:27:22Z",
+   "heure": "2026-12-22T14:24:36Z",
    "ordre": null,
    "temoin": {
     "params": {
@@ -147,10 +147,52 @@
    "detail": "{\"detail\":\"Unsupported query parameter: inexistant\"}"
   },
   {
+   "essai": "motif de siècle sans étoiles",
+   "critere": null,
+   "verdict": "aucun résultat, sans explication",
+   "heure": "2026-12-22T14:24:37Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "creator": "Schongauer"
+    },
+    "total": 87
+   },
+   "variante": {
+    "params": {
+     "creator": "Schongauer",
+     "creationDate": "14??"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "motif de siècle avec étoiles",
+   "critere": null,
+   "verdict": "pris en compte",
+   "heure": "2026-12-22T14:24:38Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "creator": "Dürer"
+    },
+    "total": 414
+   },
+   "variante": {
+    "params": {
+     "creator": "Dürer",
+     "creationDate": "*14??*"
+    },
+    "total": 98
+   },
+   "detail": ""
+  },
+  {
    "essai": "période écrite 1514-1516",
    "critere": null,
    "verdict": "aucun résultat, sans explication",
-   "heure": "2026-12-22T11:27:22Z",
+   "heure": "2026-12-22T14:24:38Z",
    "ordre": null,
    "temoin": {
     "params": {
@@ -170,7 +212,7 @@
  ],
  "page": {
   "verdict": "conforme",
-  "heure": "2026-12-22T11:27:23Z",
+  "heure": "2026-12-22T14:24:39Z",
   "demandes": 100,
   "recus": 100
  }

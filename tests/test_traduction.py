@@ -35,11 +35,11 @@ def test_rijksmuseum_filtres():
 
 
 @pytest.mark.parametrize(("periode", "motif", "exact"), [
-    ((1514, 1514), "1514", True), ((1510, 1519), "151?", True), ((1500, 1599), "15??", True), ((1514, 1516), "151?", False),
-    ((1495, 1505), "1???", False), ((1000, 1999), "1???", True)])
+    ((1514, 1514), "*1514*", True), ((1510, 1519), "*151?*", True), ((1500, 1599), "*15??*", True), ((1514, 1516), "*151?*", False),
+    ((1495, 1505), "*1???*", False), ((1000, 1999), "*1???*", True)])
 def test_rijksmuseum_periode(periode, motif, exact):
     q, r = envoi("rijksmuseum", periode=periode)
-    assert q["creationDate"] == motif and (r.traduits[0].note == "") is exact
+    assert q["creationDate"] == motif and ("élargie" not in r.traduits[0].note) is exact
 
 
 def test_rijksmuseum_periode_sans_motif():

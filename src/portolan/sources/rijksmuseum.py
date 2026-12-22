@@ -10,13 +10,15 @@ from .base import Essai, Illisible, Page, Params, Plan, Source, joindre
 
 
 def _motif_annees(debut: int, fin: int) -> tuple[str, bool] | None:
-    """Plus petit motif à jokers couvrant la période, et s'il la couvre exactement. None hors des années à quatre chiffres."""
+    """Plus petit motif à jokers couvrant la période, et s'il la couvre exactement. None hors des années à quatre chiffres.
+
+    L'API compare le motif à la date écrite (« c. 1470 - 1491 »). Sans les étoiles, « 14?? » écarterait toutes les fourchettes."""
     if not (1000 <= debut <= fin <= 9999):
         return None
     for jokers in range(4):
         pas = 10**jokers
         if debut // pas == fin // pas:
-            return str(debut)[: 4 - jokers] + "?" * jokers, debut % pas == 0 and fin % pas == pas - 1
+            return "*" + str(debut)[: 4 - jokers] + "?" * jokers + "*", debut % pas == 0 and fin % pas == pas - 1
     return None
 
 
@@ -29,10 +31,12 @@ class Rijksmuseum(Source):
         Essai("titre", {"title": "Melancholie"}, {"title": "zzqxv"}, "titre"),
         Essai("artiste", {"creator": "Dürer"}, {"creator": "zzqxv"}, "artiste"),
         Essai("sujet", {"description": "engel"}, {"description": "zzqxv"}, "sujet"),
-        Essai("periode", {"creator": "Dürer", "creationDate": "1514"}, {"creator": "Dürer", "creationDate": "299?"}, "periode"),
+        Essai("periode", {"creator": "Dürer", "creationDate": "*1514*"}, {"creator": "Dürer", "creationDate": "*299?*"}, "periode"),
         Essai("type", {"creator": "Dürer", "type": "print"}, {"creator": "Dürer", "type": "zzqxv"}, "type"),
         Essai("mot introuvable ajouté", {"title": "Melancholie"}, {"title": "Melancholie zzqxv"}, mots=True),
         Essai("paramètre inconnu", {"creator": "Dürer"}, {"creator": "Dürer", "inexistant": "x"}),
+        Essai("motif de siècle sans étoiles", {"creator": "Schongauer"}, {"creator": "Schongauer", "creationDate": "14??"}),
+        Essai("motif de siècle avec étoiles", {"creator": "Dürer"}, {"creator": "Dürer", "creationDate": "*14??*"}),
         Essai("période écrite 1514-1516", {"creator": "Dürer"}, {"creator": "Dürer", "creationDate": "1514-1516"}),
     )
 
@@ -55,7 +59,8 @@ class Rijksmuseum(Source):
         if d.periode:
             if m := _motif_annees(*d.periode):
                 p.params["creationDate"] = m[0]
-                p.oui("periode", "creationDate", True, "" if m[1] else f"élargie à {m[0]} : l'API n'accepte pas d'intervalle")
+                p.oui("periode", "creationDate", True,
+                      "une fourchette n'est vue que par ses bornes" + ("" if m[1] else f" ; élargie à {m[0]}, faute d'intervalle"))
             else:
                 p.non("periode", "aucun motif de date à quatre chiffres ne couvre cette période")
         if d.type == "estampe":

@@ -16,7 +16,7 @@ Chaque critère est envoyé avec une valeur plausible, puis avec une valeur impo
 | titre, artiste | oui | oui | oui, mais **un seul des deux à la fois** |
 | sujet | oui | mots de la description, surtout en néerlandais | étiquettes |
 | rôle | oui | non | non |
-| période | oui | par motif : 1514-1516 devient 151? | oui |
+| période | oui | par motif : 1514-1516 devient \*151?\* (corrigé à l'étape 2) | oui |
 | type | image fixe, plus large que l'estampe | oui | oui |
 | numéro de catalogue | mots dans toute la notice | **non, alors que la notice le contient** | non, et la notice ne le donne pas |
 | paramètre inconnu | ignoré en silence ; un index inconnu est refusé | refusé | **ignoré en silence** |

@@ -1,0 +1,9 @@
+[
+ {"source": "met", "oeuvre": "*", "mots": ["bartsch"], "verdict": "description", "note": "aucun numéro de catalogue raisonné dans les notices du Met"},
+ {"source": "met", "oeuvre": "*", "mots": ["engraver"], "verdict": "vocabulaire", "note": "la notice dit « Engraving » et donne à l'artiste le rôle « Artist »"},
+ {"source": "met", "oeuvre": "Raimondi B. 16", "mots": ["nativity"], "verdict": "vocabulaire", "note": "« The Adoration of the Shepherds » : la même scène sous un autre nom"},
+ {"source": "met", "oeuvre": "Schongauer B. 36", "mots": ["saint", "major"], "verdict": "vocabulaire", "note": "« St. James the Greater »"},
+ {"source": "rijksmuseum", "oeuvre": "Dürer B. 57", "mots": ["saint"], "verdict": "vocabulaire", "note": "« The Vision of St Eustace »"},
+ {"source": "bnf", "oeuvre": "Dürer B. 32", "mots": ["etoiles"], "verdict": "vocabulaire", "note": "« avec une couronne étoilée et un sceptre »"},
+ {"source": "bnf", "oeuvre": "Schongauer B. 105", "mots": ["accoles"], "verdict": "vocabulaire", "note": "« tenant deux écus, l'un au lapin, l'autre à la tête de Maure »"}
+]

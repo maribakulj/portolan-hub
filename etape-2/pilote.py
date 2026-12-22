@@ -135,9 +135,9 @@ def controles(s, d, naive, langue, r, issue, cibles, notices):
     c["absents"] = sorted(min((voulus - m for m, _ in lues), key=len))
     c["langue"] = bool(c["absents"]) and langue is not None and not any(langue in l for _, l in lues)
     c["indexation"] = []
-    if not c["critere"] and not c["absents"] and issue in ("introuvable", "indemandable"):
+    if not c["absents"] and issue == "introuvable":
         if naive:
-            c["indexation"] = ["texte"]
+            c["indexation"] = ["texte"] if "texte" not in c["critere"] else []
         else:
             for k in envoyes:
                 seul = Demande(**{k: getattr(d, k)})
@@ -175,7 +175,8 @@ def interroger(nom, oeuvres, journal, rejouer):
                     liste, perdu = "indemandable", True
                 x["issue"] = "indemandable" if perdu and liste not in ("trouvée", "indéterminée") else liste
                 if x["issue"] not in ("trouvée", "indéterminée"):
-                    langue = f[-2:] if f.endswith(("-fr", "-en")) else None
+                    # Le texte naïf du programme (« graveur estampe ») est en français ; le numéro de Bartsch n'a pas de langue.
+                    langue = f[-2:] if f.endswith(("-fr", "-en")) else "fr" if f == "programme" and version == "naïve" else None
                     x["controles"] = controles(s, d, version == "naïve", langue, r, liste, cibles, notices)
                 lignes.append(x)
         print(nom, o["oeuvre"], flush=True)
