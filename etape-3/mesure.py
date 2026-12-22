@@ -25,6 +25,16 @@ METIER = {
 }
 
 
+RYTHMES = {"met": 2.0, "rijksmuseum": 0.5}  # le Met a bloqué à 0,2 s ; la BnF garde le sien, 1,5 s
+
+
+def bloque(r):
+    """Un blocage arrête la source : on ralentit et on reprend plus tard, on n'insiste pas."""
+    if isinstance(r, Panne) and r.motif.startswith(("HTTP 403", "HTTP 401", "HTTP 407")):
+        raise SystemExit(f"{r.source} bloque : {r.motif[:60]} ; attendre avant de relancer")
+    return r
+
+
 def lire_notice(nom, brut):
     """Comme au pilote, mais tout titre du Rijksmuseum compte pour sa langue, pas seulement le titre préféré."""
     texte, langues = pilote.lire_notice(nom, brut)
@@ -52,15 +62,16 @@ def demandes(o, f):
 
 def interroger(nom, oeuvres, journal, rejouer):
     s, lignes = SOURCES[nom](Memoire(journal / nom, rejouer)), []
+    s.intervalle = RYTHMES.get(nom, s.intervalle)
     for o in oeuvres:
         cibles = o["cibles"][nom]
-        brutes = [s.notice(i) for i in cibles]
+        brutes = [bloque(s.notice(i)) for i in cibles]
         if not all(isinstance(n, Notice) for n in brutes):
             raise SystemExit(f"notice illisible pour {o['oeuvre']} : {nom} ; relancer")
         notices = [lire_notice(nom, n.brut) for n in brutes]
         for f in FORMULATIONS:
             for version, d in zip(("naïve", "traduite"), demandes(o, f) or (), strict=False):
-                r = s.chercher(d)
+                r = bloque(s.chercher(d))
                 x = dict(oeuvre=o["oeuvre"], voie=o["voie"], source=nom, formulation=f, version=version, demande=d.criteres())
                 if isinstance(r, Panne):
                     lignes.append(x | dict(issue="indéterminée", issue_liste="indéterminée", issue_liste_50="indéterminée", motif=r.motif))
