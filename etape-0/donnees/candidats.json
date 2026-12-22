@@ -1,0 +1,3052 @@
+[
+ {
+  "artiste": "Jan Lievens",
+  "numeros": [
+   {
+    "bartsch": "23",
+    "rijksmuseum": [
+     {
+      "id": "200127564",
+      "inv": [
+       "RP-P-OB-12.564"
+      ],
+      "titres": [
+       "Borstbeeld van een oude man met baard",
+       "Diverse tronikens geets van J. L."
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1630 - 1632"
+      ],
+      "refs": [
+       "Bartsch 23",
+       "Hollstein Dutch 41-1(3)"
+      ],
+      "dim": [
+       "height 160 mm x width 142 mm",
+       "plaatrand: hoogte 160 mm x breedte 142 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/rJEOh/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127565",
+      "inv": [
+       "RP-P-OB-12.565"
+      ],
+      "titres": [
+       "Borstbeeld van een oude man met baard",
+       "Diverse tronikens geets van J. L."
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1630 - 1632"
+      ],
+      "refs": [
+       "Bartsch 23",
+       "Hollstein Dutch 41-3(3)"
+      ],
+      "dim": [
+       "height 160 mm x width 142 mm",
+       "plaatrand: hoogte 160 mm x breedte 142 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/ppFBI/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127566",
+      "inv": [
+       "RP-P-1935-1098"
+      ],
+      "titres": [
+       "Borstbeeld van een oude man met baard",
+       "Diverse tronikens geets van J. L."
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1630 - 1632"
+      ],
+      "refs": [
+       "Bartsch 23",
+       "Hollstein Dutch 41-3(3)"
+      ],
+      "dim": [
+       "height 160 mm x width 142 mm",
+       "blad: hoogte 160 mm x breedte 142 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/gvRWe/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "35",
+    "rijksmuseum": [
+     {
+      "id": "200127631",
+      "inv": [
+       "RP-P-1911-680"
+      ],
+      "titres": [
+       "Borstbeeld van een oude man"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 35",
+       "Hollstein Dutch 54-2(2)"
+      ],
+      "dim": [
+       "height 123 mm x width 102 mm",
+       "plaatrand: hoogte 123 mm x breedte 102 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/TfHjm/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "40",
+    "rijksmuseum": [
+     {
+      "id": "200127636",
+      "inv": [
+       "RP-P-OB-12.584"
+      ],
+      "titres": [
+       "Borstbeeld van een oude vrouw"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 40",
+       "Hollstein Dutch 61-2(3)"
+      ],
+      "dim": [
+       "height 75 mm x width 60 mm",
+       "blad: hoogte 75 mm (afgesneden) x breedte 60 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/wWfzF/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "50",
+    "rijksmuseum": [
+     {
+      "id": "200127650",
+      "inv": [
+       "RP-P-OB-12.594"
+      ],
+      "titres": [
+       "Buste van een oude man met baard"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 50",
+       "Hollstein Dutch 71-2(3)"
+      ],
+      "dim": [
+       "height 75 mm x width 59 mm",
+       "plaatrand: hoogte 75 mm x breedte 59 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/dHHGW/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "29",
+    "rijksmuseum": [
+     {
+      "id": "200127625",
+      "inv": [
+       "RP-P-OB-12.574"
+      ],
+      "titres": [
+       "Borstbeeld van een man met een korte baard"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 29",
+       "Hollstein Dutch 47-2(2)"
+      ],
+      "dim": [
+       "height 146 mm x width 122 mm",
+       "plaatrand: hoogte 146 mm x breedte 122 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/BfpEp/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "181",
+    "rijksmuseum": [
+     {
+      "id": "200127657",
+      "inv": [
+       "RP-P-OB-421"
+      ],
+      "titres": [
+       "Staande boerin"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 181",
+       "Hollstein Dutch 87-1(2)"
+      ],
+      "dim": [
+       "height 59 mm x width 36 mm",
+       "plaatrand: hoogte 59 mm x breedte 36 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/hjsoH/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "41",
+    "rijksmuseum": [
+     {
+      "id": "200127637",
+      "inv": [
+       "RP-P-OB-12.586"
+      ],
+      "titres": [
+       "Borstbeeld van een kok met een muts",
+       "Diverse Tronikens geetst van I. L."
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 41",
+       "Hollstein Dutch 62"
+      ],
+      "dim": [
+       "height 77 mm x width 61 mm",
+       "blad: hoogte 77 mm x breedte 61 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/KwoPr/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "53",
+    "rijksmuseum": [
+     {
+      "id": "200127668",
+      "inv": [
+       "RP-P-1911-679"
+      ],
+      "titres": [
+       "Borstbeeld van een oude man"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 53",
+       "Hollstein Dutch 74"
+      ],
+      "dim": [
+       "height 85 mm x width 68 mm",
+       "plaatrand: hoogte 85 mm (plaatrand onregelmatig) x breedte 68 mm"
+      ],
+      "technique": [
+       "2202942",
+       "2208085"
+      ],
+      "image": "https://iiif.micr.io/UNHmK/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "10",
+    "rijksmuseum": [
+     {
+      "id": "200127538",
+      "inv": [
+       "RP-P-OB-12.543"
+      ],
+      "titres": [
+       "Mercurius brengt Argus met zijn fluitspel in slaap"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1626"
+      ],
+      "refs": [
+       "Bartsch 10",
+       "Hollstein Dutch 18-3(3)"
+      ],
+      "dim": [
+       "height 193 mm x width 165 mm",
+       "plaatrand: hoogte 193 mm x breedte 165 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/HACuh/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "44",
+    "rijksmuseum": [
+     {
+      "id": "200127641",
+      "inv": [
+       "RP-P-1904-1289"
+      ],
+      "titres": [
+       "Borstbeeld van een jonge man"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 44",
+       "Hollstein Dutch 65-1(4)"
+      ],
+      "dim": [
+       "height 75 mm x width 60 mm",
+       "plaatrand: hoogte 75 mm x breedte 60 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/zsIbb/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127642",
+      "inv": [
+       "RP-P-OB-12.588"
+      ],
+      "titres": [
+       "Borstbeeld van een jonge man"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 44",
+       "Hollstein Dutch 65-2(4)"
+      ],
+      "dim": [
+       "height 75 mm x width 60 mm",
+       "plaatrand: hoogte 75 mm x breedte 60 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/DRmqp/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "15",
+    "rijksmuseum": [
+     {
+      "id": "200127547",
+      "inv": [
+       "RP-P-OB-12.549"
+      ],
+      "titres": [
+       "Borstbeeld van een man"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 15",
+       "Hollstein Dutch 32-2(2)"
+      ],
+      "dim": [
+       "height 162 mm x width 144 mm",
+       "plaatrand: hoogte 162 mm x breedte 144 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/KJYKr/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "36",
+    "rijksmuseum": [
+     {
+      "id": "200127632",
+      "inv": [
+       "RP-P-OB-12.580"
+      ],
+      "titres": [
+       "Borstbeeld van een lachende man"
+      ],
+      "artiste": "Jan Lievens",
+      "date": [
+       "1625 - 1674"
+      ],
+      "refs": [
+       "Bartsch 36",
+       "Hollstein Dutch 55-1(3)"
+      ],
+      "dim": [
+       "height 92 mm x width 85 mm",
+       "plaatrand: hoogte 92 mm x breedte 85 mm"
+      ],
+      "technique": [
+       "2202293",
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/unqcz/full/max/0/default.jpg"
+     }
+    ]
+   }
+  ],
+  "met": 28
+ },
+ {
+  "artiste": "Georg Pencz",
+  "numeros": [
+   {
+    "bartsch": "114",
+    "rijksmuseum": [
+     {
+      "id": "200120665",
+      "inv": [
+       "RP-P-OB-11.067"
+      ],
+      "titres": [
+       "Muziek",
+       "Musica",
+       "Zeven Vrije Kunsten"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1539 - 1543"
+      ],
+      "refs": [
+       "Bartsch 114",
+       "Hollstein German 86"
+      ],
+      "dim": [
+       "height 74 mm x width 52 mm",
+       "plaatrand: hoogte 74 mm x breedte 52 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/cOthA/full/max/0/default.jpg"
+     },
+     {
+      "id": "200120666",
+      "inv": [
+       "RP-P-H-Z-116A"
+      ],
+      "titres": [
+       "Muziek",
+       "Musica",
+       "Zeven Vrije Kunsten"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1539 - 1543"
+      ],
+      "refs": [
+       "Bartsch 114",
+       "Hollstein German 86"
+      ],
+      "dim": [
+       "height 73 mm x width 51 mm",
+       "blad: hoogte 73 mm x breedte 51 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/HotiO/full/max/0/default.jpg"
+     },
+     {
+      "id": "200120667",
+      "inv": [
+       "RP-P-H-Z-116B"
+      ],
+      "titres": [
+       "Muziek",
+       "Musica",
+       "Zeven Vrije Kunsten"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1539 - 1543"
+      ],
+      "refs": [
+       "Bartsch 114",
+       "Hollstein German 86"
+      ],
+      "dim": [
+       "height 72 mm x width 48 mm",
+       "blad: hoogte 72 mm x breedte 48 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/EFlzZ/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "91",
+    "rijksmuseum": [
+     {
+      "id": "200120638",
+      "inv": [
+       "RP-P-1913-853"
+      ],
+      "titres": [
+       "Diana verandert Acteon voor straf in een hert"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1531 - 1535"
+      ],
+      "refs": [
+       "Bartsch 91",
+       "Hollstein German 116"
+      ],
+      "dim": [
+       "height 47 mm x width 77 mm",
+       "plaatrand: hoogte 47 mm x breedte 77 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/erXQf/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "121",
+    "rijksmuseum": [
+     {
+      "id": "200120677",
+      "inv": [
+       "RP-P-OB-11.075"
+      ],
+      "titres": [
+       "Triomf van de Dood",
+       "Zes triomfen van Petrarca"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1537 - 1541"
+      ],
+      "refs": [
+       "Bartsch 121",
+       "Hollstein German 101"
+      ],
+      "dim": [
+       "height 149 mm x width 210 mm",
+       "plaatrand: hoogte 149 mm x breedte 210 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/MaoFZ/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "80",
+    "rijksmuseum": [
+     {
+      "id": "200119457",
+      "inv": [
+       "RP-P-H-1052"
+      ],
+      "titres": [
+       "Horatius Cocles verdedigt de brug over de Tiber",
+       "Verhalen uit vroege Romeinse geschiedenis"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1546 - 1547"
+      ],
+      "refs": [
+       "Bartsch 80",
+       "Hollstein German 132"
+      ],
+      "dim": [
+       "height 82 mm x width 48 mm",
+       "blad: hoogte 82 mm x breedte 48 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/OXlMl/full/max/0/default.jpg"
+     },
+     {
+      "id": "200120627",
+      "inv": [
+       "RP-P-H-1058"
+      ],
+      "titres": [
+       "Horatius Cocles verdedigt de brug over de Tiber",
+       "Verhalen uit vroege Romeinse geschiedenis"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1546 - 1547"
+      ],
+      "refs": [
+       "Bartsch 80",
+       "Hollstein German 132"
+      ],
+      "dim": [
+       "height 77 mm x width 116 mm",
+       "blad: hoogte 77 mm x breedte 116 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/eudok/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "56",
+    "rijksmuseum": [
+     {
+      "id": "200120597",
+      "inv": [
+       "RP-P-OB-11.023"
+      ],
+      "titres": [
+       "Christus zegent kinderen"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1546 - 1550"
+      ],
+      "refs": [
+       "Bartsch 56",
+       "Hollstein German 35"
+      ],
+      "dim": [
+       "height 81 mm x width 117 mm",
+       "plaatrand: hoogte 81 mm x breedte 117 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/wJKIa/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "81",
+    "rijksmuseum": [
+     {
+      "id": "200120628",
+      "inv": [
+       "RP-P-OB-11.043"
+      ],
+      "titres": [
+       "Porsenna hoort dat Cloelia is ontsnapt",
+       "Rex Prosenna Cloelia",
+       "Verhalen uit vroege Romeinse geschiedenis"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1546 - 1547"
+      ],
+      "refs": [
+       "Bartsch 81",
+       "Hollstein German 133"
+      ],
+      "dim": [
+       "height 79 mm x width 115 mm",
+       "plaatrand: hoogte 79 mm x breedte 115 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/FmHNT/full/max/0/default.jpg"
+     },
+     {
+      "id": "200120629",
+      "inv": [
+       "RP-P-H-Z-106"
+      ],
+      "titres": [
+       "Porsenna hoort dat Cloelia is ontsnapt",
+       "Rex Prosenna Cloelia",
+       "Verhalen uit vroege Romeinse geschiedenis"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1546 - 1547"
+      ],
+      "refs": [
+       "Bartsch 81",
+       "Hollstein German 133"
+      ],
+      "dim": [
+       "height 77 mm x width 114 mm",
+       "blad: hoogte 77 mm x breedte 114 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/CklrE/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "120",
+    "rijksmuseum": [
+     {
+      "id": "200120675",
+      "inv": [
+       "RP-P-OB-11.073"
+      ],
+      "titres": [
+       "Triomf van de Tijd",
+       "Zes triomfen van Petrarca"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1537 - 1541"
+      ],
+      "refs": [
+       "Bartsch 120",
+       "Hollstein German 100"
+      ],
+      "dim": [
+       "height 139 mm x width 207 mm",
+       "plaatrand: hoogte 139 mm x breedte 207 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/LiiMi/full/max/0/default.jpg"
+     },
+     {
+      "id": "200120676",
+      "inv": [
+       "RP-P-OB-11.074"
+      ],
+      "titres": [
+       "Triomf van de Tijd",
+       "Zes triomfen van Petrarca"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1537 - 1541"
+      ],
+      "refs": [
+       "Bartsch 120",
+       "Hollstein German 100"
+      ],
+      "dim": [
+       "height 151 mm x width 208 mm",
+       "plaatrand: hoogte 151 mm x breedte 208 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/npPZN/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "104",
+    "rijksmuseum": [
+     {
+      "id": "200120652",
+      "inv": [
+       "RP-P-OB-11.058"
+      ],
+      "titres": [
+       "Wellust (Luxuria)",
+       "Ego Vemis Omnia Vasto"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1539 - 1543"
+      ],
+      "refs": [
+       "Bartsch 104",
+       "Hollstein German 114"
+      ],
+      "dim": [
+       "height 81 mm x width 54 mm",
+       "blad: hoogte 81 mm x breedte 54 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/LLzBT/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "21",
+    "rijksmuseum": [
+     {
+      "id": "200120538",
+      "inv": [
+       "RP-P-OB-10.980"
+      ],
+      "titres": [
+       "David ziet Batseba in zijn tuin baden",
+       "Verhalen uit het Oude Testament"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1529 - 1533"
+      ],
+      "refs": [
+       "Bartsch 21",
+       "Hollstein German 14-1(2)"
+      ],
+      "dim": [
+       "height 47 mm x width 76 mm",
+       "blad: hoogte 47 mm x breedte 76 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/FgLDN/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "105",
+    "rijksmuseum": [
+     {
+      "id": "200120653",
+      "inv": [
+       "RP-P-OB-11.059"
+      ],
+      "titres": [
+       "Gehoor (Auditus)",
+       "Avditvs Trvxa per avditv",
+       "Vijf Zintuigen"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1542 - 1546"
+      ],
+      "refs": [
+       "Bartsch 105",
+       "Hollstein German 103"
+      ],
+      "dim": [
+       "height 76 mm x width 52 mm",
+       "plaatrand: hoogte 76 mm x breedte 52 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/NsmxG/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "94",
+    "rijksmuseum": [
+     {
+      "id": "200120641",
+      "inv": [
+       "RP-P-OB-11.049"
+      ],
+      "titres": [
+       "Koningin van Seba vereert hout van brug"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1530 - 1534"
+      ],
+      "refs": [
+       "Bartsch 94",
+       "Hollstein German 25"
+      ],
+      "dim": [
+       "height 50 mm x width 78 mm",
+       "plaatrand: hoogte 50 mm x breedte 78 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/dpCRv/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "101",
+    "rijksmuseum": [
+     {
+      "id": "200120649",
+      "inv": [
+       "RP-P-OB-11.055"
+      ],
+      "titres": [
+       "Gulzigheid (Gula)",
+       "Gvla innvmeros occido",
+       "Zeven Hoofdzonden"
+      ],
+      "artiste": "Georg Pencz",
+      "date": [
+       "1539 - 1543"
+      ],
+      "refs": [
+       "Bartsch 101",
+       "Hollstein German 111"
+      ],
+      "dim": [
+       "height 83 mm x width 52 mm",
+       "plaatrand: hoogte 83 mm x breedte 52 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/vaROQ/full/max/0/default.jpg"
+     }
+    ]
+   }
+  ],
+  "met": 131
+ },
+ {
+  "artiste": "Cornelis Dusart",
+  "numeros": [
+   {
+    "bartsch": "6",
+    "rijksmuseum": [
+     {
+      "id": "200127498",
+      "inv": [
+       "RP-P-BI-7265"
+      ],
+      "titres": [
+       "Twee drinkende vrouwen",
+       "Twee zingende vrouwen"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 6",
+       "Hollstein Dutch 6"
+      ],
+      "dim": [
+       "height 121 mm x width 116 mm",
+       "plaatrand: hoogte 121 mm x breedte 116 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/SEuoc/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "8",
+    "rijksmuseum": [
+     {
+      "id": "200127500",
+      "inv": [
+       "RP-P-BI-7267"
+      ],
+      "titres": [
+       "Vioolspeler bij drinkend gezelschap voor een herberg",
+       "De vioolspeler"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 8",
+       "Hollstein Dutch 8"
+      ],
+      "dim": [
+       "height 141 mm x width 131 mm",
+       "plaatrand: hoogte 141 mm x breedte 131 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/BKlWm/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "14",
+    "rijksmuseum": [
+     {
+      "id": "200127510",
+      "inv": [
+       "RP-P-BI-7277"
+      ],
+      "titres": [
+       "De vermaarde Schoenmaker",
+       "De Vermaarde Schoenmaaker"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1693 - 1697"
+      ],
+      "refs": [
+       "Bartsch 14",
+       "Hollstein Dutch 14-3(4)"
+      ],
+      "dim": [
+       "height 251 mm x width 178 mm",
+       "plaatrand: hoogte 251 mm x breedte 178 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/eXoqD/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127511",
+      "inv": [
+       "RP-P-1955-143"
+      ],
+      "titres": [
+       "De vermaarde Schoenmaker",
+       "De vermaarde Schoenmaaker"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1693 - 1697"
+      ],
+      "refs": [
+       "Bartsch 14",
+       "Hollstein Dutch 14-4(4)"
+      ],
+      "dim": [
+       "height 251 mm x width 178 mm",
+       "blad: hoogte 251 mm (hoeken afgesneden) x breedte 178 mm (hoeken afgesneden)"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/iLtZo/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127512",
+      "inv": [
+       "RP-P-BI-7276"
+      ],
+      "titres": [
+       "De vermaarde schoenmaker"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1693 - 1697"
+      ],
+      "refs": [
+       "Bartsch 14",
+       "Hollstein Dutch 14-1(4)"
+      ],
+      "dim": [
+       "height 249 mm x width 178 mm",
+       "plaatrand: hoogte 249 mm x breedte 178 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/YUVFt/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "11",
+    "rijksmuseum": [
+     {
+      "id": "200127503",
+      "inv": [
+       "RP-P-BI-7270"
+      ],
+      "titres": [
+       "De lierspeler met het dansende hondje"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 11",
+       "Hollstein Dutch 11"
+      ],
+      "dim": [
+       "height 169 mm x width 149 mm",
+       "plaatrand: hoogte 169 mm x breedte 149 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/fxNWF/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "10",
+    "rijksmuseum": [
+     {
+      "id": "200127502",
+      "inv": [
+       "RP-P-BI-7269"
+      ],
+      "titres": [
+       "De bedrogen echtgenoot"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 10",
+       "Hollstein Dutch 10"
+      ],
+      "dim": [
+       "height 164 mm x width 125 mm",
+       "plaatrand: hoogte 164 mm x breedte 125 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/PATxg/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "5",
+    "rijksmuseum": [
+     {
+      "id": "200127497",
+      "inv": [
+       "RP-P-BI-7264"
+      ],
+      "titres": [
+       "Drinkende man",
+       "De vrolijke drinker"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 5",
+       "Hollstein Dutch 5"
+      ],
+      "dim": [
+       "height 126 mm x width 119 mm",
+       "blad: hoogte 126 mm x breedte 119 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/hZvST/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "9",
+    "rijksmuseum": [
+     {
+      "id": "200127501",
+      "inv": [
+       "RP-P-BI-7268"
+      ],
+      "titres": [
+       "Man en vrouw kussen elkaar",
+       "Het kussende boerenpaar"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 9",
+       "Hollstein Dutch 9"
+      ],
+      "dim": [
+       "height 162 mm x width 123 mm",
+       "plaatrand: hoogte 162 mm x breedte 123 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/Rnojq/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "12",
+    "rijksmuseum": [
+     {
+      "id": "200127505",
+      "inv": [
+       "RP-P-BI-7272"
+      ],
+      "titres": [
+       "Kopster"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1695"
+      ],
+      "refs": [
+       "Bartsch 12",
+       "Hollstein Dutch 12-3(4)"
+      ],
+      "dim": [
+       "height 257 mm x width 174 mm",
+       "plaatrand: hoogte 257 mm x breedte 174 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/dCagw/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127506",
+      "inv": [
+       "RP-P-1896-A-19065"
+      ],
+      "titres": [
+       "Kopster"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1695"
+      ],
+      "refs": [
+       "Bartsch 12",
+       "Hollstein Dutch 12-4(4)"
+      ],
+      "dim": [
+       "height 257 mm x width 174 mm",
+       "plaatrand: hoogte 257 mm x breedte 174 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/dGnIA/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "3",
+    "rijksmuseum": [
+     {
+      "id": "200127494",
+      "inv": [
+       "RP-P-BI-7261"
+      ],
+      "titres": [
+       "Twee zingende mannen in een herberg"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 3",
+       "Hollstein Dutch 3-1(2)"
+      ],
+      "dim": [
+       "height 109 mm x width 102 mm",
+       "plaatrand: hoogte 109 mm x breedte 102 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/nGsAa/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127495",
+      "inv": [
+       "RP-P-BI-7262"
+      ],
+      "titres": [
+       "Twee zingende mannen in een herberg"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 3",
+       "Hollstein Dutch 3-2(2)"
+      ],
+      "dim": [
+       "height 103 mm x width 77 mm",
+       "plaatrand: hoogte 103 mm (ovaal) x breedte 77 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/urzFX/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "1",
+    "rijksmuseum": [
+     {
+      "id": "200127491",
+      "inv": [
+       "RP-P-BI-7258"
+      ],
+      "titres": [
+       "Twee dronken mannen in een raamopening",
+       "Twee zingende boeren in een raam"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 1",
+       "Hollstein Dutch 1-1(3)"
+      ],
+      "dim": [
+       "height 103 mm x width 75 mm",
+       "plaatrand: hoogte 103 mm x breedte 75 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/yGOjK/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127492",
+      "inv": [
+       "RP-P-BI-7259"
+      ],
+      "titres": [
+       "Twee dronken mannen in een raamopening",
+       "Twee zingende boeren in een raam"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 1",
+       "Hollstein Dutch 1-2(3)"
+      ],
+      "dim": [
+       "height 103 mm x width 75 mm",
+       "plaatrand: hoogte 103 mm x breedte 75 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/gZzvG/full/max/0/default.jpg"
+     },
+     {
+      "id": "200127493",
+      "inv": [
+       "RP-P-BI-7260"
+      ],
+      "titres": [
+       "Twee dronken mannen in een raamopening",
+       "Twee zingende boeren in een raam"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 1",
+       "Hollstein Dutch 1-3(3)"
+      ],
+      "dim": [
+       "height 100 mm x width 71 mm",
+       "plaatrand: hoogte 100 mm (ovaal) x breedte 71 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/eSFPy/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "4",
+    "rijksmuseum": [
+     {
+      "id": "200127496",
+      "inv": [
+       "RP-P-BI-7263"
+      ],
+      "titres": [
+       "Twee zingende mannen in een herberg"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 4",
+       "Hollstein Dutch 4"
+      ],
+      "dim": [
+       "height 119 mm x width 112 mm",
+       "plaatrand: hoogte 119 mm x breedte 112 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/AIORe/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "7",
+    "rijksmuseum": [
+     {
+      "id": "200127499",
+      "inv": [
+       "RP-P-BI-7266"
+      ],
+      "titres": [
+       "Dronken man en vrouw in straat met huizen",
+       "Het dronken paar"
+      ],
+      "artiste": "Cornelis Dusart",
+      "date": [
+       "1685"
+      ],
+      "refs": [
+       "Bartsch 7",
+       "Hollstein Dutch 7"
+      ],
+      "dim": [
+       "height 130 mm x width 108 mm",
+       "plaatrand: hoogte 130 mm x breedte 108 mm"
+      ],
+      "technique": [
+       "2202942"
+      ],
+      "image": "https://iiif.micr.io/CqPyz/full/max/0/default.jpg"
+     }
+    ]
+   }
+  ],
+  "met": 20
+ },
+ {
+  "artiste": "Lucas van Leyden",
+  "numeros": [
+   {
+    "bartsch": "25",
+    "rijksmuseum": [
+     {
+      "id": "200122771",
+      "inv": [
+       "RP-P-OB-1599"
+      ],
+      "titres": [
+       "Simson en Delila"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1505 - 1509"
+      ],
+      "refs": [
+       "Bartsch 25",
+       "New Hollstein Dutch 25-(a)",
+       "P. Parshall, 'Lucas van Leyden's narrative style', Nederlands Kunsthistorisch Jaarboek 29 (1978), p. 195-196."
+      ],
+      "dim": [
+       "height 286 mm x width 203 mm",
+       "blad: hoogte 286 mm x breedte 203 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/jvgGG/full/max/0/default.jpg"
+     },
+     {
+      "id": "200122772",
+      "inv": [
+       "RP-P-1939-144"
+      ],
+      "titres": [
+       "Simson en Delila"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1502 - 1509"
+      ],
+      "refs": [
+       "Bartsch 25",
+       "New Hollstein Dutch 25-(c)"
+      ],
+      "dim": [
+       "height 283 mm x width 200 mm",
+       "blad: hoogte 283 mm x breedte 200 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/ayJfr/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "13",
+    "rijksmuseum": [
+     {
+      "id": "200122752",
+      "inv": [
+       "RP-P-OB-1582"
+      ],
+      "titres": [
+       "Kaïn doodt Abel"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1524"
+      ],
+      "refs": [
+       "Bartsch 13",
+       "New Hollstein Dutch 13-(a)"
+      ],
+      "dim": [
+       "height 118 mm x width 77 mm",
+       "blad: hoogte 118 mm x breedte 77 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/jyzBo/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123088",
+      "inv": [
+       "RP-P-1978-162"
+      ],
+      "titres": [
+       "Salomé met het hoofd van Johannes de Doper",
+       "Kleine serie Vrouwenlisten"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1515 - 1519"
+      ],
+      "refs": [
+       "Bartsch 13",
+       "New Hollstein Dutch 186-1(2)(b)"
+      ],
+      "dim": [
+       "height 246 mm x width 174 mm",
+       "blad: hoogte 246 mm x breedte 174 mm"
+      ],
+      "technique": [
+       "2202293",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/pknsY/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123089",
+      "inv": [
+       "RP-P-OB-1810"
+      ],
+      "titres": [
+       "Salomé met het hoofd van Johannes de Doper",
+       "Kleine serie Vrouwenlisten"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1515 - 1519"
+      ],
+      "refs": [
+       "Bartsch 13",
+       "New Hollstein Dutch 186-1(2)(a)"
+      ],
+      "dim": [
+       "height 244 mm x width 175 mm",
+       "blad: hoogte 244 mm x breedte 175 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/ZCpzQ/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "14",
+    "rijksmuseum": [
+     {
+      "id": "200122754",
+      "inv": [
+       "RP-P-OB-1584"
+      ],
+      "titres": [
+       "Lamech en Kaïn"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1524"
+      ],
+      "refs": [
+       "Bartsch 14",
+       "New Hollstein Dutch 14-(a)"
+      ],
+      "dim": [
+       "height 117 mm x width 76 mm",
+       "blad: hoogte 117 mm x breedte 76 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/Oofrv/full/max/0/default.jpg"
+     },
+     {
+      "id": "200122755",
+      "inv": [
+       "RP-P-H-Z-196"
+      ],
+      "titres": [
+       "Lamech en Kaïn"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1524"
+      ],
+      "refs": [
+       "Bartsch 14",
+       "New Hollstein Dutch 14-(b)"
+      ],
+      "dim": [
+       "height 116 mm x width 74 mm",
+       "blad: hoogte 116 mm x breedte 74 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/ptPGc/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123158",
+      "inv": [
+       "RP-P-BI-6236A"
+      ],
+      "titres": [
+       "Koningen David, Salomo en Jerobeam",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-a",
+       "New Hollstein Dutch 189-(1)(b)"
+      ],
+      "dim": [
+       "height 323 mm x width 504 mm",
+       "blad: hoogte 323 mm x breedte 504 mm"
+      ],
+      "technique": [
+       "2202953",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/ObNYF/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123159",
+      "inv": [
+       "RP-P-BI-6236B"
+      ],
+      "titres": [
+       "Koningen David, Salomo en Jerobeam",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-a",
+       "New Hollstein Dutch 189-(1)(b)"
+      ],
+      "dim": [
+       "height 327 mm x width 500 mm",
+       "blad: hoogte 327 mm x breedte 500 mm"
+      ],
+      "technique": [
+       "2202953",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/MUaYO/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123160",
+      "inv": [
+       "RP-P-BI-6236C"
+      ],
+      "titres": [
+       "Koningen Abia, Asa en Josafat",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-b",
+       "New Hollstein Dutch 189-(2)(b)"
+      ],
+      "dim": [
+       "height 324 mm x width 515 mm",
+       "blad: hoogte 324 mm x breedte 515 mm"
+      ],
+      "technique": [
+       "2202953",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/qHijQ/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123161",
+      "inv": [
+       "RP-P-BI-6236D"
+      ],
+      "titres": [
+       "Koningen Abia, Asa en Josafat",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-b",
+       "New Hollstein Dutch 189-(2)(b)"
+      ],
+      "dim": [
+       "height 319 mm x width 510 mm",
+       "blad: hoogte 319 mm x breedte 510 mm"
+      ],
+      "technique": [
+       "2202953",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/JiwvT/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123162",
+      "inv": [
+       "RP-P-BI-6236E"
+      ],
+      "titres": [
+       "Koningen Joram, Uzzia en Jonathan",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-c",
+       "New Hollstein Dutch 189-(3)(b)"
+      ],
+      "dim": [
+       "height 310 mm x width 515 mm",
+       "blad: hoogte 310 mm x breedte 515 mm"
+      ],
+      "technique": [
+       "2202953",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/DXVyW/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123163",
+      "inv": [
+       "RP-P-BI-6236F"
+      ],
+      "titres": [
+       "Koningen Joram, Uzzia en Jonathan",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-c",
+       "New Hollstein Dutch 189-(3)(b)"
+      ],
+      "dim": [
+       "height 322 mm x width 517 mm",
+       "blad: hoogte 322 mm x breedte 517 mm"
+      ],
+      "technique": [
+       "2202293",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/fszCi/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123164",
+      "inv": [
+       "RP-P-BI-6236G"
+      ],
+      "titres": [
+       "Koningen Achaz, Hizkia en Manasse",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-d",
+       "New Hollstein Dutch 189-(4)(b)"
+      ],
+      "dim": [
+       "height 323 mm x width 506 mm",
+       "blad: hoogte 323 mm x breedte 506 mm"
+      ],
+      "technique": [
+       "2202953",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/vKRvt/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123165",
+      "inv": [
+       "RP-P-BI-6236H"
+      ],
+      "titres": [
+       "Koningen Achaz, Hizkia en Manasse",
+       "De twaalf koningen van Israël"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1518 - 1522"
+      ],
+      "refs": [
+       "Bartsch 14-d",
+       "New Hollstein Dutch 189-(4)(b)"
+      ],
+      "dim": [
+       "height 318 mm x width 507 mm",
+       "blad: hoogte 318 mm x breedte 507 mm"
+      ],
+      "technique": [
+       "2202953",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/FQmNG/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "86",
+    "rijksmuseum": [
+     {
+      "id": "200122829",
+      "inv": [
+       "RP-P-OB-1665"
+      ],
+      "titres": [
+       "Christus als Salvator Mundi",
+       "Christus en de apostelen"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1508 - 1512"
+      ],
+      "refs": [
+       "Bartsch 86",
+       "New Hollstein Dutch 86-(a)"
+      ],
+      "dim": [
+       "height 119 mm x width 74 mm",
+       "blad: hoogte 119 mm x breedte 74 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/wjQEu/full/max/0/default.jpg"
+     },
+     {
+      "id": "200122830",
+      "inv": [
+       "RP-P-H-Z-201"
+      ],
+      "titres": [
+       "Christus als Salvator Mundi",
+       "Christus en de apostelen"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1508 - 1512"
+      ],
+      "refs": [
+       "Bartsch 86",
+       "New Hollstein Dutch 86-(b)"
+      ],
+      "dim": [
+       "height 116 mm x width 72 mm",
+       "blad: hoogte 116 mm x breedte 72 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/BYLMr/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "130",
+    "rijksmuseum": [
+     {
+      "id": "200123003",
+      "inv": [
+       "RP-P-OB-1715"
+      ],
+      "titres": [
+       "Voorzichtigheid",
+       "Prudencia",
+       "Zeven Deugden"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1530"
+      ],
+      "refs": [
+       "Bartsch 130",
+       "New Hollstein Dutch 130-1(4)(a)"
+      ],
+      "dim": [
+       "height 164 mm x width 109 mm",
+       "blad: hoogte 164 mm x breedte 109 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/reNaE/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "150",
+    "rijksmuseum": [
+     {
+      "id": "200123032",
+      "inv": [
+       "RP-P-OB-1738"
+      ],
+      "titres": [
+       "De nar en de jonge vrouw"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1520"
+      ],
+      "refs": [
+       "Bartsch 150",
+       "New Hollstein Dutch 150-(a)"
+      ],
+      "dim": [
+       "height 105 mm x width 74 mm",
+       "blad: hoogte 105 mm x breedte 74 mm"
+      ],
+      "technique": [
+       "2202942",
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/JaTlf/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "137",
+    "rijksmuseum": [
+     {
+      "id": "200123010",
+      "inv": [
+       "RP-P-OB-1722"
+      ],
+      "titres": [
+       "Mars, Venus en Cupido"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1530"
+      ],
+      "refs": [
+       "Bartsch 137",
+       "L.A. Silver and S.L. Smith, 'Carnal knowledge : the late engravings of Lucas van Leyden', Nederlands Kunsthistorisch Jaarboek 29. p. 260-264.",
+       "New Hollstein Dutch 137-1(3)(a)"
+      ],
+      "dim": [
+       "height 190 mm x width 245 mm",
+       "blad: hoogte 190 mm x breedte 245 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/OYOqc/full/max/0/default.jpg"
+     },
+     {
+      "id": "200123011",
+      "inv": [
+       "RP-P-H-Z-217"
+      ],
+      "titres": [
+       "Mars, Venus en Cupido"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1530"
+      ],
+      "refs": [
+       "Bartsch 137",
+       "New Hollstein Dutch 137-1(3)(c)"
+      ],
+      "dim": [
+       "height 188 mm x width 245 mm",
+       "blad: hoogte 188 mm (onderzijde afgesneden) x breedte 245 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/zGulz/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "119",
+    "rijksmuseum": [
+     {
+      "id": "200122989",
+      "inv": [
+       "RP-P-OB-1702"
+      ],
+      "titres": [
+       "De heilige Gerardus"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1512 - 1516"
+      ],
+      "refs": [
+       "Bartsch 119",
+       "New Hollstein Dutch 119-(a)"
+      ],
+      "dim": [
+       "height 109 mm x width 70 mm",
+       "blad: hoogte 109 mm x breedte 70 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/UTakq/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "166",
+    "rijksmuseum": [
+     {
+      "id": "200123055",
+      "inv": [
+       "RP-P-OB-1764"
+      ],
+      "titres": [
+       "Twee jongetjes met een wapenschild, helm en vaandel"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1508 - 1512"
+      ],
+      "refs": [
+       "Bartsch 166",
+       "New Hollstein Dutch 166-(a)"
+      ],
+      "dim": [
+       "height 85 mm x width 107 mm",
+       "blad: hoogte 85 mm x breedte 107 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/RpEqG/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "99",
+    "rijksmuseum": [
+     {
+      "id": "200122856",
+      "inv": [
+       "RP-P-OB-1679"
+      ],
+      "titres": [
+       "De apostel Matthias",
+       "Christus en de apostelen"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1508 - 1512"
+      ],
+      "refs": [
+       "Bartsch 99",
+       "New Hollstein Dutch 99-(a)"
+      ],
+      "dim": [
+       "height 114 mm x width 73 mm",
+       "blad: hoogte 114 mm x breedte 73 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/anLVx/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "167",
+    "rijksmuseum": [
+     {
+      "id": "200485172",
+      "inv": [
+       "RP-P-OB-1765"
+      ],
+      "titres": [
+       "Twee putti met een wapenschild"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1527"
+      ],
+      "refs": [
+       "Bartsch 167",
+       "New Hollstein Dutch 167-(a)",
+       "Orn Cat I 98"
+      ],
+      "dim": [
+       "height 77 mm x width 117 mm",
+       "blad: hoogte 77 mm x breedte 117 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/JtjRu/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "81",
+    "rijksmuseum": [
+     {
+      "id": "200122822",
+      "inv": [
+       "RP-P-OB-1659"
+      ],
+      "titres": [
+       "Maria met kind in een nis"
+      ],
+      "artiste": "Lucas van Leyden",
+      "date": [
+       "1516 - 1520"
+      ],
+      "refs": [
+       "Bartsch 81",
+       "New Hollstein Dutch 81-(a)"
+      ],
+      "dim": [
+       "height 120 mm x width 76 mm",
+       "blad: hoogte 120 mm x breedte 76 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/LhvRx/full/max/0/default.jpg"
+     }
+    ]
+   }
+  ],
+  "met": 231
+ },
+ {
+  "artiste": "Martin Schongauer",
+  "numeros": [
+   {
+    "bartsch": "83",
+    "rijksmuseum": [
+     {
+      "id": "200119354",
+      "inv": [
+       "RP-P-1955-68"
+      ],
+      "titres": [
+       "De tweede dwaze maagd",
+       "De wijze en de dwaze maagden"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 83",
+       "Hollstein German 82"
+      ],
+      "dim": [
+       "height 114 mm x width 65 mm",
+       "blad: hoogte 114 mm x breedte 65 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/FvjpY/full/max/0/default.jpg"
+     },
+     {
+      "id": "200119355",
+      "inv": [
+       "RP-P-OB-1064(R)"
+      ],
+      "titres": [
+       "De tweede dwaze maagd",
+       "De wijze en de dwaze maagden"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 83",
+       "Hollstein German 82"
+      ],
+      "dim": [
+       "height 134 mm x width 82 mm",
+       "blad: hoogte 134 mm x breedte 82 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/mhgdo/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "12",
+    "rijksmuseum": [
+     {
+      "id": "200119295",
+      "inv": [
+       "RP-P-OB-1005"
+      ],
+      "titres": [
+       "De geseling",
+       "De Passie"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 12",
+       "Hollstein German 22"
+      ],
+      "dim": [
+       "height 161 mm x width 113 mm",
+       "blad: hoogte 161 mm x breedte 113 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/JiXuC/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "4",
+    "rijksmuseum": [
+     {
+      "id": "200119284",
+      "inv": [
+       "RP-P-OB-996"
+      ],
+      "titres": [
+       "De geboorte van Christus"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 4",
+       "Hollstein German 5"
+      ],
+      "dim": [
+       "height 255 mm x width 168 mm",
+       "blad: hoogte 255 mm x breedte 168 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/Lbapd/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "36",
+    "rijksmuseum": [
+     {
+      "id": "200119314",
+      "inv": [
+       "RP-P-OB-1025"
+      ],
+      "titres": [
+       "Apostel Jakobus de Meerdere",
+       "De twaalf apostelen"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 36",
+       "Hollstein German 44"
+      ],
+      "dim": [
+       "height 90 mm x width 44 mm",
+       "blad: hoogte 90 mm x breedte 44 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/amiVH/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "29",
+    "rijksmuseum": [
+     {
+      "id": "200119311",
+      "inv": [
+       "RP-P-OB-1021"
+      ],
+      "titres": [
+       "Madonna met kind en papegaai"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 29",
+       "Hollstein German 37-2(2)"
+      ],
+      "dim": [
+       "height 145 mm x width 92 mm",
+       "blad: hoogte 145 mm x breedte 92 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/GQTmH/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "6",
+    "rijksmuseum": [
+     {
+      "id": "200119286",
+      "inv": [
+       "RP-P-1924-734"
+      ],
+      "titres": [
+       "De aanbidding der koningen"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1482"
+      ],
+      "refs": [
+       "Bartsch 6",
+       "Hollstein German 6-2(4)"
+      ],
+      "dim": [
+       "height 253 mm x width 168 mm",
+       "blad: hoogte 253 mm x breedte 168 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/XIeRh/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "3",
+    "rijksmuseum": [
+     {
+      "id": "200119283",
+      "inv": [
+       "RP-P-OB-995"
+      ],
+      "titres": [
+       "Annunciatie"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 3",
+       "Hollstein German 1"
+      ],
+      "dim": [
+       "height 162 mm x width 111 mm",
+       "blad: hoogte 162 mm x breedte 111 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/MiXxS/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "57",
+    "rijksmuseum": [
+     {
+      "id": "200119335",
+      "inv": [
+       "RP-P-OB-1044"
+      ],
+      "titres": [
+       "Heilige Maarten"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 57",
+       "Hollstein German 62"
+      ],
+      "dim": [
+       "height 154 mm x width 104 mm",
+       "blad: hoogte 154 mm x breedte 104 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/LvMdi/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "70",
+    "rijksmuseum": [
+     {
+      "id": "200119343",
+      "inv": [
+       "RP-P-OB-1052"
+      ],
+      "titres": [
+       "De tronende Christus"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 70",
+       "Hollstein German 33-1(3)"
+      ],
+      "dim": [
+       "height 169 mm x width 120 mm",
+       "blad: hoogte 169 mm x breedte 120 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/KsaCH/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "27",
+    "rijksmuseum": [
+     {
+      "id": "200119310",
+      "inv": [
+       "RP-P-OB-1019"
+      ],
+      "titres": [
+       "Madonna met kind"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 27",
+       "Hollstein German 35"
+      ],
+      "dim": [
+       "height 88 mm x width 61 mm",
+       "blad: hoogte 88 mm x breedte 61 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/ylvif/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "66",
+    "rijksmuseum": [
+     {
+      "id": "200119341",
+      "inv": [
+       "RP-P-OB-1050"
+      ],
+      "titres": [
+       "Heilige Veronica"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 66",
+       "Hollstein German 71"
+      ],
+      "dim": [
+       "height 86 mm x width 59 mm",
+       "blad: hoogte 86 mm x breedte 59 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/bRBNe/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "18",
+    "rijksmuseum": [
+     {
+      "id": "200119301",
+      "inv": [
+       "RP-P-OB-1011"
+      ],
+      "titres": [
+       "De graflegging",
+       "De Passie"
+      ],
+      "artiste": "Martin Schongauer",
+      "date": [
+       "c. 1470 - 1491"
+      ],
+      "refs": [
+       "Bartsch 18",
+       "Hollstein German 28"
+      ],
+      "dim": [
+       "height 163 mm x width 116 mm",
+       "blad: hoogte 163 mm x breedte 116 mm"
+      ],
+      "technique": [
+       "2207277"
+      ],
+      "image": "https://iiif.micr.io/iEjKU/full/max/0/default.jpg"
+     }
+    ]
+   }
+  ],
+  "met": 98
+ },
+ {
+  "artiste": "Hans Burgkmair (I)",
+  "numeros": [
+   {
+    "bartsch": "26",
+    "rijksmuseum": [
+     {
+      "id": "200120040",
+      "inv": [
+       "RP-P-1965-321"
+      ],
+      "titres": [
+       "Anna te drieën met Jozef en Joachim"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1512"
+      ],
+      "refs": [
+       "Bartsch 26",
+       "Hollstein German 78"
+      ],
+      "dim": [
+       "height 223 mm x width 150 mm",
+       "beeld: hoogte 223 mm x breedte 150 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/lrJkb/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "7",
+    "rijksmuseum": [
+     {
+      "id": "200120034",
+      "inv": [
+       "RP-P-OB-4343"
+      ],
+      "titres": [
+       "Maria met kind in architecturale omlijsting"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1483 - 1531"
+      ],
+      "refs": [
+       "Bartsch 7",
+       "Hollstein German 66"
+      ],
+      "dim": [
+       "height 317 mm x width 216 mm",
+       "beeld: hoogte 317 mm x breedte 216 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/EFDKO/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "67",
+    "rijksmuseum": [
+     {
+      "id": "200120054",
+      "inv": [
+       "RP-P-OB-4361"
+      ],
+      "titres": [
+       "Ester, Judit en Jaël als drie joodse heldinnen",
+       "Drei güt Ivdin",
+       "Helden en Heldinnen"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1516 - 1519"
+      ],
+      "refs": [
+       "Bartsch 67",
+       "Hollstein German 250"
+      ],
+      "dim": [
+       "height 192 mm x width 130 mm",
+       "beeld: hoogte 192 mm x breedte 130 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/Wjgni/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "5",
+    "rijksmuseum": [
+     {
+      "id": "200120032",
+      "inv": [
+       "RP-P-OB-4341"
+      ],
+      "titres": [
+       "David ziet Batseba baden in zijn tuin"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1519"
+      ],
+      "refs": [
+       "Bartsch 5",
+       "Hollstein German 2-1(3)"
+      ],
+      "dim": [
+       "height 116 mm x width 90 mm",
+       "beeld: hoogte 116 mm x breedte 90 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/PqIhK/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "23",
+    "rijksmuseum": [
+     {
+      "id": "200120039",
+      "inv": [
+       "RP-P-OB-4348"
+      ],
+      "titres": [
+       "Saint George with the Princess and the Slain Dragon",
+       "Sint-Joris met prinses en gedode draak"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1508"
+      ],
+      "refs": [
+       "Bartsch 23",
+       "Hollstein German 253-5(6)"
+      ],
+      "dim": [
+       "height 323 mm x width 231 mm",
+       "beeld: hoogte 323 mm x breedte 231 mm"
+      ],
+      "technique": [
+       "2202330"
+      ],
+      "image": "https://iiif.micr.io/ysQdY/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "8",
+    "rijksmuseum": [
+     {
+      "id": "200120035",
+      "inv": [
+       "RP-P-OB-4344"
+      ],
+      "titres": [
+       "Maria met kind onder een boog"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1508"
+      ],
+      "refs": [
+       "Bartsch 8",
+       "Hollstein German 67-2(2)"
+      ],
+      "dim": [
+       "height 235 mm x width 160 mm",
+       "beeld: hoogte 235 mm x breedte 160 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/adEpb/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "69",
+    "rijksmuseum": [
+     {
+      "id": "200120053",
+      "inv": [
+       "RP-P-OB-4363"
+      ],
+      "titres": [
+       "Heilige Lucretia, Veturia en Virginia als drie heidense heldinnen",
+       "Drei güt Haidin",
+       "Helden en Heldinnen"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1519"
+      ],
+      "refs": [
+       "Bartsch 69",
+       "Hollstein German 252"
+      ],
+      "dim": [
+       "height 194 mm x width 130 mm",
+       "beeld: hoogte 194 mm x breedte 130 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/oUhkp/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "65",
+    "rijksmuseum": [
+     {
+      "id": "200120055",
+      "inv": [
+       "RP-P-1912-356"
+      ],
+      "titres": [
+       "Heilige Helena, heilige Brigita van Zweden en heilige Elisabet van Hongarije als drie beste christelijke vrouwen",
+       "Drei gvt Kristin",
+       "Helden en Heldinnen"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1516"
+      ],
+      "refs": [
+       "Bartsch 65",
+       "Hollstein German 248"
+      ],
+      "dim": [
+       "height 190 mm x width 128 mm",
+       "beeld: hoogte 190 mm x breedte 128 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/rBhzs/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "74",
+    "rijksmuseum": [
+     {
+      "id": "200120058",
+      "inv": [
+       "RP-P-OB-4365"
+      ],
+      "titres": [
+       "Zes geleerden zitten rond een tafel"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1483 - 1519"
+      ],
+      "refs": [
+       "Bartsch 74",
+       "Hollstein German 726-1(2)"
+      ],
+      "dim": [
+       "height 117 mm x width 145 mm",
+       "beeld: hoogte 117 mm x breedte 145 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/fMWvD/full/max/0/default.jpg"
+     },
+     {
+      "id": "200120059",
+      "inv": [
+       "RP-P-1886-A-11363"
+      ],
+      "titres": [
+       "Titelprent met zes geleerden zittend rond een tafel en tekst in boekdruk"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1483 - 1519"
+      ],
+      "refs": [
+       "Bartsch 74",
+       "Hollstein German 726-2(2)"
+      ],
+      "dim": [
+       "height 120 mm x width 147 mm x height 240 mm x width 151 mm",
+       "hoogte 120 mm x breedte 147 mm x hoogte 240 mm x breedte 151 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/vxMuR/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "16",
+    "rijksmuseum": [
+     {
+      "id": "200120038",
+      "inv": [
+       "RP-P-OB-4346"
+      ],
+      "titres": [
+       "Christus in het huis van Marta en Maria"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1483 - 1510"
+      ],
+      "refs": [
+       "Bartsch 16",
+       "Hollstein German 276"
+      ],
+      "dim": [
+       "height 171 mm x width 124 mm",
+       "beeld: hoogte 171 mm x breedte 124 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/kMDNz/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "4",
+    "rijksmuseum": [
+     {
+      "id": "200120031",
+      "inv": [
+       "RP-P-OB-4340"
+      ],
+      "titres": [
+       "Salomo's afgoderij"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1483 - 1531"
+      ],
+      "refs": [
+       "Bartsch 4",
+       "Hollstein German 3-1(3)"
+      ],
+      "dim": [
+       "height 117 mm x width 94 mm",
+       "beeld: hoogte 117 mm x breedte 94 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/ooNkr/full/max/0/default.jpg"
+     }
+    ]
+   },
+   {
+    "bartsch": "32",
+    "rijksmuseum": [
+     {
+      "id": "200120041",
+      "inv": [
+       "RP-P-OB-4349"
+      ],
+      "titres": [
+       "Ruiterportret van Keizer Maximiliaan"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1518"
+      ],
+      "refs": [
+       "Bartsch 32",
+       "Hollstein German 323-6(7)",
+       "p. 43, afb. 2"
+      ],
+      "dim": [
+       "height 325 mm x width 229 mm",
+       "beeld: hoogte 325 mm x breedte 229 mm"
+      ],
+      "technique": [
+       "2202330",
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/gqPWS/full/max/0/default.jpg"
+     },
+     {
+      "id": "200120042",
+      "inv": [
+       "RP-P-OB-4350"
+      ],
+      "titres": [
+       "Ruiterportret van Keizer Maximiliaan"
+      ],
+      "artiste": "Hans Burgkmair (I)",
+      "date": [
+       "1518"
+      ],
+      "refs": [
+       "Bartsch 32",
+       "Hollstein German 323-7(7)"
+      ],
+      "dim": [
+       "height 325 mm x width 229 mm",
+       "beeld: hoogte 325 mm x breedte 229 mm"
+      ],
+      "technique": [
+       "220602"
+      ],
+      "image": "https://iiif.micr.io/kJxie/full/max/0/default.jpg"
+     }
+    ]
+   }
+  ],
+  "met": 130
+ }
+]

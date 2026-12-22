@@ -26,3 +26,14 @@ constate la répartition.
 3. copies, reproductions photographiques, recueils et notices de boîte écartés.
 
 Première lecture par Claude ; **la seconde lecture, humaine, reste due** : jusque-là les œuvres sont « proposées », pas « vérifiées ».
+
+## Écarts
+
+- **Après le tirage, avant toute lecture de la BnF ou du Met** : « anonymous » figurait parmi les artistes éligibles et avait été tiré. Ce n'est
+  pas un artiste, et ses numéros renvoient à des volumes différents. Il est écarté et remplacé par un artiste tiré à la suite, même graine. Les
+  cinq autres artistes et l'ordre de leurs numéros sont inchangés.
+- **Après le premier tirage** : cinq des six artistes tirés n'ont presque aucune notice par planche au catalogue de la BnF (leurs estampes y sont
+  décrites par recueils). Le premier tirage ne peut donc pas donner dix œuvres. Son résultat est conservé et publié tel quel. **Second tirage**,
+  règle fixée avant de lire les notices BnF des artistes restants : on recense les douze artistes éligibles ; on garde ceux dont la BnF décrit
+  individuellement au moins 10 numéros de Bartsch ; on reprend le tour de rôle, même graine, numéros mélangés par artiste, en complétant jusqu'à
+  dix œuvres sans limite par artiste. Ce second lot ne représente que les artistes catalogués à la pièce par la BnF.
