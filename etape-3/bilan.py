@@ -117,7 +117,7 @@ def main():
         t = par_oeuvre(lignes, bon)
         p = taux(t)
         return (
-            dict(taux=p, ic=bornes(taux(t, w) for w in W[:2000]), n=sum(y for _, y in t.values()))
+            dict(taux=p, ic=bornes(taux(t, w) for w in W), n=sum(y for _, y in t.values()))
             if t
             else dict(taux=None, ic=(None, None), n=0)
         )
@@ -237,7 +237,7 @@ def main():
             for s in SOURCES
         ]
         p = decomposer([[taux(t) for t in r] for r in cases])
-        tir = [decomposer([[taux(t, w) for t in r] for r in cases]) for w in W[:3000]]
+        tir = [decomposer([[taux(t, w) for t in r] for r in cases]) for w in W]
         ic = [bornes(x[i] for x in tir) for i in range(3)]
         lignes.append([titre, *(f"{pc(a)} [{pc(b)[:-2]}–{pc(c)[:-2]}]" for a, (b, c) in zip(p, ic, strict=True))])
         sortie[titre] = dict(parts=p, ic=ic)
