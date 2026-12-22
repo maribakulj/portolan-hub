@@ -10,7 +10,7 @@ import random
 import sys
 
 ICI = pathlib.Path(__file__).parent
-sys.path.insert(0, str(ICI))
+sys.path[:0] = [str(ICI), str(ICI.parent / "etape-2")]
 import bilan  # noqa: E402
 
 LOTS = 4
