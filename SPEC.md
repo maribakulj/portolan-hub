@@ -13,12 +13,12 @@ et pourquoi le reste échappe.
 
 Portolan est donc deux choses qui se tiennent : une expérience, et le petit SDK multi-sources qu'elle exige.
 
-**Un exemple réel.** *Melencolia I* de Dürer, rang de la première notice portant ce titre
+**Un exemple réel.** *Melencolia I* de Dürer, rang de la première notice portant ce titre et attribuée à Dürer
 ([sonde](spikes/melencolia/sonde.py), [sortie](spikes/melencolia/sortie.txt)) :
 
 | demande | BnF, catalogue général | Rijksmuseum, titre | Met | V&A | Art Institute of Chicago |
 |---|---|---|---|---|---|
-| « Melencolia » | 1 | photographies seulement | 2 | 1 | 1 |
+| « Melencolia » | 5 | photographies seulement | 2 | 1 | 1 |
 | « La Mélancolie Dürer » | 1 | 0 résultat | non trouvée | 0 résultat | 21 |
 | « Melancholy Dürer » | 0 résultat | 0 résultat | 1 | 1 | 22 |
 | critère inexistant | diagnostic et 0 résultat | refus (400) | ignoré en silence | ignoré en silence | ignoré en silence |
@@ -41,7 +41,8 @@ le fonds constant : tout échec vient de la description, de la recherche ou de l
 **sans passer par les recherches évaluées**, sinon on ne garderait que ce qui se trouve déjà : export CSV du Met, moissonnage OAI-PMH du
 Rijksmuseum, numéros de catalogues raisonnés. Chaque appariement est vérifié par deux personnes ; copies, reproductions et recueils
 sont écartés ou codés à part. La BnF décrit certaines estampes par boîtes entières (« Boîte 1 : Bartsch 1 à 19 ») : ces cas forment
-une catégorie, pas un échec de recherche.
+une catégorie, pas un échec de recherche. L'étape 0 a montré que c'est le cas le plus fréquent : sur douze artistes, trois seulement ont l'essentiel de
+leurs planches décrites à la pièce avec un numéro de Bartsch.
 
 **Sources.** BnF (catalogue général, SRU), Rijksmuseum (Search API) et Met (API de collection, v1.1). Elles sont accessibles sans clé et
 aussi différentes que possible : index nommés, filtres stricts, plein texte. V&A et Chicago restent en réserve.
@@ -114,7 +115,7 @@ Du prototype, on reprend l'idée du registre, `Source` et `Capability`. On laiss
 
 | étape | produit | on s'arrête ou on révise si |
 |---|---|---|
-| 0. Recrutement | 10 œuvres appariées à la main dans les trois sources | la voie indépendante ne donne pas 10 œuvres vérifiées : changer de source ou de type d'objet |
+| 0. Recrutement ([fait](etape-0/RESULTATS.md), seconde lecture due) | 10 œuvres appariées à la main dans les trois sources | la voie indépendante ne donne pas 10 œuvres vérifiées : changer de source ou de type d'objet |
 | 1. Instrument | trois sources, `sonder`, `chercher`, `notice`, tests hors ligne | une source ne permet pas de relire une notice par identifiant |
 | 2. Pilote | 10 œuvres × 3 sources × 4 usages, relu à la main | la suite de contrôles laisse plus d'un échec sur cinq sans cause |
 | 3. Mesure | protocole figé, 50 œuvres, résultats et données | — |
@@ -137,6 +138,8 @@ La place à vérifier est à leur croisement : la même œuvre, plusieurs instit
 
 ## 7. Décisions à prendre
 
+0. Les œuvres conservées dans un recueil sans notice propre : les laisser hors de l'expérience, ou mesurer à part cette première barrière ?
+   Recommandation : à part, comme un simple décompte par artiste, sans élargir la version 1.
 1. Les trois sources : BnF, Rijksmuseum, Met ?
 2. L'autorité qui fournit titres et variantes : catalogues raisonnés (Bartsch, Hollstein), Wikidata, ou les deux ?
 3. Qui est la seconde personne pour les appariements ?

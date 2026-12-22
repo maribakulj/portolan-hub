@@ -1,0 +1,3689 @@
+{
+ "Albrecht Dürer": [
+  {
+   "bartsch": "57",
+   "rijksmuseum": [
+    {
+     "id": "200122275",
+     "inv": [
+      "RP-P-OB-1219"
+     ],
+     "titres": [
+      "The Vision of St Eustace",
+      "Het visioen van Sint-Eustachius"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1499 - 1503"
+     ],
+     "refs": [
+      "Bartsch 57",
+      "Meder 60-a-b"
+     ],
+     "dim": [
+      "height 359 mm x width 261 mm",
+      "blad: hoogte 359 mm x breedte 261 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/HkRxn/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb420574446",
+     "titre": "[Saint Eustache]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[ca 1501]"
+     ],
+     "dim": [
+      "35,7 x 26 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 57",
+      "Hollstein, 60",
+      "Meder, 60",
+      "Musée du Petit-Palais 1996, 153"
+     ],
+     "notes": [
+      "Dans le quart supérieur gauche, annotation à la plume : \"nau 1758\" et signature"
+     ],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42079019s",
+     "titre": "[Saint Eustache]",
+     "usage": [],
+     "auteurs": [
+      "Dürer",
+      "+Küffner"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "bur"
+     ],
+     "date": [
+      "[ca 1501]"
+     ],
+     "dim": [
+      "35,7 x 25,5 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 57",
+      "Hollstein, 60",
+      "Meder, 60",
+      "Musée du Petit-Palais 1996, 153"
+     ],
+     "notes": [],
+     "recueil": []
+    }
+   ]
+  },
+  {
+   "bartsch": "58",
+   "rijksmuseum": [
+    {
+     "id": "200122274",
+     "inv": [
+      "RP-P-OB-1220"
+     ],
+     "titres": [
+      "De Heilige Antonius voor een stad"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1519"
+     ],
+     "refs": [
+      "Bartsch 58",
+      "Meder 51-a"
+     ],
+     "dim": [
+      "height 98 mm x width 142 mm",
+      "blad: hoogte 98 mm x breedte 142 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/SACKz/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122276",
+     "inv": [
+      "RP-P-OB-1221"
+     ],
+     "titres": [
+      "De Heilige Antonius voor een stad"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1519"
+     ],
+     "refs": [
+      "Bartsch 58",
+      "Meder 51-a"
+     ],
+     "dim": [
+      "height 98 mm x width 142 mm",
+      "blad: hoogte 98 mm x breedte 142 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/MRmwL/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45854674r",
+     "titre": "[Le Christ en croix avec trois anges]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "58,5 x 42,4 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 236",
+      "Bartsch, 58",
+      "Meder, 182"
+     ],
+     "notes": [
+      "Le deuxième état comporte l'ajout d'un deuxième bois, dans la partie inférieure, d'une autre main."
+     ],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42056942n",
+     "titre": "[Saint Antoine]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1519]"
+     ],
+     "dim": [
+      "9,8 x 14,2 cm (élt d'impr.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 58",
+      "Hollstein, 51",
+      "Meder, 51",
+      "Musée du Petit-Palais 1996, 220"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "32",
+   "rijksmuseum": [
+    {
+     "id": "200122245",
+     "inv": [
+      "RP-P-OB-1190"
+     ],
+     "titres": [
+      "Maria, een sterrenkroon op het hoofd en een scepter in de hand, met kind op de maansikkel"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1516"
+     ],
+     "refs": [
+      "Bartsch 32",
+      "Meder 37-a-b"
+     ],
+     "dim": [
+      "height 118 mm x width 74 mm",
+      "blad: hoogte 118 mm x breedte 74 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/oVecX/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122373",
+     "inv": [
+      "RP-P-OB-1336"
+     ],
+     "titres": [
+      "Christus voor Herodes",
+      "De kleine Passie"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1509"
+     ],
+     "refs": [
+      "Bartsch 32",
+      "Meder 141-Vor dem Text [?]"
+     ],
+     "dim": [
+      "height 127 mm x width 97 mm",
+      "beeld: hoogte 127 mm x breedte 97 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/rOFRf/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb458543936",
+     "titre": "[Le Christ devant Hérode]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "12,8 x 10 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 202",
+      "Bartsch, 32",
+      "Meder, 141"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42056244d",
+     "titre": "[La Vierge sur un croissant de lune, avec une couronne étoilée et un sceptre]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1516]"
+     ],
+     "dim": [
+      "11,8 x 7,4 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 32",
+      "Hollstein, 37",
+      "Meder, 37",
+      "Musée du Petit-Palais 1996, 214"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "158",
+   "rijksmuseum": [
+    {
+     "id": "200122530",
+     "inv": [
+      "RP-P-1961-793"
+     ],
+     "titres": [
+      "Wapen van keizer Maximiliaan I"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1504"
+     ],
+     "refs": [
+      "Bartsch 158",
+      "Meder 283-2a-b(2)"
+     ],
+     "dim": [
+      "height 233 mm x width 150 mm",
+      "beeld: hoogte 233 mm x breedte 150 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/DjrGp/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45841411c",
+     "titre": "[Armoiries de Maximilien, Roi des Romains]",
+     "usage": [],
+     "auteurs": [
+      "+Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "24,1 x 15,5 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, A-34-2",
+      "Bartsch, 158",
+      "Meder, 283"
+     ],
+     "notes": [
+      "Le monogramme de Dürer et l'année sont faux",
+      "Attribution : anonyme ou école de Dürer"
+     ],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "27",
+   "rijksmuseum": [
+    {
+     "id": "200122368",
+     "inv": [
+      "RP-P-OB-1331"
+     ],
+     "titres": [
+      "Gevangenneming",
+      "De kleine Passie"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1509"
+     ],
+     "refs": [
+      "Bartsch 27",
+      "Meder 136-Ohne Text-a"
+     ],
+     "dim": [
+      "height 129 mm x width 99 mm",
+      "beeld: hoogte 129 mm x breedte 99 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/paPGa/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb458543727",
+     "titre": "[L'Arrestation du Christ]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "12,8 x 9,9 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 197",
+      "Bartsch, 27",
+      "Meder, 136"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "51",
+   "rijksmuseum": [
+    {
+     "id": "200122392",
+     "inv": [
+      "RP-P-OB-1355"
+     ],
+     "titres": [
+      "Uitstorting van de Heilige Geest",
+      "De kleine Passie"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1510"
+     ],
+     "refs": [
+      "Bartsch 51",
+      "Meder 160-Lateinische Textausgabe 1511"
+     ],
+     "dim": [
+      "height 126 mm x width 96 mm",
+      "beeld: hoogte 126 mm x breedte 96 mm"
+     ],
+     "technique": [
+      "220103",
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/skBaL/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122266",
+     "inv": [
+      "RP-P-OB-1211"
+     ],
+     "titres": [
+      "De Heilige Christoffel draagt het Christuskind"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1521"
+     ],
+     "refs": [
+      "Bartsch 51",
+      "Meder 53-a"
+     ],
+     "dim": [
+      "height 118 mm x width 75 mm",
+      "blad: hoogte 118 mm x breedte 75 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/nuzEw/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45854581r",
+     "titre": "[La Pentecôte]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "12,9 x 9,9 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 221",
+      "Bartsch, 51",
+      "Meder, 160"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42056966n",
+     "titre": "[Saint Christophe tourné vers la gauche]",
+     "usage": [],
+     "auteurs": [
+      "Dürer",
+      "+Bégon"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1521]"
+     ],
+     "dim": [
+      "11,7 x 7,5 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 51",
+      "Hollstein, 53",
+      "Meder, 53",
+      "Musée du Petit-Palais 1996, 224"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "85",
+   "rijksmuseum": [
+    {
+     "id": "200122312",
+     "inv": [
+      "RP-P-OB-1251"
+     ],
+     "titres": [
+      "De oosterling en zijn vrouw",
+      "De Turkse familie"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1494 - 1498"
+     ],
+     "refs": [
+      "Bartsch 85",
+      "Meder 80-b"
+     ],
+     "dim": [
+      "height 109 mm x width 77 mm",
+      "blad: hoogte 109 mm x breedte 77 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/JxQTb/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122435",
+     "inv": [
+      "RP-P-OB-1410"
+     ],
+     "titres": [
+      "Aanbidding door de herders",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1503"
+     ],
+     "refs": [
+      "Bartsch 85",
+      "Meder 197-Vor dem Text-b"
+     ],
+     "dim": [
+      "height 293 mm x width 207 mm",
+      "blad: hoogte 293 mm x breedte 207 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/YKQKl/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122436",
+     "inv": [
+      "RP-P-OB-1411"
+     ],
+     "titres": [
+      "Aanbidding door de herders",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1503"
+     ],
+     "refs": [
+      "Bartsch 85",
+      "Meder 197-Weitere Ausgaben ohne Text-b"
+     ],
+     "dim": [
+      "height 298 mm x width 210 mm",
+      "beeld: hoogte 298 mm x breedte 210 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/JHwMx/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122437",
+     "inv": [
+      "RP-P-H-Z-252"
+     ],
+     "titres": [
+      "Aanbidding door de herders",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1503"
+     ],
+     "refs": [
+      "Bartsch 85",
+      "Meder 197-Weitere Ausgaben ohne Text-c"
+     ],
+     "dim": [
+      "height 296 mm x width 208 mm",
+      "beeld: hoogte 296 mm x breedte 208 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/OYhqS/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45820937s",
+     "titre": "[La Nativité]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "30 x 21,3 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 175",
+      "Bartsch, 85",
+      "Meder, 197"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42058265v",
+     "titre": "[L'oriental et sa femme]",
+     "usage": [
+      "[Famille de gitans]",
+      "[Le Turc et sa famille]"
+     ],
+     "auteurs": [
+      "Dürer",
+      "+Marolles"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[ca 1496]"
+     ],
+     "dim": [
+      "10,5 x 7,7 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 85",
+      "Hollstein, 80",
+      "Meder, 80",
+      "Musée du Petit-Palais 1996, 30"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "170",
+   "rijksmuseum": [
+    {
+     "id": "200122519",
+     "inv": [
+      "RP-P-OB-1510"
+     ],
+     "titres": [
+      "Wapen van Johann Tscherte",
+      "Soli deo gloria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1516 - 1520"
+     ],
+     "refs": [
+      "Bartsch 170",
+      "Meder 294-b"
+     ],
+     "dim": [
+      "height 186 mm x width 143 mm",
+      "beeld: hoogte 186 mm x breedte 143 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/vgboy/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45865047n",
+     "titre": "[Armoiries de Johann Toscherte]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "18,6 x 14,6 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 249a",
+      "Bartsch, 170",
+      "Meder, 294"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "133",
+   "rijksmuseum": [
+    {
+     "id": "200122501",
+     "inv": [
+      "RP-P-OB-1472"
+     ],
+     "titres": [
+      "De schoolmeester"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1510"
+     ],
+     "refs": [
+      "Bartsch 133",
+      "Meder 267-1b(2)"
+     ],
+     "dim": [
+      "height 128 mm x width 98 mm",
+      "beeld: hoogte 128 mm x breedte 98 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/KJezu/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb421151327",
+     "titre": "[Le maître d'école]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "13 x 9,9 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 150",
+      "Bartsch, 133",
+      "Meder, 267"
+     ],
+     "notes": [
+      "Le bois a été utilisé pour une édition en 1510, il s'agit du bois seul"
+     ],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "47",
+   "rijksmuseum": [
+    {
+     "id": "200122388",
+     "inv": [
+      "RP-P-OB-1351"
+     ],
+     "titres": [
+      "Christus verschijnt aan Maria Magdalena (Noli me tangere)",
+      "De kleine Passie"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1510"
+     ],
+     "refs": [
+      "Bartsch 47",
+      "Meder 156-Vor dem Text"
+     ],
+     "dim": [
+      "height 127 mm x width 98 mm",
+      "beeld: hoogte 127 mm x breedte 98 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/FYkzY/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122262",
+     "inv": [
+      "RP-P-OB-1207"
+     ],
+     "titres": [
+      "De apostel Bartholomeus",
+      "De apostelen"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1523"
+     ],
+     "refs": [
+      "Bartsch 47",
+      "Meder 45-a"
+     ],
+     "dim": [
+      "height 121 mm x width 75 mm",
+      "blad: hoogte 121 mm x breedte 75 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/MlZIB/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45854568j",
+     "titre": "[Noli me tangere]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "12,9 x 11 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 217",
+      "Bartsch, 47",
+      "Meder, 156"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42056708x",
+     "titre": "[Saint Barthélemy]",
+     "usage": [],
+     "auteurs": [
+      "Dürer",
+      "+Marolles"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1523]"
+     ],
+     "dim": [
+      "12,3 x 7,5 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 47",
+      "Hollstein, 45",
+      "Meder, 45",
+      "Musée du Petit-Palais 1996, 227"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "19",
+   "rijksmuseum": [
+    {
+     "id": "200122229",
+     "inv": [
+      "RP-P-OB-1175"
+     ],
+     "titres": [
+      "Christus op de Olijfberg"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1515"
+     ],
+     "refs": [
+      "Bartsch 19",
+      "Meder 19-Vor den Rostflecken-c"
+     ],
+     "dim": [
+      "height 222 mm x width 157 mm",
+      "blad: hoogte 222 mm x breedte 157 mm"
+     ],
+     "technique": [
+      "2202942"
+     ],
+     "image": "https://iiif.micr.io/CBNVq/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45854232q",
+     "titre": "[L'Annonciation]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "12,8 x 9,7 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 189",
+      "Bartsch, 19",
+      "Meder, 128"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb420539240",
+     "titre": "[Le Christ au Jardin des Oliviers]",
+     "usage": [],
+     "auteurs": [
+      "Dürer",
+      "+Bégon"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "eau-forte"
+     ],
+     "date": [
+      "[1515]"
+     ],
+     "dim": [
+      "22,5 x 15,8 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 19",
+      "Hollstein, 19",
+      "Meder, 19",
+      "Musée du Petit-Palais 1996, 211"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "77",
+   "rijksmuseum": [
+    {
+     "id": "200122301",
+     "inv": [
+      "RP-P-OB-1240"
+     ],
+     "titres": [
+      "Nemesis",
+      "De grote Fortuna"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1499 - 1503"
+     ],
+     "refs": [
+      "Bartsch 77",
+      "Meder 72-2d(2)"
+     ],
+     "dim": [
+      "height 327 mm x width 230 mm",
+      "blad: hoogte 327 mm x breedte 230 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/OoBPE/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122302",
+     "inv": [
+      "RP-P-OB-1241"
+     ],
+     "titres": [
+      "Nemesis",
+      "De grote Fortuna"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1499 - 1503"
+     ],
+     "refs": [
+      "Bartsch 77",
+      "Meder 72-2a(2)"
+     ],
+     "dim": [
+      "height 334 mm x width 231 mm",
+      "plaatrand: hoogte 334 mm x breedte 231 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/EMlra/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122303",
+     "inv": [
+      "RP-P-OB-1242"
+     ],
+     "titres": [
+      "Nemesis",
+      "De grote Fortuna"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1499 - 1503"
+     ],
+     "refs": [
+      "Bartsch 77",
+      "Meder 72-2d(2)"
+     ],
+     "dim": [
+      "height 336 mm x width 231 mm",
+      "blad: hoogte 336 mm x breedte 231 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/zUEJs/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122412",
+     "inv": [
+      "RP-P-OB-1395"
+     ],
+     "titres": [
+      "Het offer van Joachim wordt geweigerd",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1506"
+     ],
+     "refs": [
+      "Bartsch 77",
+      "Meder 189-Lateinische Buchausgabe 1511"
+     ],
+     "dim": [
+      "height 296 mm x width 210 mm",
+      "beeld: hoogte 296 mm x breedte 210 mm"
+     ],
+     "technique": [
+      "220103",
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/AJMOZ/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122413",
+     "inv": [
+      "RP-P-OB-1396"
+     ],
+     "titres": [
+      "Het offer van Joachim wordt geweigerd",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1506"
+     ],
+     "refs": [
+      "Bartsch 77",
+      "Meder 189-Weitere Ausgaben ohne Text-d/f"
+     ],
+     "dim": [
+      "height 297 mm x width 213 mm",
+      "beeld: hoogte 297 mm x breedte 213 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/NqogG/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122414",
+     "inv": [
+      "RP-P-H-Z-250"
+     ],
+     "titres": [
+      "Het offer van Joachim wordt geweigerd",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1506"
+     ],
+     "refs": [
+      "Bartsch 77",
+      "Meder 189-Weitere Ausgaben ohne Text-d/f [?]"
+     ],
+     "dim": [
+      "height 294 mm x width 212 mm",
+      "beeld: hoogte 294 mm x breedte 212 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/RxgBp/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb458203959",
+     "titre": "[Le grand-prêtre refusant l'offrande de Joachim]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "29,8 x 21,4  cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 167",
+      "Bartsch, 77",
+      "Meder, 189"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42057928b",
+     "titre": "[Némésis]",
+     "usage": [
+      "[La grande fortune]"
+     ],
+     "auteurs": [
+      "Dürer",
+      "+Marolles"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1501-1502]"
+     ],
+     "dim": [
+      "33,5 x 23,1 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 77",
+      "Hollstein, 72",
+      "Meder, 72",
+      "Musée du Petit-Palais 1996, 154"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "78",
+   "rijksmuseum": [
+    {
+     "id": "200122304",
+     "inv": [
+      "RP-P-OB-1243"
+     ],
+     "titres": [
+      "Fortuna",
+      "De kleine Fortuna"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1493 - 1498"
+     ],
+     "refs": [
+      "Bartsch 78",
+      "Meder 71-c"
+     ],
+     "dim": [
+      "height 122 mm x width 67 mm",
+      "blad: hoogte 122 mm x breedte 67 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/GAFfc/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122305",
+     "inv": [
+      "RP-P-OB-1244"
+     ],
+     "titres": [
+      "De kleine Fortuna"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1493 - 1498"
+     ],
+     "refs": [
+      "Bartsch 78",
+      "Meder 71-c"
+     ],
+     "dim": [
+      "height 120 mm x width 66 mm",
+      "blad: hoogte 120 mm x breedte 66 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/vOXGC/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122415",
+     "inv": [
+      "RP-P-OB-1397"
+     ],
+     "titres": [
+      "De aankondiging aan Joachim",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1506"
+     ],
+     "refs": [
+      "Bartsch 78",
+      "Meder 190-Weitere Ausgaben ohne Text-e"
+     ],
+     "dim": [
+      "height 298 mm x width 210 mm",
+      "beeld: hoogte 298 mm x breedte 210 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/gOgXi/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122416",
+     "inv": [
+      "RP-P-OB-1398"
+     ],
+     "titres": [
+      "De aankondiging aan Joachim",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1506"
+     ],
+     "refs": [
+      "Bartsch 78",
+      "Meder 190-Lateinische Buchausgabe 1511"
+     ],
+     "dim": [
+      "height 298 mm x width 208 mm",
+      "beeld: hoogte 298 mm x breedte 208 mm"
+     ],
+     "technique": [
+      "220103",
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/pYSNH/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122417",
+     "inv": [
+      "RP-P-H-Z-236"
+     ],
+     "titres": [
+      "De aankondiging aan Joachim",
+      "Leven van Maria"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1502 - 1506"
+     ],
+     "refs": [
+      "Bartsch 78",
+      "Meder 190-Weitere Ausgaben ohne Text-d"
+     ],
+     "dim": [
+      "height 296 mm x width 209 mm",
+      "beeld: hoogte 296 mm x breedte 209 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/xcqXL/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45820423q",
+     "titre": "[Joachim et l'ange]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "30,1 x 21,3 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 168",
+      "Meder, 190",
+      "Bartsch, 78"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42057912z",
+     "titre": "[La petite fortune]",
+     "usage": [],
+     "auteurs": [
+      "Dürer",
+      "+Marolles"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[ca 1496]"
+     ],
+     "dim": [
+      "11,5 x 6,6 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 78",
+      "Hollstein, 71",
+      "Meder, 71",
+      "Musée du Petit-Palais 1996, 29"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "37",
+   "rijksmuseum": [
+    {
+     "id": "200122251",
+     "inv": [
+      "RP-P-OB-1196"
+     ],
+     "titres": [
+      "Maria met kind gekroond door een engel"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1520"
+     ],
+     "refs": [
+      "Bartsch 37",
+      "Meder 41-Mit der Stichellinie-a [?]"
+     ],
+     "dim": [
+      "height 138 mm x width 99 mm",
+      "blad: hoogte 138 mm x breedte 99 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/GSzmN/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122378",
+     "inv": [
+      "RP-P-OB-1341"
+     ],
+     "titres": [
+      "Kruisdraging",
+      "De kleine Passie"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1509"
+     ],
+     "refs": [
+      "Bartsch 37",
+      "Meder 146-Ohne Text-a"
+     ],
+     "dim": [
+      "height 127 mm x width 98 mm",
+      "beeld: hoogte 127 mm x breedte 98 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/gYQUI/full/max/0/default.jpg"
+    },
+    {
+     "id": "200122399",
+     "inv": [
+      "RP-P-OB-1362"
+     ],
+     "titres": [
+      "Kruisdraging, Veronica met de zweetdoek, Kruisoprichting, Kruisiging",
+      "De kleine Passie"
+     ],
+     "artiste": "Albrecht Dürer",
+     "date": [
+      "1509 - 1510"
+     ],
+     "refs": [
+      "Bartsch 37",
+      "Bartsch 38",
+      "Bartsch 39",
+      "Bartsch 40",
+      "Meder 146",
+      "Meder 147",
+      "Meder 148",
+      "Meder 149"
+     ],
+     "dim": [
+      "height 127 mm x width 97 mm",
+      "height 352 mm x width 252 mm",
+      "blad: hoogte 352 mm x breedte 252 mm",
+      "elke prent: hoogte 127 mm x breedte 97 mm"
+     ],
+     "technique": [
+      "220602"
+     ],
+     "image": "https://iiif.micr.io/uZLyn/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb45854505n",
+     "titre": "[Le Portement de croix]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "gravure sur bois"
+     ],
+     "date": [],
+     "dim": [
+      "12,9 x 10 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Schoch, 207",
+      "Bartsch, 37",
+      "Meder, 146"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Œuvre d'Albrecht Dürer. Bois. Œuvre de Réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb420563738",
+     "titre": "[La Vierge couronnée par un ange]",
+     "usage": [],
+     "auteurs": [
+      "Dürer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1520]"
+     ],
+     "dim": [
+      "13,9 x 10 cm (tr. c.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 37",
+      "Hollstein, 41",
+      "Meder, 41",
+      "Musée du Petit-Palais 1996, 221"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre d'Albrecht Dürer. Burins et eaux-fortes. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  }
+ ],
+ "Marcantonio Raimondi": [
+  {
+   "bartsch": "389",
+   "rijksmuseum": [
+    {
+     "id": "200123769",
+     "inv": [
+      "RP-P-OB-11.994"
+     ],
+     "titres": [
+      "Vrouw als personificatie van Kracht (Fortitudo) leunend op zuil staand in nis",
+      "Zeven Deugden"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510 - 1527"
+     ],
+     "refs": [
+      "Bartsch 389"
+     ],
+     "dim": [
+      "height 221 mm x width 110 mm",
+      "plaatrand: hoogte 221 mm x breedte 110 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/aCMWc/full/max/0/default.jpg"
+    },
+    {
+     "id": "200123770",
+     "inv": [
+      "RP-P-OB-11.995"
+     ],
+     "titres": [
+      "Vrouw als personificatie van Kracht (Fortitudo) leunend op zuil staand in nis",
+      "Zeven Deugden"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510 - 1527"
+     ],
+     "refs": [
+      "Bartsch 389"
+     ],
+     "dim": [
+      "height 208 mm x width 105 mm",
+      "blad: hoogte 208 mm x breedte 105 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/uBUkV/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb421233586",
+     "titre": "[La force]",
+     "usage": [],
+     "auteurs": [
+      "Raimondi"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[entre 1506 et 1534]"
+     ],
+     "dim": [
+      "214 x 105 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 389",
+      "Illustrated Bartsch, 389",
+      "Delaborde, 149",
+      "Courboin, 9982"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "16",
+   "rijksmuseum": [
+    {
+     "id": "200123884",
+     "inv": [
+      "RP-P-H-202"
+     ],
+     "titres": [
+      "Aanbidding van het Christuskind door Maria en Jozef en de herders"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1502 - 1506"
+     ],
+     "refs": [
+      "Bartsch 16"
+     ],
+     "dim": [
+      "height 356 mm x width 274 mm",
+      "blad: hoogte 356 mm x breedte 274 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/AKACB/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42119022m",
+     "titre": "[La Nativité]",
+     "usage": [],
+     "auteurs": [
+      "Raimondi"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[entre 1506 et 1534]"
+     ],
+     "dim": [
+      "366 x 277 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 16",
+      "Illustrated Bartsch, 16",
+      "Delaborde, 7",
+      "Courboin, 9868"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42119047z",
+     "titre": "[La Nativité]",
+     "usage": [],
+     "auteurs": [
+      "Raimondi"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[entre 1506 et 1534]"
+     ],
+     "dim": [
+      "366 x 277 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 16",
+      "Illustrated Bartsch, 16",
+      "Delaborde, 7",
+      "Courboin, n.d."
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "489",
+   "rijksmuseum": [
+    {
+     "id": "200386403",
+     "inv": [
+      "RP-P-OB-9874"
+     ],
+     "titres": [
+      "Brander voor wierook of parfum gedragen door kariatiden"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1515 - 1525"
+     ],
+     "refs": [
+      "Bartsch 489",
+      "Orn Cat I 622",
+      "Peter Fuhring, 'Ornament Prints in Amsterdam', Print Quarterly 6 (1989), p. 333."
+     ],
+     "dim": [
+      "height 314 mm x width 175 mm",
+      "plaatrand: hoogte 314 mm x breedte 175 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/PQAtm/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42132441q",
+     "titre": "[Deux figures de femmes supportant un brûle-parfums]",
+     "usage": [
+      "[La cassolette]"
+     ],
+     "auteurs": [
+      "Raimondi",
+      "+Raphaël"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[entre 1512 et 1520]"
+     ],
+     "dim": [
+      "302 x 168 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 489",
+      "Illustrated Bartsch, 489",
+      "Delaborde, 213",
+      "Courboin, 10007"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb421324631",
+     "titre": "[Deux figures de femmes supportant un brûle-parfums]",
+     "usage": [
+      "[La cassolette]"
+     ],
+     "auteurs": [
+      "Raimondi",
+      "+Raphaël"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[entre 1512 et 1520]"
+     ],
+     "dim": [
+      "302 x 168 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 489",
+      "Illustrated Bartsch, 489",
+      "Delaborde, 213",
+      "Courboin, n.d."
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "200",
+   "rijksmuseum": [
+    {
+     "id": "200123670",
+     "inv": [
+      "RP-P-OB-11.909"
+     ],
+     "titres": [
+      "Cleopatra halfnaakt liggend op bed"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1515 - 1527"
+     ],
+     "refs": [
+      "Bartsch 200"
+     ],
+     "dim": [
+      "height 105 mm x width 175 mm",
+      "blad: hoogte 105 mm x breedte 175 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/ArYMt/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": []
+  },
+  {
+   "bartsch": "182",
+   "rijksmuseum": [
+    {
+     "id": "200123654",
+     "inv": [
+      "RP-P-OB-11.899"
+     ],
+     "titres": [
+      "Heilige Marta met wijwatervat en vastgebonden duivel",
+      "S MARTA"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1500 - 1527"
+     ],
+     "refs": [
+      "Bartsch 182"
+     ],
+     "dim": [
+      "height 85 mm x width 53 mm",
+      "blad: hoogte 85 mm x breedte 53 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/MJbMu/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": []
+  },
+  {
+   "bartsch": "68",
+   "rijksmuseum": [
+    {
+     "id": "200123514",
+     "inv": [
+      "RP-P-OB-11.769"
+     ],
+     "titres": [
+      "Apostel Johannes de Evangelist met miskelk en adelaar",
+      "Christus en de Apostelen",
+      "S Ioannes"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1517 - 1527"
+     ],
+     "refs": [
+      "Bartsch 68"
+     ],
+     "dim": [
+      "height 211 mm x width 137 mm",
+      "blad: hoogte 211 mm x breedte 137 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/DYlzF/full/max/0/default.jpg"
+    },
+    {
+     "id": "200404236",
+     "inv": [
+      "RP-P-H-A-47"
+     ],
+     "titres": [
+      "Apostel Johannes de Evangelist met miskelk en adelaar",
+      "Christus en de apostelen",
+      "S Ioannes"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1517 - 1527"
+     ],
+     "refs": [
+      "Bartsch 68"
+     ],
+     "dim": [
+      "height 188 mm x width 94 mm",
+      "blad: hoogte 188 mm x breedte 94 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/Pkbwj/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb46673001v",
+     "titre": "[Saint Jean]",
+     "usage": [],
+     "auteurs": [
+      "Raimondi",
+      "+Raphaël"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[15..]"
+     ],
+     "dim": [
+      "20,8 x 13,8 cm (feuille)"
+     ],
+     "nb": [
+      "1 estampe"
+     ],
+     "refs": [
+      "Delaborde, d. 9",
+      "Illustrated Bartsch, 68",
+      "Bartsch, 68"
+     ],
+     "notes": [
+      "Henri Delaborde conteste l'attribution de la pièce à Raimondi"
+     ],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "161",
+   "rijksmuseum": [
+    {
+     "id": "200123630",
+     "inv": [
+      "RP-P-OB-11.875"
+     ],
+     "titres": [
+      "Heilige Petrus Martyr met mes in schedel",
+      "SPM"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1500 - 1527"
+     ],
+     "refs": [
+      "Bartsch 161"
+     ],
+     "dim": [
+      "height 86 mm x width 54 mm",
+      "blad: hoogte 86 mm x breedte 54 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/hfNqA/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": []
+  },
+  {
+   "bartsch": "313",
+   "rijksmuseum": [
+    {
+     "id": "200123716",
+     "inv": [
+      "RP-P-OB-11.951"
+     ],
+     "titres": [
+      "Venus hurkend bij zuil waarop Amor staat"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510 - 1527"
+     ],
+     "refs": [
+      "Bartsch 313"
+     ],
+     "dim": [
+      "height 218 mm x width 141 mm",
+      "blad: hoogte 218 mm x breedte 141 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/JpgRX/full/max/0/default.jpg"
+    },
+    {
+     "id": "200123717",
+     "inv": [
+      "RP-P-OB-11.952"
+     ],
+     "titres": [
+      "Venus hurkend bij zuil waarop Amor staat"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510 - 1527"
+     ],
+     "refs": [
+      "Bartsch 313"
+     ],
+     "dim": [
+      "height 223 mm x width 140 mm",
+      "blad: hoogte 223 mm x breedte 140 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/HZTJs/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42121433n",
+     "titre": "[Vénus accroupie]",
+     "usage": [],
+     "auteurs": [
+      "Raimondi"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1509]"
+     ],
+     "dim": [
+      "220 x 145 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 313",
+      "Illustrated Bartsch, 313",
+      "Delaborde, 112",
+      "Courboin, 9946"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "124",
+   "rijksmuseum": [
+    {
+     "id": "200123546",
+     "inv": [
+      "RP-P-OB-11.801"
+     ],
+     "titres": [
+      "Christus met kruisvaandel maakt zegenend gebaar",
+      "Christus en de apostelen",
+      "Salvator Mundi"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1517 - 1527"
+     ],
+     "refs": [
+      "Bartsch 124"
+     ],
+     "dim": [
+      "height 85 mm x width 53 mm",
+      "blad: hoogte 85 mm x breedte 53 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/IpxHj/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb421196406",
+     "titre": "[Jésus-Christ bénissant]",
+     "usage": [],
+     "auteurs": [
+      "Raimondi"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[entre 1506 et 1534]"
+     ],
+     "dim": [
+      "85 x 52 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 124",
+      "Illustrated Bartsch, 124",
+      "Delaborde, 23",
+      "Courboin, 9894"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "269",
+   "rijksmuseum": [
+    {
+     "id": "200123689",
+     "inv": [
+      "RP-P-OB-11.925"
+     ],
+     "titres": [
+      "Muze met luit staand in nis",
+      "Goden en muzen en jonge vrouwen"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1511 - 1520"
+     ],
+     "refs": [
+      "Bartsch 269"
+     ],
+     "dim": [
+      "height 128 mm x width 80 mm",
+      "blad: hoogte 128 mm x breedte 80 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/iijUF/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb46675871q",
+     "titre": "[Muse de profil tenant un masque de la main gauche, relevant son habit de l'autre]",
+     "usage": [],
+     "auteurs": [
+      "Raimondi",
+      "+Raphaël"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[15..]"
+     ],
+     "dim": [
+      "12,9 x 8 cm (feuille)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Delaborde, Raimondi, d. 26",
+      "Illustrated Bartsch, 269",
+      "Bartsch, 269"
+     ],
+     "notes": [
+      "Estampe pas terminée, toute la partie gauche du vêtement de la figure n'est qu'au trait"
+     ],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "487",
+   "rijksmuseum": [
+    {
+     "id": "200123814",
+     "inv": [
+      "RP-P-OB-9450"
+     ],
+     "titres": [
+      "Drie naakte mannen in landschap",
+      "Klimmers"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510"
+     ],
+     "refs": [
+      "Bartsch 487"
+     ],
+     "dim": [
+      "height 284 mm x width 225 mm",
+      "plaatrand: hoogte 284 mm x breedte 225 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/AZyFr/full/max/0/default.jpg"
+    },
+    {
+     "id": "200404249",
+     "inv": [
+      "RP-P-H-B-23"
+     ],
+     "titres": [
+      "Drie naakte mannen in landschap",
+      "Klimmers"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510"
+     ],
+     "refs": [
+      "Bartsch 487"
+     ],
+     "dim": [
+      "height 285 mm x width 226 mm",
+      "blad: hoogte 285 mm x breedte 226 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/aomMn/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42130553h",
+     "titre": "[Trois figures d'hommes tirées du carton de la Guerre de Pise]",
+     "usage": [
+      "[Les grimpeurs]"
+     ],
+     "auteurs": [
+      "Raimondi",
+      "+Michel-Ange"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[1510]"
+     ],
+     "dim": [
+      "285 x 225 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 487",
+      "Illustrated Bartsch, 487",
+      "Delaborde, 196",
+      "Courboin, n.d."
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "422",
+   "rijksmuseum": [
+    {
+     "id": "200123949",
+     "inv": [
+      "RP-P-OB-12.151"
+     ],
+     "titres": [
+      "Soldaten weerhouden leeuw van aanval op vrouw",
+      "Leeuwenjacht"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510 - 1527"
+     ],
+     "refs": [
+      "Bartsch 422"
+     ],
+     "dim": [
+      "height 264 mm x width 408 mm",
+      "blad: hoogte 264 mm x breedte 408 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/JbLPJ/full/max/0/default.jpg"
+    },
+    {
+     "id": "200404201",
+     "inv": [
+      "RP-P-H-B-10"
+     ],
+     "titres": [
+      "Soldaten weerhouden leeuw van aanval op vrouw",
+      "Leeuwenjacht"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1500 - 1527"
+     ],
+     "refs": [
+      "Bartsch 422",
+      "Le peintre graveur - p. 317-318, afb. 422"
+     ],
+     "dim": [
+      "height 260 mm x width 413 mm",
+      "blad: hoogte 260 mm x breedte 413 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/cYzuW/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42130451j",
+     "titre": "[Chasse au lion]",
+     "usage": [
+      "[La chasse de Trajan]"
+     ],
+     "auteurs": [
+      "Raimondi"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[entre 1506 et 1534]"
+     ],
+     "dim": [
+      "267 x 496 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 422",
+      "Illustrated Bartsch, 422",
+      "Delaborde, 193",
+      "Courboin, n.d."
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    },
+    {
+     "ark": "ark:/12148/cb42130476w",
+     "titre": "[Chasse au lion]",
+     "usage": [
+      "[La chasse de Trajan]"
+     ],
+     "auteurs": [
+      "Raimondi"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "bur"
+     ],
+     "date": [
+      "[entre 1506 et 1534]"
+     ],
+     "dim": [
+      "267 x 496 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 422",
+      "Illustrated Bartsch, 422",
+      "Delaborde, 193",
+      "Courboin, n.d."
+     ],
+     "notes": [],
+     "recueil": []
+    }
+   ]
+  },
+  {
+   "bartsch": "491",
+   "rijksmuseum": [
+    {
+     "id": "200123811",
+     "inv": [
+      "RP-P-OB-12.032"
+     ],
+     "titres": [
+      "Naakte man met helm draagt een vlag staand bij een leeuw"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1510 - 1527"
+     ],
+     "refs": [
+      "Bartsch 491"
+     ],
+     "dim": [
+      "height 247 mm x width 178 mm",
+      "plaatrand: hoogte 247 mm x breedte 178 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/sfUBc/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": []
+  },
+  {
+   "bartsch": "350",
+   "rijksmuseum": [
+    {
+     "id": "200123933",
+     "inv": [
+      "RP-P-OB-12.139"
+     ],
+     "titres": [
+      "Triomf van Galatea met tritons en nereïden en putti"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1515 - 1516"
+     ],
+     "refs": [
+      "Bartsch 350"
+     ],
+     "dim": [
+      "height 403 mm x width 286 mm",
+      "blad: hoogte 403 mm x breedte 286 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/sLxWT/full/max/0/default.jpg"
+    },
+    {
+     "id": "200123934",
+     "inv": [
+      "RP-P-OB-12.140"
+     ],
+     "titres": [
+      "Triomf van Galatea met tritons en nereïden en putti"
+     ],
+     "artiste": "Marcantonio Raimondi",
+     "date": [
+      "1515 - 1516"
+     ],
+     "refs": [
+      "Bartsch 350"
+     ],
+     "dim": [
+      "height 390 mm x width 283 mm",
+      "blad: hoogte 390 mm x breedte 283 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/hxzmL/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42278754b",
+     "titre": "[Le triomphe de Galatée]",
+     "usage": [
+      "[Galatea]"
+     ],
+     "auteurs": [
+      "Raimondi",
+      "+Raphaël"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[ca 1515]"
+     ],
+     "dim": [
+      "406 x 286 mm"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 350",
+      "Illustrated Bartsch, 350",
+      "Delaborde, 130",
+      "Courboin, 9961"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Marc-Antoine Raimondi. Oeuvre de réserve]"
+     ]
+    }
+   ]
+  }
+ ],
+ "Martin Schongauer": [
+  {
+   "bartsch": "105",
+   "rijksmuseum": [
+    {
+     "id": "200119368",
+     "inv": [
+      "RP-P-OB-1074"
+     ],
+     "titres": [
+      "Wapenschilden met een haas en een moor, vastgehouden door een wildeman",
+      "Figuren met wapenschilden"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 105",
+      "Hollstein German 104"
+     ],
+     "dim": [
+      "diameter 77 mm",
+      "blad: diameter 77 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/qjule/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42073186r",
+     "titre": "[Homme sauvage tenant deux écus, l'un au lapin, l'autre à la tête de Maure]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "7,8 cm (diam.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 105",
+      "Lehrs, 104",
+      "Hollstein, 104",
+      "Colmar 1991, G64"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "41",
+   "rijksmuseum": [
+    {
+     "id": "200119319",
+     "inv": [
+      "RP-P-OB-1030"
+     ],
+     "titres": [
+      "Apostel Mattheüs",
+      "De twaalf apostelen"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 41",
+      "Hollstein German 50"
+     ],
+     "dim": [
+      "height 89 mm x width 52 mm",
+      "plaatrand: hoogte 89 mm x breedte 52 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/uQLfu/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42063444f",
+     "titre": "[Saint Matthieu]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "8,9 x 5 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 41",
+      "Lehrs, 50",
+      "Hollstein, 50",
+      "Colmar 1991, G42"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "1",
+   "rijksmuseum": [
+    {
+     "id": "200119305",
+     "inv": [
+      "RP-P-OB-991"
+     ],
+     "titres": [
+      "De engel Gabriël",
+      "Annunciatie"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1485 - c. 1490"
+     ],
+     "refs": [
+      "Bartsch 1",
+      "Hollstein German 2"
+     ],
+     "dim": [
+      "height 169 mm x width 120 mm",
+      "blad: hoogte 169 mm x breedte 120 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/Mdtyt/full/max/0/default.jpg"
+    },
+    {
+     "id": "200119306",
+     "inv": [
+      "RP-P-OB-993"
+     ],
+     "titres": [
+      "De engel Gabriël",
+      "Annunciatie"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 1",
+      "Hollstein German 2"
+     ],
+     "dim": [
+      "height 170 mm x width 120 mm",
+      "blad: hoogte 170 mm x breedte 120 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/StyNc/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42061197q",
+     "titre": "[L'Archange Gabriel]",
+     "usage": [
+      "[L'Ange de l'Annonciation]"
+     ],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "16,9 x 11,8 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 1",
+      "Lehrs, 2",
+      "Hollstein, 2",
+      "Colmar 1991, G97"
+     ],
+     "notes": [
+      "Cette gravure est le pendant de la Vierge de l'Annonciation (Bartsch, 2)"
+     ],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "33",
+   "rijksmuseum": [
+    {
+     "id": "200119325",
+     "inv": [
+      "RP-P-OB-1022"
+     ],
+     "titres": [
+      "De dood van Maria"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 33",
+      "Hollstein German 16-2(2)"
+     ],
+     "dim": [
+      "height 265 mm x width 171 mm",
+      "blad: hoogte 265 mm x breedte 171 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/zEKdy/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42063006s",
+     "titre": "[Mort de la Vierge]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "25,7 x 16,9 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 33",
+      "Lehrs, 16",
+      "Hollstein, 16",
+      "Colmar 1991, G9"
+     ],
+     "notes": [
+      "Appartient à une suite de la vie de la Vierge, avec la Nativité (Bartsch, 4), l'Adoration des rois mages (Bartsch, 6) et la Fuite en Egypte (Bartsch, 7)"
+     ],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "83",
+   "rijksmuseum": [
+    {
+     "id": "200119354",
+     "inv": [
+      "RP-P-1955-68"
+     ],
+     "titres": [
+      "De tweede dwaze maagd",
+      "De wijze en de dwaze maagden"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 83",
+      "Hollstein German 82"
+     ],
+     "dim": [
+      "height 114 mm x width 65 mm",
+      "blad: hoogte 114 mm x breedte 65 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/FvjpY/full/max/0/default.jpg"
+    },
+    {
+     "id": "200119355",
+     "inv": [
+      "RP-P-OB-1064(R)"
+     ],
+     "titres": [
+      "De tweede dwaze maagd",
+      "De wijze en de dwaze maagden"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 83",
+      "Hollstein German 82"
+     ],
+     "dim": [
+      "height 134 mm x width 82 mm",
+      "blad: hoogte 134 mm x breedte 82 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/mhgdo/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb420677238",
+     "titre": "[Deuxième Vierge folle]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "12,1 x 8,3 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 83",
+      "Lehrs, 82",
+      "Hollstein, 82",
+      "Colmar 1991, G51"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "70",
+   "rijksmuseum": [
+    {
+     "id": "200119343",
+     "inv": [
+      "RP-P-OB-1052"
+     ],
+     "titres": [
+      "De tronende Christus"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 70",
+      "Hollstein German 33-1(3)"
+     ],
+     "dim": [
+      "height 169 mm x width 120 mm",
+      "blad: hoogte 169 mm x breedte 120 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/KsaCH/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42064429s",
+     "titre": "[Le Christ assis sur son trône et bénissant]",
+     "usage": [
+      "[Le Seigneur en trône bénissant]"
+     ],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "16,9 x 12 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 70",
+      "Lehrs, 33",
+      "Hollstein, 33",
+      "Colmar 1991, G15"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "74",
+   "rijksmuseum": [
+    {
+     "id": "200119347",
+     "inv": [
+      "RP-P-OB-1056"
+     ],
+     "titres": [
+      "Symbols of the Four Evangelists",
+      "Symbolen van de vier evangelisten",
+      "De vier evangelistensymbolen"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 74",
+      "Hollstein German 73"
+     ],
+     "dim": [
+      "diameter 87 mm",
+      "blad: diameter 87 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/pMrWb/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42064624m",
+     "titre": "[Le symbole de saint Marc]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "9,1 x 9,1 cm (f.), 8,7 cm (diam.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 74",
+      "Lehrs, 73",
+      "Hollstein, 73",
+      "Colmar 1991, G22"
+     ],
+     "notes": [
+      "Appartient à une suite des symboles des évangélistes"
+     ],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "3",
+   "rijksmuseum": [
+    {
+     "id": "200119283",
+     "inv": [
+      "RP-P-OB-995"
+     ],
+     "titres": [
+      "Annunciatie"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 3",
+      "Hollstein German 1"
+     ],
+     "dim": [
+      "height 162 mm x width 111 mm",
+      "blad: hoogte 162 mm x breedte 111 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/MiXxS/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb420613649",
+     "titre": "[L'Annonciation]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "16,2 x 11,2 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 3",
+      "Lehrs, 1",
+      "Hollstein, 1",
+      "Colmar 1991, G20"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "76",
+   "rijksmuseum": [
+    {
+     "id": "200119349",
+     "inv": [
+      "RP-P-OB-1058"
+     ],
+     "titres": [
+      "Symbols of the Four Evangelists",
+      "Symbolen van de vier evangelisten",
+      "De vier evangelistensymbolen"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 76",
+      "Hollstein German 75"
+     ],
+     "dim": [
+      "diameter 87 mm",
+      "blad: diameter 87 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/QvzMC/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb420675660",
+     "titre": "[Le symbole de saint Jean]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "9,1 x 9,1 cm (f.), 8,7 cm (diam.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 76",
+      "Lehrs, 75",
+      "Hollstein, 75",
+      "Colmar 1991, G24"
+     ],
+     "notes": [
+      "Appartient à une suite des symboles des évangélistes"
+     ],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "104",
+   "rijksmuseum": [
+    {
+     "id": "200119367",
+     "inv": [
+      "RP-P-1952-573"
+     ],
+     "titres": [
+      "Wapenschild met een hert, vastgehouden door een wildeman met een knots",
+      "Figuren met wapenschilden"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 104",
+      "Hollstein German 103"
+     ],
+     "dim": [
+      "diameter 78 mm",
+      "blad: diameter 78 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/TkFKu/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb420731722",
+     "titre": "[Homme sauvage tenant un écu au cerf]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "7,8 cm (diam.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 104",
+      "Lehrs, 103",
+      "Hollstein, 103",
+      "Colmar 1991, G63"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "12",
+   "rijksmuseum": [
+    {
+     "id": "200119295",
+     "inv": [
+      "RP-P-OB-1005"
+     ],
+     "titres": [
+      "De geseling",
+      "De Passie"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 12",
+      "Hollstein German 22"
+     ],
+     "dim": [
+      "height 161 mm x width 113 mm",
+      "blad: hoogte 161 mm x breedte 113 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/JiXuC/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb420622737",
+     "titre": "[La Flagellation]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "16,3 x 11,6 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 12",
+      "Lehrs, 22",
+      "Hollstein, 22",
+      "Colmar 1991, G87"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "49",
+   "rijksmuseum": [
+    {
+     "id": "200119330",
+     "inv": [
+      "RP-P-OB-1040"
+     ],
+     "titres": [
+      "Heilige Stefanus"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 49",
+      "Hollstein German 66"
+     ],
+     "dim": [
+      "height 160 mm x width 111 mm",
+      "blad: hoogte 160 mm x breedte 111 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/dLnKV/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42063710z",
+     "titre": "[Saint Etienne]",
+     "usage": [],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "16,5 x 11,3 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 49",
+      "Lehrs, 66",
+      "Hollstein, 66",
+      "Colmar 1991, G101"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "27",
+   "rijksmuseum": [
+    {
+     "id": "200119310",
+     "inv": [
+      "RP-P-OB-1019"
+     ],
+     "titres": [
+      "Madonna met kind"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 27",
+      "Hollstein German 35"
+     ],
+     "dim": [
+      "height 88 mm x width 61 mm",
+      "blad: hoogte 88 mm x breedte 61 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/ylvif/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb42062733c",
+     "titre": "[La Vierge debout]",
+     "usage": [
+      "[Vierge à l'Enfant debout]"
+     ],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "8,8 x 6,1 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 27",
+      "Lehrs, 35",
+      "Hollstein, 35",
+      "Colmar 1991, G70"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  },
+  {
+   "bartsch": "47",
+   "rijksmuseum": [
+    {
+     "id": "200119328",
+     "inv": [
+      "RP-P-OB-1038"
+     ],
+     "titres": [
+      "De verzoeking van de Heilige Antonius"
+     ],
+     "artiste": "Martin Schongauer",
+     "date": [
+      "c. 1470 - 1491"
+     ],
+     "refs": [
+      "Bartsch 47",
+      "Hollstein German 54-2(2)"
+     ],
+     "dim": [
+      "height 294 mm x width 209 mm",
+      "blad: hoogte 294 mm x breedte 209 mm"
+     ],
+     "technique": [
+      "2207277"
+     ],
+     "image": "https://iiif.micr.io/qECtz/full/max/0/default.jpg"
+    }
+   ],
+   "bnf": [
+    {
+     "ark": "ark:/12148/cb420949362",
+     "titre": "[L'agression de saint Antoine]",
+     "usage": [
+      "[Saint Antoine tourmenté par des démons]",
+      "[La tentation de Saint Antoine]"
+     ],
+     "auteurs": [
+      "Schongauer"
+     ],
+     "nature": [
+      "[estampe]",
+      "estampe",
+      "burin"
+     ],
+     "date": [
+      "[14..]"
+     ],
+     "dim": [
+      "31,4 x 23 cm (f.)"
+     ],
+     "nb": [
+      "1 est."
+     ],
+     "refs": [
+      "Bartsch, 47",
+      "Lehrs, 54",
+      "Hollstein, 54",
+      "Colmar 1991, G10"
+     ],
+     "notes": [],
+     "recueil": [
+      "[Recueil. Oeuvre de Martin Schongauer. Oeuvre de Réserve]"
+     ]
+    }
+   ]
+  }
+ ]
+}

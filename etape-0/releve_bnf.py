@@ -8,12 +8,12 @@ for a in sys.argv[2:]:
         f = d / f"{a.replace(' ', '_')}-{debut:05}.xml"
         if not f.exists():
             u = "https://catalogue.bnf.fr/api/SRU?" + urllib.parse.urlencode(dict(version="1.2", operation="searchRetrieve", query=q, recordSchema="intermarcXchange", startRecord=debut, maximumRecords=50))
-            for i in range(7):
+            for i in range(15):
                 try:
-                    b = urllib.request.urlopen(u, timeout=60).read().decode()
+                    b = urllib.request.urlopen(urllib.request.Request(u, headers={"User-Agent": "research-probe"}), timeout=60).read().decode()
                     if "numberOfRecords" in b: break
                 except OSError as e: print("reprise", a, debut, e, flush=True)
-                time.sleep(5 * (i + 1))
+                time.sleep(6)
             else: sys.exit(f"PANNE {a} {debut}")
             f.write_text(b); time.sleep(1.5)
         total = int(re.search(r"numberOfRecords>(\d+)", f.read_text())[1])

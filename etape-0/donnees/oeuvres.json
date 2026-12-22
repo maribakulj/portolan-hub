@@ -1,0 +1,431 @@
+[
+ {
+  "rang": 1,
+  "artiste": "Martin Schongauer",
+  "bartsch": "4",
+  "titre": "La Nativité",
+  "tirage": 1,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb420613947",
+    "titre": "[La Nativité]",
+    "dim": [
+     "25,8 x 17 cm (f.)"
+    ],
+    "refs": [
+     "Bartsch, 4",
+     "Lehrs, 5",
+     "Hollstein, 5",
+     "Colmar 1991, G6"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200119284",
+   "inv": "RP-P-OB-996",
+   "titres": [
+    "De geboorte van Christus"
+   ],
+   "dim": [
+    "height 255 mm x width 168 mm"
+   ],
+   "refs": [
+    "Bartsch 4",
+    "Hollstein German 5"
+   ]
+  },
+  "met": 366982
+ },
+ {
+  "rang": 2,
+  "artiste": "Martin Schongauer",
+  "bartsch": "36",
+  "titre": "Saint Jacques le Majeur",
+  "tirage": 1,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb420632170",
+    "titre": "[Saint Jacques]",
+    "dim": [
+     "8,9 x 4,3 cm (f.)"
+    ],
+    "refs": [
+     "Bartsch, 36",
+     "Lehrs, 44",
+     "Hollstein, 44",
+     "Colmar 1991, G36"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200119314",
+   "inv": "RP-P-OB-1025",
+   "titres": [
+    "Apostel Jakobus de Meerdere",
+    "De twaalf apostelen"
+   ],
+   "dim": [
+    "height 90 mm x width 44 mm"
+   ],
+   "refs": [
+    "Bartsch 36",
+    "Hollstein German 44"
+   ]
+  },
+  "met": 367044
+ },
+ {
+  "rang": 3,
+  "artiste": "Albrecht Dürer",
+  "bartsch": "57",
+  "titre": "Saint Eustache",
+  "tirage": 2,
+  "article_wikipedia": true,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb420574446",
+    "titre": "[Saint Eustache]",
+    "dim": [
+     "35,7 x 26 cm (tr. c.)"
+    ],
+    "refs": [
+     "Bartsch, 57",
+     "Hollstein, 60",
+     "Meder, 60",
+     "Musée du Petit-Palais 1996, 153"
+    ]
+   },
+   {
+    "ark": "ark:/12148/cb42079019s",
+    "titre": "[Saint Eustache]",
+    "dim": [
+     "35,7 x 25,5 cm (tr. c.)"
+    ],
+    "refs": [
+     "Bartsch, 57",
+     "Hollstein, 60",
+     "Meder, 60",
+     "Musée du Petit-Palais 1996, 153"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200122275",
+   "inv": "RP-P-OB-1219",
+   "titres": [
+    "The Vision of St Eustace",
+    "Het visioen van Sint-Eustachius"
+   ],
+   "dim": [
+    "height 359 mm x width 261 mm"
+   ],
+   "refs": [
+    "Bartsch 57",
+    "Meder 60-a-b"
+   ]
+  },
+  "met": 336232
+ },
+ {
+  "rang": 4,
+  "artiste": "Marcantonio Raimondi",
+  "bartsch": "389",
+  "titre": "La Force",
+  "tirage": 2,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "L'export du Met donne 40,8 × 27,5 cm au lieu de 22 × 11 environ. L'image est la bonne planche ; « B. 389 » est annoté dessous.",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb421233586",
+    "titre": "[La force]",
+    "dim": [
+     "214 x 105 mm"
+    ],
+    "refs": [
+     "Bartsch, 389",
+     "Illustrated Bartsch, 389",
+     "Delaborde, 149",
+     "Courboin, 9982"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200123769",
+   "inv": "RP-P-OB-11.994",
+   "titres": [
+    "Vrouw als personificatie van Kracht (Fortitudo) leunend op zuil staand in nis",
+    "Zeven Deugden"
+   ],
+   "dim": [
+    "height 221 mm x width 110 mm"
+   ],
+   "refs": [
+    "Bartsch 389"
+   ]
+  },
+  "met": 342638
+ },
+ {
+  "rang": 5,
+  "artiste": "Martin Schongauer",
+  "bartsch": "105",
+  "titre": "Homme sauvage tenant deux écus, au lièvre et à la tête de Maure",
+  "tirage": 2,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb42073186r",
+    "titre": "[Homme sauvage tenant deux écus, l'un au lapin, l'autre à la tête de Maure]",
+    "dim": [
+     "7,8 cm (diam.)"
+    ],
+    "refs": [
+     "Bartsch, 105",
+     "Lehrs, 104",
+     "Hollstein, 104",
+     "Colmar 1991, G64"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200119368",
+   "inv": "RP-P-OB-1074",
+   "titres": [
+    "Wapenschilden met een haas en een moor, vastgehouden door een wildeman",
+    "Figuren met wapenschilden"
+   ],
+   "dim": [
+    "diameter 77 mm"
+   ],
+   "refs": [
+    "Bartsch 105",
+    "Hollstein German 104"
+   ]
+  },
+  "met": 367035
+ },
+ {
+  "rang": 6,
+  "artiste": "Albrecht Dürer",
+  "bartsch": "58",
+  "titre": "Saint Antoine lisant devant une ville",
+  "tirage": 2,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb42056942n",
+    "titre": "[Saint Antoine]",
+    "dim": [
+     "9,8 x 14,2 cm (élt d'impr.)"
+    ],
+    "refs": [
+     "Bartsch, 58",
+     "Hollstein, 51",
+     "Meder, 51",
+     "Musée du Petit-Palais 1996, 220"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200122274",
+   "inv": "RP-P-OB-1220",
+   "titres": [
+    "De Heilige Antonius voor een stad"
+   ],
+   "dim": [
+    "height 98 mm x width 142 mm"
+   ],
+   "refs": [
+    "Bartsch 58",
+    "Meder 51-a"
+   ]
+  },
+  "met": 359916
+ },
+ {
+  "rang": 7,
+  "artiste": "Marcantonio Raimondi",
+  "bartsch": "16",
+  "titre": "La Nativité (Adoration des bergers)",
+  "tirage": 2,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "Deux états à la BnF. L'état des épreuves d'Amsterdam et de New York n'a pas été comparé.",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb42119022m",
+    "titre": "[La Nativité]",
+    "dim": [
+     "366 x 277 mm"
+    ],
+    "refs": [
+     "Bartsch, 16",
+     "Illustrated Bartsch, 16",
+     "Delaborde, 7",
+     "Courboin, 9868"
+    ]
+   },
+   {
+    "ark": "ark:/12148/cb42119047z",
+    "titre": "[La Nativité]",
+    "dim": [
+     "366 x 277 mm"
+    ],
+    "refs": [
+     "Bartsch, 16",
+     "Illustrated Bartsch, 16",
+     "Delaborde, 7",
+     "Courboin, n.d."
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200123884",
+   "inv": "RP-P-H-202",
+   "titres": [
+    "Aanbidding van het Christuskind door Maria en Jozef en de herders"
+   ],
+   "dim": [
+    "height 356 mm x width 274 mm"
+   ],
+   "refs": [
+    "Bartsch 16"
+   ]
+  },
+  "met": 342530
+ },
+ {
+  "rang": 8,
+  "artiste": "Albrecht Dürer",
+  "bartsch": "32",
+  "titre": "La Vierge au croissant, avec sceptre et couronne étoilée",
+  "tirage": 2,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "L'article Wikipédia sur une Vierge au croissant de Dürer traite d'une autre planche (Bartsch 30).",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb42056244d",
+    "titre": "[La Vierge sur un croissant de lune, avec une couronne étoilée et un sceptre]",
+    "dim": [
+     "11,8 x 7,4 cm (tr. c.)"
+    ],
+    "refs": [
+     "Bartsch, 32",
+     "Hollstein, 37",
+     "Meder, 37",
+     "Musée du Petit-Palais 1996, 214"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200122245",
+   "inv": "RP-P-OB-1190",
+   "titres": [
+    "Maria, een sterrenkroon op het hoofd en een scepter in de hand, met kind op de maansikkel"
+   ],
+   "dim": [
+    "height 118 mm x width 74 mm"
+   ],
+   "refs": [
+    "Bartsch 32",
+    "Meder 37-a-b"
+   ]
+  },
+  "met": 391230
+ },
+ {
+  "rang": 9,
+  "artiste": "Martin Schongauer",
+  "bartsch": "1",
+  "titre": "L'Ange Gabriel (Annonciation)",
+  "tirage": 2,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb42061197q",
+    "titre": "[L'Archange Gabriel]",
+    "dim": [
+     "16,9 x 11,8 cm (f.)"
+    ],
+    "refs": [
+     "Bartsch, 1",
+     "Lehrs, 2",
+     "Hollstein, 2",
+     "Colmar 1991, G97"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200119305",
+   "inv": "RP-P-OB-991",
+   "titres": [
+    "De engel Gabriël",
+    "Annunciatie"
+   ],
+   "dim": [
+    "height 169 mm x width 120 mm"
+   ],
+   "refs": [
+    "Bartsch 1",
+    "Hollstein German 2"
+   ]
+  },
+  "met": 336165
+ },
+ {
+  "rang": 10,
+  "artiste": "Martin Schongauer",
+  "bartsch": "33",
+  "titre": "La Mort de la Vierge",
+  "tirage": 2,
+  "article_wikipedia": false,
+  "statut": "proposée, seconde lecture due",
+  "remarque": "",
+  "bnf": [
+   {
+    "ark": "ark:/12148/cb42063006s",
+    "titre": "[Mort de la Vierge]",
+    "dim": [
+     "25,7 x 16,9 cm (f.)"
+    ],
+    "refs": [
+     "Bartsch, 33",
+     "Lehrs, 16",
+     "Hollstein, 16",
+     "Colmar 1991, G9"
+    ]
+   }
+  ],
+  "rijksmuseum": {
+   "id": "200119325",
+   "inv": "RP-P-OB-1022",
+   "titres": [
+    "De dood van Maria"
+   ],
+   "dim": [
+    "height 265 mm x width 171 mm"
+   ],
+   "refs": [
+    "Bartsch 33",
+    "Hollstein German 16-2(2)"
+   ]
+  },
+  "met": 336160
+ }
+]

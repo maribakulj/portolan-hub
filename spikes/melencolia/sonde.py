@@ -1,6 +1,6 @@
 """Sonde d'illustration : retrouver Melencolia I (Dürer) dans cinq sources, et envoyer un critère qui n'existe pas.
 
-Sortie : (total annoncé, rangs des notices titrées « Melencolia I » parmi les 100 premières ; 50 pour la BnF).
+Sortie : (total annoncé, rangs des notices titrées « Melencolia I » et attribuées à Dürer parmi les 100 premières ; 50 pour la BnF).
 Met : seul l'objet 336228 est suivi. Rijksmuseum : premiers identifiants, sans vérifier qu'il s'agit d'épreuves."""
 import json, re, time, urllib.error, urllib.request, urllib.parse, concurrent.futures as cf
 q=urllib.parse.quote
@@ -22,17 +22,17 @@ def titres(s,t):
         j=json.loads(get("https://collectionapi.metmuseum.org/public/collection/v1.1/search?limit=100&q="+q(t))); ids=j.get("objectIDs") or []
         return j["total"],[i+1 for i,x in enumerate(ids) if x==336228]
     if s=="vam":
-        j=json.loads(get("https://api.vam.ac.uk/v2/objects/search?page_size=100&q="+q(t))); L=[x["_primaryTitle"] for x in j["records"]]; n=j["info"]["record_count"]
+        j=json.loads(get("https://api.vam.ac.uk/v2/objects/search?page_size=100&q="+q(t))); L=[x["_primaryTitle"]+" @"+(x.get("_primaryMaker") or {}).get("name","") for x in j["records"]]; n=j["info"]["record_count"]
     elif s=="aic":
-        j=json.loads(get("https://api.artic.edu/api/v1/artworks/search?limit=100&fields=title&q="+q(t))); L=[x["title"] for x in j["data"]]; n=j["pagination"]["total"]
+        j=json.loads(get("https://api.artic.edu/api/v1/artworks/search?limit=100&fields=title,artist_title&q="+q(t))); L=[x["title"]+" @"+(x.get("artist_title") or "") for x in j["data"]]; n=j["pagination"]["total"]
     elif s=="bnf":
         b=get("https://catalogue.bnf.fr/api/SRU?version=1.2&operation=searchRetrieve&recordSchema=dublincore&maximumRecords=50&query="+q(f'bib.anywhere all "{t}" and bib.doctype any "i"'))
         m=re.search(r"numberOfRecords>(\d+)",b)
         if not m: return b[:120]
-        n=int(m[1]); L=re.findall(r"<srw:recordData>[\s\S]*?<dc:title>([^<]*)",b)
+        n=int(m[1]); L=[" ".join(re.findall("<dc:title>([^<]*)",x))+" @"+" ".join(re.findall("<dc:creator>([^<]*)",x)) for x in b.split("<srw:recordData>")[1:]]
     else:
         c=json.loads(get("https://data.rijksmuseum.nl/search/collection?"+s[4:]+"="+q(t))); return c["partOf"]["totalItems"],[x["id"][-9:] for x in c["orderedItems"][:4]]
-    return n,[i+1 for i,x in enumerate(L) if "melencolia i" in x.lower()][:6]
+    return n,[i+1 for i,x in enumerate(L) if re.search(r"melencolia i\b.*@.*dürer", x.lower())][:6]
 INCONNU = {
     "met": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?limit=1&q=Melencolia&champInexistant=x",
     "vam": "https://api.vam.ac.uk/v2/objects/search?page_size=1&q=Melencolia&champInexistant=x",
