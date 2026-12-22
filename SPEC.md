@@ -116,7 +116,7 @@ Du prototype, on reprend l'idée du registre, `Source` et `Capability`. On laiss
 | étape | produit | on s'arrête ou on révise si |
 |---|---|---|
 | 0. Recrutement ([fait](etape-0/RESULTATS.md), seconde lecture due) | 10 œuvres appariées à la main dans les trois sources | la voie indépendante ne donne pas 10 œuvres vérifiées : changer de source ou de type d'objet |
-| 1. Instrument | trois sources, `sonder`, `chercher`, `notice`, tests hors ligne | une source ne permet pas de relire une notice par identifiant |
+| 1. Instrument ([fait](etape-1/RESULTATS.md)) | trois sources, `sonder`, `chercher`, `notice`, tests hors ligne | une source ne permet pas de relire une notice par identifiant |
 | 2. Pilote | 10 œuvres × 3 sources × 4 usages, relu à la main | la suite de contrôles laisse plus d'un échec sur cinq sans cause |
 | 3. Mesure | protocole figé, 50 œuvres, résultats et données | — |
 | 4. Article | une question, un jeu de données, un instrument | — |

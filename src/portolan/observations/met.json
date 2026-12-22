@@ -1,0 +1,330 @@
+{
+ "source": "met",
+ "essais": [
+  {
+   "essai": "texte",
+   "critere": "texte",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:14Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "q": "Dürer"
+    },
+    "total": 1210
+   },
+   "variante": {
+    "params": {
+     "q": "zzqxv"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "titre",
+   "critere": "titre",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:14Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "q": "Melencolia",
+     "title": "true"
+    },
+    "total": 9
+   },
+   "variante": {
+    "params": {
+     "q": "zzqxv",
+     "title": "true"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "artiste",
+   "critere": "artiste",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:15Z",
+   "ordre": "par identifiant",
+   "temoin": {
+    "params": {
+     "q": "Dürer",
+     "artistOrCulture": "true"
+    },
+    "total": 847
+   },
+   "variante": {
+    "params": {
+     "q": "zzqxv",
+     "artistOrCulture": "true"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "sujet",
+   "critere": "sujet",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:16Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "q": "Contemplation",
+     "tags": "true"
+    },
+    "total": 85
+   },
+   "variante": {
+    "params": {
+     "q": "zzqxv",
+     "tags": "true"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "periode",
+   "critere": "periode",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:16Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "q": "Dürer",
+     "dateBegin": "1514",
+     "dateEnd": "1514"
+    },
+    "total": 21
+   },
+   "variante": {
+    "params": {
+     "q": "Dürer",
+     "dateBegin": "2998",
+     "dateEnd": "2999"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "type",
+   "critere": "type",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:17Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "q": "Dürer",
+     "medium": "Prints"
+    },
+    "total": 1098
+   },
+   "variante": {
+    "params": {
+     "q": "Dürer",
+     "medium": "zzqxv"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "mot introuvable ajouté",
+   "critere": null,
+   "verdict": "tous les mots ne sont pas exigés",
+   "heure": "2026-12-22T11:27:17Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Melencolia Dürer"
+    },
+    "total": 7
+   },
+   "variante": {
+    "params": {
+     "q": "Melencolia Dürer zzqxv"
+    },
+    "total": 7
+   },
+   "detail": ""
+  },
+  {
+   "essai": "mot courant ajouté",
+   "critere": null,
+   "verdict": "un mot de plus élargit",
+   "heure": "2026-12-22T11:27:18Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Melencolia Dürer"
+    },
+    "total": 7
+   },
+   "variante": {
+    "params": {
+     "q": "Melencolia Dürer engraving"
+    },
+    "total": 551
+   },
+   "detail": ""
+  },
+  {
+   "essai": "mot introuvable ajouté, title=true",
+   "critere": null,
+   "verdict": "tous les mots sont exigés",
+   "heure": "2026-12-22T11:27:18Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Melencolia",
+     "title": "true"
+    },
+    "total": 9
+   },
+   "variante": {
+    "params": {
+     "q": "Melencolia zzqxv",
+     "title": "true"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "paramètre inconnu",
+   "critere": null,
+   "verdict": "ignoré en silence",
+   "heure": "2026-12-22T11:27:18Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Dürer"
+    },
+    "total": 1210
+   },
+   "variante": {
+    "params": {
+     "q": "Dürer",
+     "inexistant": "x"
+    },
+    "total": 1210
+   },
+   "detail": ""
+  },
+  {
+   "essai": "title sans q",
+   "critere": null,
+   "verdict": "ignoré en silence",
+   "heure": "2026-12-22T11:27:19Z",
+   "ordre": null,
+   "temoin": {
+    "params": {},
+    "total": 537564
+   },
+   "variante": {
+    "params": {
+     "title": "Melencolia"
+    },
+    "total": 537564
+   },
+   "detail": ""
+  },
+  {
+   "essai": "title=True avec majuscule",
+   "critere": null,
+   "verdict": "ignoré en silence",
+   "heure": "2026-12-22T11:27:19Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Dürer"
+    },
+    "total": 1210
+   },
+   "variante": {
+    "params": {
+     "q": "Dürer",
+     "title": "True"
+    },
+    "total": 1210
+   },
+   "detail": ""
+  },
+  {
+   "essai": "dateBegin sans dateEnd",
+   "critere": null,
+   "verdict": "ignoré en silence",
+   "heure": "2026-12-22T11:27:20Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Dürer"
+    },
+    "total": 1210
+   },
+   "variante": {
+    "params": {
+     "q": "Dürer",
+     "dateBegin": "1514"
+    },
+    "total": 1210
+   },
+   "detail": ""
+  },
+  {
+   "essai": "département inexistant",
+   "critere": null,
+   "verdict": "ignoré en silence",
+   "heure": "2026-12-22T11:27:20Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Dürer"
+    },
+    "total": 1210
+   },
+   "variante": {
+    "params": {
+     "q": "Dürer",
+     "departmentId": "999"
+    },
+    "total": 1210
+   },
+   "detail": ""
+  },
+  {
+   "essai": "title ajouté à artistOrCulture",
+   "critere": null,
+   "verdict": "ignoré en silence",
+   "heure": "2026-12-22T11:27:20Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "q": "Dürer",
+     "artistOrCulture": "true"
+    },
+    "total": 847
+   },
+   "variante": {
+    "params": {
+     "q": "Dürer",
+     "artistOrCulture": "true",
+     "title": "true"
+    },
+    "total": 847
+   },
+   "detail": ""
+  }
+ ],
+ "page": {
+  "verdict": "conforme",
+  "heure": "2026-12-22T11:27:21Z",
+  "demandes": 500,
+  "recus": 500
+ }
+}

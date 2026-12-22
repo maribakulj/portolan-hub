@@ -1,0 +1,177 @@
+{
+ "source": "rijksmuseum",
+ "essais": [
+  {
+   "essai": "titre",
+   "critere": "titre",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:14Z",
+   "ordre": "par identifiant",
+   "temoin": {
+    "params": {
+     "title": "Melancholie"
+    },
+    "total": 24
+   },
+   "variante": {
+    "params": {
+     "title": "zzqxv"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "artiste",
+   "critere": "artiste",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:15Z",
+   "ordre": "par identifiant",
+   "temoin": {
+    "params": {
+     "creator": "Dürer"
+    },
+    "total": 414
+   },
+   "variante": {
+    "params": {
+     "creator": "zzqxv"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "sujet",
+   "critere": "sujet",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:17Z",
+   "ordre": "par identifiant",
+   "temoin": {
+    "params": {
+     "description": "engel"
+    },
+    "total": 3404
+   },
+   "variante": {
+    "params": {
+     "description": "zzqxv"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "periode",
+   "critere": "periode",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:19Z",
+   "ordre": "par identifiant",
+   "temoin": {
+    "params": {
+     "creator": "Dürer",
+     "creationDate": "1514"
+    },
+    "total": 9
+   },
+   "variante": {
+    "params": {
+     "creator": "Dürer",
+     "creationDate": "299?"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "type",
+   "critere": "type",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:20Z",
+   "ordre": "par identifiant",
+   "temoin": {
+    "params": {
+     "creator": "Dürer",
+     "type": "print"
+    },
+    "total": 408
+   },
+   "variante": {
+    "params": {
+     "creator": "Dürer",
+     "type": "zzqxv"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "mot introuvable ajouté",
+   "critere": null,
+   "verdict": "tous les mots sont exigés",
+   "heure": "2026-12-22T11:27:21Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "title": "Melancholie"
+    },
+    "total": 24
+   },
+   "variante": {
+    "params": {
+     "title": "Melancholie zzqxv"
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "paramètre inconnu",
+   "critere": null,
+   "verdict": "refusé",
+   "heure": "2026-12-22T11:27:22Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "creator": "Dürer"
+    },
+    "total": 414
+   },
+   "variante": {
+    "params": {
+     "creator": "Dürer",
+     "inexistant": "x"
+    },
+    "total": null
+   },
+   "detail": "{\"detail\":\"Unsupported query parameter: inexistant\"}"
+  },
+  {
+   "essai": "période écrite 1514-1516",
+   "critere": null,
+   "verdict": "aucun résultat, sans explication",
+   "heure": "2026-12-22T11:27:22Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "creator": "Dürer"
+    },
+    "total": 414
+   },
+   "variante": {
+    "params": {
+     "creator": "Dürer",
+     "creationDate": "1514-1516"
+    },
+    "total": 0
+   },
+   "detail": ""
+  }
+ ],
+ "page": {
+  "verdict": "conforme",
+  "heure": "2026-12-22T11:27:23Z",
+  "demandes": 100,
+  "recus": 100
+ }
+}

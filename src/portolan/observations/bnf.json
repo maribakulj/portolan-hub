@@ -1,0 +1,298 @@
+{
+ "source": "bnf",
+ "essais": [
+  {
+   "essai": "texte",
+   "critere": "texte",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:28Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.anywhere all \"Dürer\""
+    },
+    "total": 3284
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.anywhere all \"zzqxv\""
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "titre",
+   "critere": "titre",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:41Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.title all \"Melencolia\""
+    },
+    "total": 30
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.title all \"zzqxv\""
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "artiste",
+   "critere": "artiste",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:27:46Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\""
+    },
+    "total": 893
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"zzqxv\""
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "sujet",
+   "critere": "sujet",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:28:06Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.subject all \"mélancolie\""
+    },
+    "total": 2003
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.subject all \"zzqxv\""
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "role",
+   "critere": "role",
+   "verdict": "refusé",
+   "heure": "2026-12-22T11:28:47Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\" and bib.authorRole any \"graveur\""
+    },
+    "total": 458
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\" and bib.authorRole any \"zzqxv\""
+    },
+    "total": null
+   },
+   "detail": "info:srw/diagnostic/1/24 ; any zzqxv ; Combinaison de relations et de termes non supportée"
+  },
+  {
+   "essai": "periode",
+   "critere": "periode",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:28:59Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\" and bib.publicationdate >= \"1514\" and bib.publicationdate <= \"1514\""
+    },
+    "total": 11
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\" and bib.publicationdate >= \"2998\" and bib.publicationdate <= \"2999\""
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "type",
+   "critere": "type",
+   "verdict": "refusé",
+   "heure": "2026-12-22T11:29:33Z",
+   "ordre": "propre à la source",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\" and bib.doctype any \"i\""
+    },
+    "total": 613
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\" and bib.doctype any \"?\""
+    },
+    "total": null
+   },
+   "detail": "info:srw/diagnostic/1/24 ; any ? ; Combinaison de relations et de termes non supportée"
+  },
+  {
+   "essai": "reference",
+   "critere": "reference",
+   "verdict": "filtre",
+   "heure": "2026-12-22T11:30:43Z",
+   "ordre": "trop peu de résultats pour juger",
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.anywhere all \"Dürer Bartsch 74\""
+    },
+    "total": 6
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.anywhere all \"Dürer Bartsch 99999\""
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "mot introuvable ajouté",
+   "critere": null,
+   "verdict": "tous les mots sont exigés",
+   "heure": "2026-12-22T11:30:49Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.anywhere all \"Melencolia Dürer\""
+    },
+    "total": 24
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.anywhere all \"Melencolia Dürer zzqxv\""
+    },
+    "total": 0
+   },
+   "detail": ""
+  },
+  {
+   "essai": "index inconnu",
+   "critere": null,
+   "verdict": "refusé",
+   "heure": "2026-12-22T11:30:51Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\""
+    },
+    "total": 893
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\" and bib.inexistant all \"x\""
+    },
+    "total": null
+   },
+   "detail": "info:srw/diagnostic/1/16 ; bib.inexistant ; Index non supporté"
+  },
+  {
+   "essai": "paramètre inconnu",
+   "critere": null,
+   "verdict": "ignoré en silence",
+   "heure": "2026-12-22T11:31:12Z",
+   "ordre": null,
+   "temoin": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\""
+    },
+    "total": 893
+   },
+   "variante": {
+    "params": {
+     "version": "1.2",
+     "operation": "searchRetrieve",
+     "recordSchema": "dublincore",
+     "query": "bib.author all \"Dürer\"",
+     "inexistant": "x"
+    },
+    "total": 893
+   },
+   "detail": ""
+  }
+ ],
+ "page": {
+  "verdict": "conforme",
+  "heure": "2026-12-22T11:31:15Z",
+  "demandes": 100,
+  "recus": 100
+ }
+}

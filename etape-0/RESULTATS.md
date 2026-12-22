@@ -60,5 +60,6 @@ célèbre voulue par la spec devra être tirée à part.
 
 ## Rejouer
 
-Le tirage et le recensement se rejouent avec `tirage.py`, `releve_bnf.py`, `recensement.py`, puis `dossier.py`. La moisson brute (125 Mo) et l'export du Met
-(342 Mo) ne sont pas versés ; `donnees/` garde les candidats, les notices BnF réduites et les dix œuvres.
+La moisson du Rijksmuseum se refait avec `moisson.py`, ajouté après coup : ses trois premières pages redonnent les notices du recrutement.
+Le tirage et le recensement se rejouent avec `tirage.py`, `releve_bnf.py`, `recensement.py`, puis `dossier.py`. La moisson brute (125 Mo) et
+l'export du Met (342 Mo) ne sont pas versés ; `donnees/` garde les candidats, les notices BnF réduites et les dix œuvres.

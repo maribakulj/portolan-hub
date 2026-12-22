@@ -1,0 +1,34 @@
+oui  bnf          Martin Schongauer B. 4    ark:/12148/cb420613947     Bartsch retrouvé
+oui  bnf          Martin Schongauer B. 36   ark:/12148/cb420632170     Bartsch retrouvé
+oui  bnf          Albrecht Dürer B. 57   ark:/12148/cb420574446     Bartsch retrouvé
+oui  bnf          Albrecht Dürer B. 57   ark:/12148/cb42079019s     Bartsch retrouvé
+oui  bnf          Marcantonio Raimondi B. 389  ark:/12148/cb421233586     Bartsch retrouvé
+oui  bnf          Martin Schongauer B. 105  ark:/12148/cb42073186r     Bartsch retrouvé
+oui  bnf          Albrecht Dürer B. 58   ark:/12148/cb42056942n     Bartsch retrouvé
+oui  bnf          Marcantonio Raimondi B. 16   ark:/12148/cb42119022m     Bartsch retrouvé
+oui  bnf          Marcantonio Raimondi B. 16   ark:/12148/cb42119047z     Bartsch retrouvé
+oui  bnf          Albrecht Dürer B. 32   ark:/12148/cb42056244d     Bartsch retrouvé
+oui  bnf          Martin Schongauer B. 1    ark:/12148/cb42061197q     Bartsch retrouvé
+oui  bnf          Martin Schongauer B. 33   ark:/12148/cb42063006s     Bartsch retrouvé
+oui  rijksmuseum  Martin Schongauer B. 4    200119284                  Bartsch retrouvé
+oui  rijksmuseum  Martin Schongauer B. 36   200119314                  Bartsch retrouvé
+oui  rijksmuseum  Albrecht Dürer B. 57   200122275                  Bartsch retrouvé
+oui  rijksmuseum  Marcantonio Raimondi B. 389  200123769                  Bartsch retrouvé
+oui  rijksmuseum  Martin Schongauer B. 105  200119368                  Bartsch retrouvé
+oui  rijksmuseum  Albrecht Dürer B. 58   200122274                  Bartsch retrouvé
+oui  rijksmuseum  Marcantonio Raimondi B. 16   200123884                  Bartsch retrouvé
+oui  rijksmuseum  Albrecht Dürer B. 32   200122245                  Bartsch retrouvé
+oui  rijksmuseum  Martin Schongauer B. 1    200119305                  Bartsch retrouvé
+oui  rijksmuseum  Martin Schongauer B. 33   200119325                  Bartsch retrouvé
+oui  met          Martin Schongauer B. 4    366982                     The Nativity
+oui  met          Martin Schongauer B. 36   367044                     St. James the Greater
+oui  met          Albrecht Dürer B. 57   336232                     Saint Eustace
+oui  met          Marcantonio Raimondi B. 389  342638                     Fortitude or Strength personified by a woman standing in a nice resting her arm on a column, from "The Virtues"
+oui  met          Martin Schongauer B. 105  367035                     Wild Man Holding a Shield with a Hare and a Shield with a Moor's Head
+oui  met          Albrecht Dürer B. 58   359916                     Saint Anthony Reading
+oui  met          Marcantonio Raimondi B. 16   342530                     The Adoration of the Shepherds
+oui  met          Albrecht Dürer B. 32   391230                     Virgin on the Crescent with Scepter and Starry Crown
+oui  met          Martin Schongauer B. 1    336165                     The Annunciation: The  Angel Gabriel
+oui  met          Martin Schongauer B. 33   336160                     Death of the Virgin
+
+32 notices relues et contrôlées sur 32

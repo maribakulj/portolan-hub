@@ -1,0 +1,1 @@
+{"url": "https://collectionapi.metmuseum.org/public/collection/v1.1/search?q=Melencolia+D%C3%BCrer&dateBegin=1514&dateEnd=1514&offset=0&limit=10", "accept": "application/json", "heure": "2026-12-22T11:26:44Z", "statut": 200, "corps": "{\"total\":4,\"objectIDs\":[336228,360018,363472,391256]}\n"}
