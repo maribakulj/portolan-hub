@@ -3,6 +3,9 @@
 Poser la même demande à plusieurs collections patrimoniales, et montrer ce que chacune laisse trouver. La question de recherche et le plan
 sont dans [SPEC.md](SPEC.md). La version 1 interroge le catalogue général de la BnF, le Rijksmuseum et le Met.
 
+Première mesure, sur 50 estampes conservées dans les trois : [résultats](etape-3/RESULTATS.md), [données](etape-3/donnees/LISEZMOI.md),
+[article en version de travail](etape-4/ARTICLE.md). Elle est provisoire : personne n'a encore relu les appariements.
+
 ```bash
 uv sync
 ```

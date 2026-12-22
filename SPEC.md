@@ -1,7 +1,7 @@
 # Portolan : ce que chaque institution laisse trouver
 
 Version 2, 22 décembre 2026. Remplace la « spécification de refonte et programme de recherche » 1.0, gardée comme réserve d'idées.
-Proposition : rien n'est encore construit, et les seuils sont à valider.
+**État : les quatre étapes sont parcourues.** Résultats : [étape 3](etape-3/RESULTATS.md) ; [article](etape-4/ARTICLE.md), en version de travail. Les relectures humaines restent dues.
 
 ## 1. La question
 
@@ -37,9 +37,10 @@ le fonds constant : tout échec vient de la description, de la recherche ou de l
 
 ## 3. L'expérience
 
-**Œuvres témoins.** 50 estampes conservées dans les trois sources, pour moitié célèbres, pour moitié ordinaires. Elles sont recrutées
+**Œuvres témoins.** 50 estampes conservées dans les trois sources. La moitié célèbre prévue n'a pas été atteinte : 3 ou 4 œuvres
+seulement ont un article Wikipédia, et la célébrité n'est pas analysée. Elles sont recrutées
 **sans passer par les recherches évaluées**, sinon on ne garderait que ce qui se trouve déjà : export CSV du Met, moissonnage OAI-PMH du
-Rijksmuseum, numéros de catalogues raisonnés. Chaque appariement est vérifié par deux personnes ; copies, reproductions et recueils
+Rijksmuseum, numéros de catalogues raisonnés. Chaque appariement doit être vérifié par deux personnes (**pas encore fait**) ; copies, reproductions et recueils
 sont écartés ou codés à part. La BnF décrit certaines estampes par boîtes entières (« Boîte 1 : Bartsch 1 à 19 ») : ces cas forment
 une catégorie, pas un échec de recherche. L'étape 0 a montré que c'est le cas le plus fréquent : sur douze artistes, trois seulement ont l'essentiel de
 leurs planches décrites à la pièce avec un numéro de Bartsch.
@@ -65,8 +66,8 @@ Chaque demande est envoyée deux fois : en texte identique partout, puis traduit
 ce que coûte une fédération naïve.
 
 Chaque source a ainsi une formulation dans sa langue et deux dans une autre ; les taux sont donnés séparément pour les deux cas. Le pilote,
-sans néerlandais, condamnait le Rijksmuseum. Les mots néerlandais viennent d'une autorité extérieure au Rijksmuseum. **Elle reste à
-trouver avant de figer le protocole.**
+sans néerlandais, condamnait le Rijksmuseum. Les mots néerlandais viennent d'une autorité extérieure au Rijksmuseum. Aucune n'a pu
+être interrogée : ils viennent d'un traducteur automatique isolé ([décision 7](etape-3/DECISIONS.md)).
 
 L'usage inclut la lecture du résultat. Le [test préalable](spikes/exp-a/RESULTATS.md) l'a montré : dans le Dublin Core de la BnF, 39
 graveurs sur 40 sont repérables pour qui lit les libellés, aucun pour qui exige un champ dédié.
@@ -143,30 +144,24 @@ Du prototype, on reprend l'idée du registre, `Source` et `Capability`. On laiss
 | 0. Recrutement ([fait](etape-0/RESULTATS.md), seconde lecture due) | 10 œuvres appariées à la main dans les trois sources | la voie indépendante ne donne pas 10 œuvres vérifiées : changer de source ou de type d'objet |
 | 1. Instrument ([fait](etape-1/RESULTATS.md)) | trois sources, `sonder`, `chercher`, `notice`, tests hors ligne | une source ne permet pas de relire une notice par identifiant |
 | 2. Pilote ([fait](etape-2/RESULTATS.md), relecture due) | 10 œuvres × 3 sources × 4 usages, relu à la main | la suite de contrôles laisse plus d'un échec sur cinq sans cause |
-| 3. Mesure | autorité néerlandaise et voie de recrutement choisies, protocole figé, 50 œuvres, résultats et données | plus d'un échec sur cinq sans cause |
-| 4. Article | une question, un jeu de données, un instrument | — |
+| 3. Mesure ([fait](etape-3/RESULTATS.md), relecture due) | voie de recrutement sans numéro, protocole figé, 50 œuvres, résultats et données | plus d'un échec sur cinq sans cause |
+| 4. Article ([version de travail](etape-4/ARTICLE.md)) | une question, un jeu de données, un instrument | — |
 
 **Garde-fou.** Aucune source, commande ou intégration ne s'ajoute avant la fin de l'étape 3 si une hypothèse du § 3 ne l'exige pas. Une
 bonne idée hors de ce cadre va dans une liste, pas dans le code.
 
 **Hors périmètre :** portail, interface web, moteur de recherche, dédoublonnage, LLM, serveur MCP, analyse d'image.
 
-## 6. Travaux voisins, à lire avant toute revendication
+## 6. Travaux voisins
 
-Repérés par une recherche rapide, connus ici par leurs résumés seulement :
-- *retrievability*, ou biais d'accès dans les bibliothèques numériques : [Traub et al.](https://ir.cwi.nl/pub/24651), presse numérisée néerlandaise ;
-  [Jahani et al., 2024](https://strathprints.strath.ac.uk/88797/), bibliothèque numérique vue depuis les moteurs externes ;
-- audit d'interfaces : [91 sites de musées suédois et 9 services transversaux](https://doi.org/10.1108/JD-05-2021-0094), jugés sur 21 critères ;
-- appariement d'estampes entre musées : [ukiyo-e, bases néerlandaises et japonaises](https://dh2016.adho.org/abstracts/409).
+Lus et comparés dans [etape-4/VOISINS.md](etape-4/VOISINS.md). Chaque ingrédient existe déjà. La revendication porte sur leur combinaison : les mêmes œuvres, conservées partout,
+plusieurs institutions, plusieurs usages, plusieurs langues, et une cause à chaque échec. Un mémoire, Wells-Angerer (2005), reste à lire avant toute soumission.
 
-La place à vérifier est à leur croisement : la même œuvre, plusieurs institutions, plusieurs usages, et une cause à chaque échec.
+## 7. Décisions
 
-## 7. Décisions à prendre
+Prises et motivées dans [etape-3/DECISIONS.md](etape-3/DECISIONS.md) ; toutes peuvent être reprises. Trois points restent ouverts :
 
-0. Les œuvres conservées dans un recueil sans notice propre : les laisser hors de l'expérience, ou mesurer à part cette première barrière ?
-   Recommandation : à part, comme un simple décompte par artiste, sans élargir la version 1.
-1. Les trois sources : BnF, Rijksmuseum, Met ?
-2. L'autorité qui fournit titres et variantes : catalogues raisonnés (Bartsch, Hollstein), Wikidata, ou les deux ?
-3. Qui est la seconde personne pour les appariements ?
-4. Le seuil de 10 résultats convient-il aux trois usages qui visent une œuvre ? Pour « programme », c'est tranché : la liste entière.
-5. Quelle autorité pour les titres et sujets néerlandais, et quelle voie de recrutement sans numéro de catalogue ?
+1. Qui relit les appariements et les lectures d'échecs ? Rien n'est définitif sans cela.
+2. Que faire de H1, indécise ? La règle ne regardait que la langue de chaque source. Une nouvelle mesure, sur d'autres œuvres, pourrait enregistrer d'avance la comparaison à
+   langue constante, et des noms d'artiste vérifiés dans chaque source.
+3. Où déposer le jeu de données, et sous quelles conditions ?

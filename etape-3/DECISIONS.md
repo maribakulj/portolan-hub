@@ -35,3 +35,12 @@ toutes peuvent être reprises.
 | 15 | Le Met est interrogé toutes les 2 s au lieu de 0,2 s, et un refus (403) arrête la source. Les demandes refusées sont reposées ; elles ne comptent pas comme échecs. | Son site a bloqué à la 41ᵉ œuvre. On ralentit, on ne contourne pas. |
 | 16 | Après la mesure, toutes les recherches revenues vides et 40 recherches pleines par source sont reposées une fois (`stabilite.py`). Le résultat est publié, les réponses d'origine restent celles de la mesure. | Le Met a répondu une fois « objet introuvable » pour une estampe qu'il servait une minute plus tard : un faux « 0 résultat » passager serait invisible. |
 | 17 | La consigne des lecteurs dit : si un seul des mots absents n'a aucun équivalent dans la notice, répondre « description ». Chaque lecteur lit toutes les fiches, l'autre ordre pour l'un des deux. | Écrite avant tout tableau de résultats, et du côté qui joue contre H2. Le nom de la source n'est pas donné, mais une notice peut la trahir. |
+
+## Après lecture des résultats
+
+| n° | décision | raison |
+|---|---|---|
+| 18 | H1 reste **indécise**, bien que deux calculs faits après coup aillent dans son sens. | La règle était fixée d'avance ; la changer maintenant reviendrait à choisir le verdict. |
+| 19 | Une liste coupée ne prouve plus une absence dans les contrôles du Met. | Elle créait 39 faux signes « période ». Aucune issue ni cause ne change. |
+| 20 | Les demandes sur Corot et Manet sont reposées avec la forme du nom qu'écrit le Rijksmuseum, à part des résultats (`noms.py`). | Le choix de Wikidata expliquait 8 des 9 échecs du musée pour l'usage programme : il fallait le dire et le chiffrer. |
+| 21 | L'article est une version de travail, qui dit avoir été produite par un assistant et n'avoir été relue par personne. | C'est vrai, et cela change ce qu'on peut en faire. |
