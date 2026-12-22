@@ -85,6 +85,7 @@ Calculé après avoir vu les tableaux. Cela éclaire, cela ne tranche rien.
 ## Déroulement
 
 - Le Met a refusé des requêtes à la 41ᵉ œuvre. La mesure s'est arrêtée, puis a repris à une requête toutes les 2 s. Rien n'a été contourné.
-- Les recherches vides ont été reposées, plus 40 pleines par source. Au Met (349) et au Rijksmuseum (674), aucun total n'a changé ; une liste du Met a changé d'ordre ou de contenu. <!-- STAB-BNF -->
+- Toutes les recherches vides ont été reposées le même jour, plus 40 pleines par source : 436 à la BnF, 349 au Met, 674 au Rijksmuseum. **Aucun des 1 459 totaux n'a changé** ; une seule liste,
+  au Met, a changé d'ordre ou de contenu. Les zéros ne sont pas des accidents passagers. À la BnF, 85 de ces demandes, restées d'abord sans réponse, ont dû être renvoyées.
 - Un signe de cause était faux après la première exécution : une liste du Met coupée à 10 000 notices passait pour une absence. Corrigé et rejoué : 39 signes « période »
   retirés, aucune issue ni aucune cause changée, pilote identique.

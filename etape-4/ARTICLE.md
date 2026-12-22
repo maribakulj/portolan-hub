@@ -69,7 +69,7 @@ l'analyse avant la lecture des résultats. Les intervalles à 95 % viennent de 1
 
 ## 4. Les résultats
 
-Les 2 478 demandes ont toutes reçu une réponse exploitable.
+Les 2 478 demandes ont toutes reçu une réponse exploitable. Les 1 339 recherches revenues vides ont été reposées le même jour, avec 120 autres : aucun total n'a changé.
 
 **Une fédération naïve affirme des absences fausses.** Sur 1 200 demandes au texte identique, 714 rendent zéro résultat pour une œuvre conservée : 60 %. L'API du Rijksmuseum, qui
 n'a pas de champ de texte libre, y contribue le plus (391 sur 400). La BnF et le Met en donnent 40 % chacun, mais la moyenne
