@@ -27,3 +27,10 @@ toutes peuvent être reprises.
 | 12 | Une œuvre reste si une notice BnF au moins ne contredit aucun numéro ; ses autres notices restent des cibles. | *Gaspard* : la série de la BnF permute les numéros des trois rois. |
 | 13 | Pas d'analyse par célébrité. | 3 œuvres sur 50 ont un article Wikipédia (Dürer B. 77, 78 et 85), 4 si *Italian Souvenir* est bien Corot D. 5. |
 | 14 | La lecture *vocabulaire* / *description* est faite par deux lecteurs séparés ; un désaccord compte contre H2. | Une seule lecture par celui qui a écrit l'hypothèse ne vaudrait rien. Ce sont deux instances d'un modèle, pas deux personnes. |
+
+## Pendant la mesure, avant lecture d'un résultat
+
+| n° | décision | raison |
+|---|---|---|
+| 15 | Le Met est interrogé toutes les 2 s au lieu de 0,2 s, et un refus (403) arrête la source. Les demandes refusées sont reposées ; elles ne comptent pas comme échecs. | Son site a bloqué à la 41ᵉ œuvre. On ralentit, on ne contourne pas. |
+| 16 | Après la mesure, toutes les recherches revenues vides et 40 recherches pleines par source sont reposées une fois (`stabilite.py`). Le résultat est publié, les réponses d'origine restent celles de la mesure. | Le Met a répondu une fois « objet introuvable » pour une estampe qu'il servait une minute plus tard : un faux « 0 résultat » passager serait invisible. |
