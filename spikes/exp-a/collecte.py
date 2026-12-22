@@ -1,7 +1,5 @@
 import concurrent.futures as cf, json, time
 from notices import *
-ET.register_namespace("mxc", "info:lc/xmlns/marcxchange-v2"); ET.register_namespace("dc", DC[1:-1])
-ET.register_namespace("oai_dc", "http://www.openarchives.org/OAI/2.0/oai_dc/")
 STRATES = [("estampe", 'bib.doctype any "i" and bib.anywhere all "estampe graveur"', 20),
            ("livre", 'bib.doctype any "a" and bib.anywhere all "graveur illustrateur"', 10)]
 dev, corpus = set(json.load(open("donnees/dev_arks.json"))), []

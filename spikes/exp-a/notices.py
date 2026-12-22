@@ -7,6 +7,10 @@ SRW = "{http://www.loc.gov/zing/srw/}"
 DC = "{http://purl.org/dc/elements/1.1/}"
 AGENTS_IM = re.compile(r"^(1[01]\d|7[0-3]\d)$")   # vedettes d'agent INTERMARC, principales et secondaires
 
+ET.register_namespace("mxc", "info:lc/xmlns/marcxchange-v2")
+ET.register_namespace("dc", DC[1:-1])
+ET.register_namespace("oai_dc", "http://www.openarchives.org/OAI/2.0/oai_dc/")
+
 
 def sru(requete, schema, debut, nombre):
     q = urllib.parse.urlencode(dict(version="1.2", operation="searchRetrieve", query=requete,
@@ -56,9 +60,6 @@ def agents_im(rec):
             if a:
                 res.append((tag, f"{a}, {m}" if m else a, [v for c, v in sf if c == "4"]))
     return res
-
-
-LIBELLE = re.compile(r"^(?P<nom>.*?)(?:\s*\((?P<qualif>[^()]*)\))?\.\s+(?P<roles>[^()]+)$")
 
 
 def agent_dc(chaine):
