@@ -1,0 +1,36 @@
+2026-12-22T10:34:21Z
+met Melencolia | (11, [2])
+met La Mélancolie Dürer | (7, [])
+met Melancholy Dürer | (7, [1])
+met Melancholia Dürer | (8, [5])
+vam Melencolia | (6, [1, 2, 3])
+vam La Mélancolie Dürer | (0, [])
+vam Melancholy Dürer | (3, [1, 2])
+vam Melancholia Dürer | (4, [])
+aic Melencolia | (133668, [1, 2, 3])
+aic La Mélancolie Dürer | (133668, [21, 24, 61])
+aic Melancholy Dürer | (133668, [22, 24, 59])
+aic Melancholia Dürer | (133668, [20, 22, 57])
+bnf Melencolia | (6, [1, 4, 5, 6])
+bnf La Mélancolie Dürer | (5, [1, 2])
+bnf Melancholy Dürer | (0, [])
+bnf Melancholia Dürer | (0, [])
+rij:title Melencolia | (3, ['200642793', '200684530', '200880730'])
+rij:title La Mélancolie Dürer | (0, [])
+rij:title Melancholy Dürer | (0, [])
+rij:title Melancholia Dürer | (0, [])
+rij:description Melencolia | (0, [])
+rij:description La Mélancolie Dürer | (0, [])
+rij:description Melancholy Dürer | (0, [])
+rij:description Melancholia Dürer | (1, ['200510318'])
+critère inexistant met | (200, '"total":11')
+critère inexistant vam | (200, '"record_count":6')
+critère inexistant aic | (200, '"total":133668')
+critère inexistant bnf | (200, ['numberOfRecords>0', 'info:srw/diagnostic/1/16'])
+critère inexistant rij | (400, '"detail":"Unsupported query parameter: champInexistant"')
+rijksmuseum {'creator': 'Albrecht Dürer', 'type': 'print', 'creationDate': '1514'} | 9 notices
+    200122296 ['RP-P-OB-1237', 'Melancholia', 'Melancholie', 'Melancholie', 'Melencolia I']
+    200122297 ['RP-P-OB-11.705', 'Melancholie', 'Melencolia I']
+rijksmuseum {'creator': 'Albrecht Dürer', 'title': 'Melancholie'} | 2 notices
+    200122296 ['RP-P-OB-1237', 'Melancholia', 'Melancholie', 'Melancholie', 'Melencolia I']
+    200122297 ['RP-P-OB-11.705', 'Melancholie', 'Melencolia I']
