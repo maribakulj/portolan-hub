@@ -351,6 +351,19 @@ def main():
     tableau(
         "Une demande, trois institutions qui conservent l'œuvre : combien la rendent", ["formulation", "version", "œuvres", *"0123"], lignes
     )
+    lignes = []
+    dix = lambda x: x["issue_liste"] == "trouvée"  # noqa: E731
+    for titre, cols, bon in (
+        ("trois usages, sans le programme", USAGES[:3], reussie),
+        ("quatre usages, programme jugé à 10 comme les autres", USAGES, dix),
+    ):
+        cases = [[par_oeuvre(choisir(s, u), bon) for u in cols] for s in SOURCES]
+        p = decomposer([[taux(t) for t in r] for r in cases])
+        tir = [decomposer([[taux(t, w) for t in r] for r in cases]) for w in W]
+        ic = [bornes(x[i] for x in tir) for i in range(3)]
+        devant = sum(x[1] > x[0] for x in tir) / len(tir)
+        lignes.append([titre, *(f"{pc(a)} [{pc(b)[:-2]}–{pc(c)[:-2]}]" for a, (b, c) in zip(p, ic, strict=True)), pc(devant)])
+    tableau("La décomposition tient-elle sans l'usage programme", ["tableau", "institution", "usage", "rencontre", "usage devant"], lignes)
     refait = {(x["source"], x["oeuvre"], x["formulation"]): x["issue_liste"] for x in charger("noms.json", [])}
 
     def renommee(x):

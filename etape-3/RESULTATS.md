@@ -24,10 +24,11 @@ spécialiste et l'historien. Mais la règle exigeait deux écarts nets de sens c
 la source, 4 % et 31 %. Aucun échec n'est resté sans cause.
 
 **La question elle-même.** Entre les douze cases du tableau, l'usage porte 63 % de la variation [53–72], la rencontre de l'usage et de l'institution 21 % [14–30],
-l'institution seule 15 % [10–23].
+l'institution seule 15 % [10–23]. **L'avance de l'usage tient au seul usage programme**, voir plus bas ; la part de la rencontre, elle, résiste.
 
 **Fausses absences.** Une fédération qui envoie le même texte partout lit « 0 résultat » pour une œuvre conservée 714 fois sur 1 200 (60 %). Le Rijksmuseum y pèse
-lourd : son API n'a pas de champ de texte libre, et la demande y part dans le filtre de titre (391 sur 400). À la BnF et au Met, la part est de 40 % chacun.
+lourd : son API n'a pas de champ de texte libre, et la demande y part dans le filtre de titre (391 sur 400). À la BnF et au Met, la part est de 40 % chacun, mais la
+langue change tout : 6 % et 26 % dans la leur, 74 % et 56 % dans une autre.
 
 ## Les causes
 
@@ -39,11 +40,12 @@ lourd : son API n'a pas de champ de texte libre, et la demande y part dans le fi
 | Rijksmuseum | 42 | 144 | 51 | 6 | 71 | 18 | 332 |
 | Met | 46 | 137 | 22 | 1 | 60 | 7 | 273 |
 
-- **La langue** cause un échec sur deux (438 sur 855).
+- **La langue** cause un échec sur deux (438 sur 855). Cette part dépend du plan : 531 échecs viennent de demandes en langue étrangère, où un mot absent est presque toujours compté comme langue.
 - **L'indexation** vient ensuite : l'information est dans la notice, mais pas dans le champ que la demande atteint. 122 de ces 186 échecs viennent du sujet : ce que dit le titre
   n'est pas repris dans l'index des sujets.
 - **Le Rijksmuseum affiche plusieurs titres par notice et n'en cherche qu'un.** « Le repos des philosophes », second titre d'une estampe de Corot, ne rend rien ;
-  « Filosofen of mannen bij een groep bomen », titre principal de la même notice, la rend. Vérifié sur quelques titres, à la main, hors mesure.
+  « Filosofen of mannen bij een groep bomen », titre principal de la même notice, la rend. Vérifié sur quelques titres, hors mesure ;
+  réponses dans l'archive, `verif/`.
 - **Le numéro de catalogue** ne sert qu'à la BnF. Le Rijksmuseum l'écrit dans ses notices sans permettre de le chercher ; le Met ne le publie pas.
 
 ## Hors protocole
@@ -61,7 +63,14 @@ Calculé après avoir vu les tableaux. Cela éclaire, cela ne tranche rien.
 4. **Une même demande atteint rarement les trois.** Par le titre et l'artiste, dans une langue donnée, au plus 2 % des œuvres sortent des trois institutions à la fois, contre 68 %
    pour l'usage programme, qui se passe de langue.
 
+5. **Sans l'usage programme, l'usage ne pèse plus davantage que l'institution** : 36 % chacun [25–48], et 28 % pour leur rencontre [18–40]. Si on le garde en le jugeant à 10 résultats
+   comme les autres : institution 24 %, usage 45 %, rencontre 31 %.
+
 ## Ce que ces chiffres ne disent pas
+
+- **H2 vaut pour des œuvres décrites à la pièce.** Le recrutement exigeait une notice propre et un sujet concordant dans chaque source. Les estampes que la BnF décrit par boîtes ou recueils,
+  cas fréquent à l'étape 0, sont donc exclues d'avance, et avec elles les notices les plus muettes.
+- **L'anglais part avec un avantage** : ses titres viennent d'un musée, les autres d'un traducteur automatique. Dix-huit sur cinquante sont identiques à un titre du Met.
 
 - **L'usage programme réussit à bon compte.** Il lui suffit que l'œuvre soit dans la liste, dont la longueur médiane va de 85 à 109 notices.
 - **La cause retenue dépend de l'ordre des contrôles** : les échecs qui portent plusieurs signes sont nombreux (752 sur 1 828, naïves comprises). Tous les signes sont dans `issues.json`.

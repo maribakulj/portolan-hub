@@ -8,10 +8,11 @@
 
 Les portails qui interrogent plusieurs institutions rendent une liste unique, et un résultat vide y passe pour une absence. Nous avons cherché cinquante estampes, dont la Bibliothèque
 nationale de France, le Rijksmuseum et le Metropolitan Museum of Art conservent chacun une épreuve, avec les mêmes demandes, dans leurs interfaces de recherche publiques. Quatre usages
-sont imités : le grand public, le spécialiste, l'historien de l'art et le programme informatique. À fonds égal, un texte envoyé à l'identique ne ramène rien dans 60 % des cas. Le taux de
-réussite varie bien plus selon l'usage que selon l'institution, et une part de l'écart ne tient qu'à leur rencontre : la BnF trouve par numéro de catalogue 63 % des œuvres, où les deux
-autres n'en trouvent aucune ; le Met en trouve par le titre anglais 84 %. Les échecs viennent rarement d'une notice muette (2 %). Ils viennent de la langue, une fois sur deux, puis d'une
-information présente dans la notice mais absente du champ interrogé. Notre première hypothèse, un ordre des institutions qui s'inverse selon l'usage, reste indécise selon la règle fixée d'avance.
+sont imités : le grand public, le spécialiste, l'historien de l'art et le programme informatique. À fonds égal, un texte envoyé à l'identique ne ramène rien dans 60 % des cas (43 % dans la langue de l'institution).
+La réussite dépend à la fois de l'institution et de l'usage, et un cinquième à un tiers de l'écart ne tient qu'à leur rencontre : la BnF trouve par numéro de catalogue 63 % des œuvres, où les deux
+autres n'en trouvent aucune ; le Met en trouve par le titre anglais 84 %. Pour ces œuvres, toutes décrites à la pièce,
+les échecs viennent rarement d'une notice muette : 2 % sur l'ensemble, 4 % quand on demande dans la langue de la source, 31 % si l'on y ajoute les notices qui disent la même chose en d'autres mots. Ils viennent de la langue,
+dès que la demande est étrangère, et d'une information présente dans la notice mais absente du champ interrogé. Notre première hypothèse, un ordre des institutions qui s'inverse selon l'usage, reste indécise selon la règle fixée d'avance.
 
 ## 1. La question
 
@@ -71,9 +72,10 @@ l'analyse avant la lecture des résultats. Les intervalles à 95 % viennent de 1
 Les 2 478 demandes ont toutes reçu une réponse exploitable.
 
 **Une fédération naïve affirme des absences fausses.** Sur 1 200 demandes au texte identique, 714 rendent zéro résultat pour une œuvre conservée : 60 %. L'API du Rijksmuseum, qui
-n'a pas de champ de texte libre, y contribue le plus (391 sur 400). La BnF et le Met en donnent 40 % chacun.
+n'a pas de champ de texte libre, y contribue le plus (391 sur 400). La BnF et le Met en donnent 40 % chacun, mais la moyenne
+cache la langue. Dans celle de l'institution, la BnF se trompe 6 fois sur 100 et le Met 26 ; dans une langue étrangère, 74 et 56.
 
-**L'usage pèse plus que l'institution.** Le tableau donne les œuvres trouvées quand la demande est traduite pour la source et posée dans sa langue.
+**L'institution seule n'explique pas l'écart.** Le tableau donne les œuvres trouvées quand la demande est traduite pour la source et posée dans sa langue.
 
 | usage | BnF | Rijksmuseum | Met |
 |---|---|---|---|
@@ -82,20 +84,24 @@ n'a pas de champ de texte libre, y contribue le plus (391 sur 400). La BnF et le
 | historien de l'art | 28 % [16–40] | 12 % [4–22] | 14 % [6–22] |
 | programme | 82 % [72–92] | 82 % [72–92] | 92 % [84–98] |
 
-L'usage porte 63 % de la variation entre ces cases [53–72], l'institution 15 % [10–23], et leur rencontre 21 % [14–30]. Un score par institution effacerait cette dernière part.
+L'usage porte 63 % de la variation entre ces cases [53–72], l'institution 15 % [10–23], et leur rencontre 21 % [14–30]. Cette avance de l'usage est fragile : elle tient au programme, jugé sur
+la liste entière, donc plus facile à réussir. Sans lui, calcul fait après coup, l'institution et l'usage portent chacun 36 % [25–48] et leur rencontre 28 % [18–40]. Ce qui résiste, c'est la rencontre. Un
+score par institution l'effacerait.
 
 **L'inversion attendue n'est pas établie.** Le Met devance la BnF pour le grand public et le programme, et la suit pour les deux autres usages. Mais la règle demandait deux écarts nets de sens contraire, et
 l'avance du Met ne l'est pas : 12 points [−4 ; 28] et 10 points [−2 ; 22]. H1 est donc **indécise**.
 
-**Les notices ne sont presque jamais muettes.** Sur 855 échecs de demandes traduites, la description en explique 2 % [1–3]. H2 est **soutenue**. La langue en cause 51 %, l'indexation 22 %, le vocabulaire
-11 %, le critère 10 %, le classement 4 %. Dans la seule langue de la source, la description monte à 4 %, et à 31 % si l'on y joint le vocabulaire.
+**Parmi des œuvres décrites à la pièce, les notices sont rarement muettes.** Sur 855 échecs de demandes traduites, la description en explique 2 % [1–3]. H2 est **soutenue**. La langue en cause 51 %, l'indexation 22 %, le vocabulaire
+11 %, le critère 10 %, le classement 4 %. Ces parts dépendent de notre plan : 531 de ces échecs viennent de demandes en
+langue étrangère, où un mot absent est presque toujours compté comme langue. Dans la seule langue de la source, la description monte à 4 %, et à 31 % si l'on y joint le vocabulaire.
 
 L'indexation mérite un exemple. Le Rijksmuseum donne deux titres à une estampe de Corot : « Filosofen of mannen bij een groep bomen » et « Le repos des philosophes ». Les deux s'affichent ; seul le
-premier se cherche. De même, « Édouard Manet » n'y rend rien et « Edouard Manet » en rend dix-huit.
+premier se cherche (vérifié à part, après la mesure). De même, « Édouard Manet » n'y rend rien et « Edouard Manet » en rend dix-huit.
 
-## 5. Deux calculs faits après coup
+## 5. Calculs faits après coup
 
-Ils n'étaient pas prévus et ne changent pas les verdicts.
+Ils n'étaient pas prévus et ne changent pas les verdicts. Outre les deux qui suivent, trois autres sont cités à leur place : la décomposition sans l'usage programme (§ 4), la part
+des œuvres rendues par les trois institutions à la fois (§ 6) et le compte des numéros absents du Met (§ 7).
 
 *À langue constante*, sur les trente mêmes œuvres, l'ordre s'inverse nettement. Par le titre anglais, le Met en trouve 77 % et la BnF 23 %. Par l'artiste et le numéro, la BnF en trouve 63 % et le Met aucune.
 Notre règle ne regardait que la langue de chaque source et passait à côté.
@@ -115,9 +121,11 @@ l'artiste, le type et la période, 68 %. Mais cette voie rend des listes d'une c
 
 - **Nos demandes sont construites.** Traub et al. montrent que des requêtes simulées ne remplacent pas des requêtes réelles. Nos usages sont des hypothèses sur des lecteurs, pas des lecteurs.
 - **Nous mesurons des API un jour donné**, pas les sites que voit le public.
-- **Les œuvres favorisent le succès** : elles sont largement conservées et ont été repérées en partie par les mots de leurs titres.
+- **Les œuvres favorisent le succès**, et H2 avec lui. Elles sont largement conservées, ont été repérées en partie par les mots de leurs titres, et ont toutes une notice propre dans chaque institution.
+  Or la BnF décrit beaucoup d'estampes par boîtes ou recueils entiers : ces œuvres-là, où la description fait vraiment défaut, sont hors de l'étude.
+- **L'anglais part avec un avantage** : ses titres sont ceux d'un musée, les autres viennent d'un modèle. Dix-huit titres sur cinquante sont identiques à ceux du Met.
 - **Le traducteur connaissait plus de titres usuels en français (36) qu'en néerlandais (11).** Pour les seuls titres traduits mot à mot, la BnF tombe à 29 % et le Rijksmuseum à 10 %.
-- **La cause retenue dépend de l'ordre des contrôles.** Beaucoup d'échecs portent plusieurs signes ; tous sont publiés. Si l'on tient l'absence des numéros au Met pour un silence de la description et que l'on y
+- **La cause retenue dépend de l'ordre des contrôles.** Beaucoup d'échecs portent plusieurs signes ; tous sont publiés. Si l'on tient, après coup, l'absence des numéros au Met pour un silence de la description et que l'on y
   joint le vocabulaire, la part atteint 45 % [39–51] dans la langue de la source.
 - **Les deux lecteurs automatiques sont d'accord 284 fois sur 284.** Issus du même modèle, ils peuvent se tromper ensemble. Le nom de
   l'institution ne leur était pas donné, mais certaines notices la trahissent.

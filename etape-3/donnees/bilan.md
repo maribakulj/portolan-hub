@@ -227,6 +227,13 @@ Calculs ajoutés après avoir vu les tableaux précédents. Ils éclairent, ils 
 | programme | naïve | 50 | 0 % | 96 % | 4 % | 0 % |
 | programme | traduite | 50 | 0 % | 12 % | 20 % | 68 % |
 
+### La décomposition tient-elle sans l'usage programme
+
+| tableau | institution | usage | rencontre | usage devant |
+|---|---|---|---|---|
+| trois usages, sans le programme | 36 % [25–48] | 36 % [25–48] | 28 % [18–40] | 50 % |
+| quatre usages, programme jugé à 10 comme les autres | 24 % [16–33] | 45 % [36–55] | 31 % [21–43] | 100 % |
+
 ### H1 si Corot et Manet étaient nommés comme au Rijksmuseum
 
 | usage | bnf | rijksmuseum | met | bnf − rijksmuseum | bnf − met | rijksmuseum − met |

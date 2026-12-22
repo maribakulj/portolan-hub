@@ -11,7 +11,7 @@ Cinquante estampes conservées à la fois par la BnF, le Rijksmuseum et le Met, 
 | `lecture.json` | les 284 cas lus : mots absents de la notice, réponses des deux lecteurs automatiques, verdict |
 | `bilan.md`, `bilan.json` | tous les tableaux, produits par `../bilan.py` |
 | `noms.json` | contrôle hors protocole sur la forme du nom de deux artistes |
-| `journal.tar.xz` | les réponses brutes, avec adresse, heure et code ; les recherches reposées (`stabilite.jsonl`) ; une réponse écartée (`ecartes.jsonl`) |
+| `journal.tar.xz` | les réponses brutes, avec adresse, heure et code ; les recherches reposées (`stabilite.jsonl`) ; une réponse écartée (`ecartes.jsonl`) ; les contrôles hors mesure (`noms/`, `verif/`) |
 | `ordre.json`, `voie_a.json` | le tirage |
 
 Tout recalculer sans réseau, depuis la racine du dépôt :
