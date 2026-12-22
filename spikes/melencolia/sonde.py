@@ -63,3 +63,8 @@ for p in ({"creator": "Albrecht Dürer", "type": "print", "creationDate": "1514"
     print("rijksmuseum", p, "|", len(r), "notices")
     for i, n in r:
         if re.search(r"mel[ae]n", " ".join(map(str, n)), re.I): print("   ", i, n)
+# Demande traduite au mieux pour le Rijksmuseum : titre et auteur dans leurs filtres respectifs.
+for t in ("Melencolia", "Melencolia I", "Mélancolie", "Melancholy", "Melancholia", "Melancholie"):
+    c = json.loads(get("https://data.rijksmuseum.nl/search/collection?" + urllib.parse.urlencode({"title": t, "creator": "Albrecht Dürer"})))
+    ids = [x["id"].split("/")[-1] for x in c.get("orderedItems", [])]
+    print("rijksmuseum titre + auteur", t, "|", c["partOf"]["totalItems"], "| rangs des épreuves", [i + 1 for i, x in enumerate(ids) if x in ("200122296", "200122297")])

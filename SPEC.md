@@ -24,8 +24,10 @@ Portolan est donc deux choses qui se tiennent : une expérience, et le petit SDK
 | critère inexistant | diagnostic et 0 résultat | refus (400) | ignoré en silence | ignoré en silence | ignoré en silence |
 
 Le Rijksmuseum conserve deux épreuves, dont la notice porte le nom « Melencolia I ». La recherche par ce titre ne les renvoie pas :
-elle ne donne que trois reproductions photographiques. On les atteint par « Melancholie », ou par l'auteur et la date. Un portail
-fédéré conclurait à une absence. C'est cette erreur que Portolan mesure.
+elle ne donne que trois reproductions photographiques. Le tableau envoie le même texte partout, ce qui désavantage un filtre de titre ;
+mais titre et auteur placés chacun dans leur filtre donnent encore zéro pour « Melencolia I », « Mélancolie » et « Melancholy ». On atteint
+les épreuves par « Melancholie », ou par l'auteur et la date. Un portail fédéré conclurait à une absence. C'est cette erreur que
+Portolan mesure.
 
 ## 2. Pourquoi des estampes
 
@@ -52,6 +54,9 @@ aussi différentes que possible : index nommés, filtres stricts, plein texte. V
 | spécialiste | titre original, ou numéro de catalogue raisonné |
 | historien de l'art | sujet, rôle (graveur ou inventeur) et période, sans titre |
 | programme | les mêmes critères par les filtres dédiés de l'API |
+
+Chaque demande est envoyée deux fois : en texte identique partout, puis traduite au mieux pour chaque source. L'écart entre les deux dit
+ce que coûte une fédération naïve.
 
 L'usage inclut la lecture du résultat. Le [test préalable](spikes/exp-a/RESULTATS.md) l'a montré : dans le Dublin Core de la BnF, 39
 graveurs sur 40 sont repérables pour qui lit les libellés, aucun pour qui exige un champ dédié.
