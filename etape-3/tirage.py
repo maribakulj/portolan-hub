@@ -42,9 +42,9 @@ alea.shuffle(ordre)
 N = sorted(notices(sys.argv[1]), key=lambda n: int(n["id"]))
 sortie = []
 for a in ordre:
-    l = [n for n in N if n["artiste"] == a]
-    alea.shuffle(l)
-    sortie.append(dict(artiste=a, total=len(l), notices=l[:40]))
+    li = [n for n in N if n["artiste"] == a]
+    alea.shuffle(li)
+    sortie.append(dict(artiste=a, total=len(li), notices=li[:40]))
 D.mkdir(exist_ok=True)
 json.dump(sortie, open(D / "ordre.json", "w"), ensure_ascii=False, indent=0)
 print([(x["artiste"], x["total"]) for x in sortie])

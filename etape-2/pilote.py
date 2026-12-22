@@ -87,7 +87,7 @@ def lire_notice(nom, brut):
     j = json.loads(brut)
     if nom == "met":
         return " ".join(chaines(j)), {"en"}
-    titres = [x for x in j["identified_by"] if x["type"] == "Name" and "300404670" in json.dumps(x["classified_as"])]
+    titres = [x for x in j["identified_by"] if x["type"] == "Name" and "300404670" in json.dumps(x.get("classified_as", []))]
     langues = {c for x in titres for c, aat in (("nl", NL), ("en", EN)) if aat in json.dumps(x.get("language", []))}
     return " ".join(chaines(j, {"content", "@value", "_label"})), langues
 

@@ -11,7 +11,7 @@ from concurrent.futures import ThreadPoolExecutor
 ICI = pathlib.Path(__file__).parent
 sys.path.insert(0, str(ICI.parent / "etape-2"))
 import pilote  # noqa: E402
-from pilote import Memoire, controles, juger, lire_notice, renvoyee  # noqa: E402
+from pilote import EN, NL, Memoire, controles, juger, renvoyee  # noqa: E402
 
 from portolan import SOURCES, Demande, Notice, Panne, Reponse  # noqa: E402
 
@@ -23,6 +23,15 @@ METIER = {
     "graveur": dict(fr="graveur", en="engraver", nl="graveur"),
     "lithographe": dict(fr="lithographe", en="lithographer", nl="lithograaf"),
 }
+
+
+def lire_notice(nom, brut):
+    """Comme au pilote, mais tout titre du Rijksmuseum compte pour sa langue, pas seulement le titre préféré."""
+    texte, langues = pilote.lire_notice(nom, brut)
+    if nom == "rijksmuseum":
+        titres = json.dumps([x.get("language", []) for x in json.loads(brut)["identified_by"] if x["type"] == "Name"])
+        langues = {c for c, aat in (("nl", NL), ("en", EN)) if aat in titres}
+    return texte, langues
 
 
 def demandes(o, f):
